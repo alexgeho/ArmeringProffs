@@ -1,5 +1,11 @@
 # next-level-brief — worklog (2026-09-08)
 
+## 🟢 2026-12-04 — SEO-plan segment Stroyka: offertformulär i alla artiklar + CTR
+- Offertformuläret (befintlig ContactForm i OffertForm-kortet: rubrik + fält, E-post obligatorisk, Telefon valfri) står nu i slutet av alla 100 artiklar (förut 10). Topp-10 behåller formuläret även i mitten; övriga har kvar CTA-rutan i mitten. Kontroll: alla out/blogg/*/index.html har name="email".
+- Descriptions med «Offert normalt inom en arbetsdag.» (fakta som redan står på sajten) på /produkter/armeringskorgar, /produkter/byglar-och-hakar, grundarmering-sidan; title /produkter/svetsad-armering «Svetsad armering och specialnät efter mått» (fråga «svetsad armering» pos 6,8 utan klick).
+- Positionsfall 7,8 → 8,7 (GSC): sidnivån håller (t.ex. /blogg/armeringsbyglar/ 7,4 → 7,3 för «armeringsbyglar»), men från 19.11 visas sajten för samma frågor även med fler URL:er på pos 30–50 (visningar ×2) – frågans snitt drar ner. Ingen verklig förlust av huvudsidorna; klick 461 → 711.
+- /blogg/ilf-inlaggningsfardig-armering: GSC «Redirect error» – live 301 → med snedstreck → 200, OK.
+
 ## 🟢 2026-11-26 (recheck) — USP-kortet «Efter ritning» → «Offert efter ritning» så att rubriken matchar texten om offertens mängd per dimension och frakt (live).
 
 ## 🟢 2026-11-26 — Marknadskritikens punkter «utan ägaren» (live)

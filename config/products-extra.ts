@@ -8,7 +8,7 @@ export const extraProducts: Product[] = [
     h1: "Grundarmering – all armering till platta på mark i en leverans",
     metaTitle: "Grundarmering – komplett armering till husgrund",
     metaDescription:
-      "All armering till platta på mark i en offert: nät, kantbalksarmering, hörnjärn, distanser och najtråd efter ritning. Skicka ritningen – få offert.",
+      "All armering till platta på mark i en offert: nät, kantbalksarmering, hörnjärn, distanser och najtråd efter ritning. Offert normalt inom en arbetsdag.",
     intro:
       "Nät, kantbalksarmering, hörnjärn, distanser och najtråd till din platta på mark – i en offert och en leverans. Skicka konstruktionsritningen eller plattans mått så räknar vi mängderna, märker allt per position och levererar i hela Sverige.",
     keywords: [

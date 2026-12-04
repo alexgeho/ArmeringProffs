@@ -104,8 +104,9 @@ function renderBlock(b: Block, i: number) {
 }
 
 /**
- * Artiklar med offertformulär i mitten och i slutet i stället för CTA-rutorna:
- * de 10 mest besökta guiderna (GSC 28 dagar, 15.10–11.11.2026).
+ * Offertformuläret står i slutet av ALLA artiklar (SEO-plan 04.12: tidigare bara i 10 av 101).
+ * De 10 mest besökta guiderna (GSC 28 dagar, 15.10–11.11.2026) har dessutom formuläret i mitten
+ * i stället för CTA-rutan.
  */
 const formPosts = new Set([
   "bocka-armeringsjarn",
@@ -229,17 +230,10 @@ export default async function PostPage({
             </div>
           )}
 
-          {withForm && <OffertForm as="h2" source={`blogg-${p.slug}-slut`} className="mt-12" />}
-          {!withForm && <Panel className="mt-12">
-            <h2 className="type-h4 text-ink">Behöver du armering till ditt projekt?</h2>
-            <p className="mt-2 text-ink-soft">Vi tillverkar och levererar prefab armering i hela Sverige. Skicka din bockningslista för offert.</p>
-            <div className="mt-4 flex flex-wrap items-center gap-4">
-              <Button href="/offert">Begär offert <IconArrow className="h-4 w-4" /></Button>
-              {p.target && (
-                <ArrowLink href={p.target.href}>{p.target.label}</ArrowLink>
-              )}
-            </div>
-          </Panel>}
+          <OffertForm as="h2" source={`blogg-${p.slug}-slut`} className="mt-12" />
+          {!withForm && p.target && (
+            <ArrowLink href={p.target.href} className="mt-6">{p.target.label}</ArrowLink>
+          )}
         </Container>
       </article>
 

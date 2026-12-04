@@ -142,7 +142,7 @@ const baseProducts: Product[] = [
     h1: "Armeringskorgar – prefab korgar till balk, pelare, påle och plint",
     metaTitle: "Armeringskorgar efter ritning – klara att lyfta ner i formen",
     metaDescription:
-      "Armeringskorgar efter ritning till balkar, pelare, pålar, plintar och kantbalk – svetsade eller najade, märkta per position. Skicka ritningen – få offert.",
+      "Armeringskorgar efter ritning till balkar, pelare, pålar, plintar och kantbalk – svetsade eller najade, märkta. Offert normalt inom en arbetsdag.",
     intro:
       "Vi bygger armeringskorgar efter din konstruktionsritning – huvudjärn och byglar färdigt sammanfogade, så att korgen lyfts på plats och gjuts in. Kortare tid i formen och jämnare kvalitet än att naja allt på bygget. Märkt per position och levererat i hela Sverige.",
     // TODO [OWNER]: lägg produktfoto. Skicka horisontell bild ≥1600px (rebar cage /
@@ -395,7 +395,7 @@ const baseProducts: Product[] = [
     slug: "svetsad-armering",
     name: "Specialnät & svetsad armering",
     h1: "Svetsad armering – specialnät och svetsade mattor efter mått",
-    metaTitle: "Specialnät och svetsad armering efter mått",
+    metaTitle: "Svetsad armering och specialnät efter mått",
     metaDescription:
       "Svetsad armering och specialnät med den maskvidd, tråd och de mått ritningen kräver – färre skarvar och mindre kap på bygget. Skicka måtten, få offert.",
     intro:
@@ -626,7 +626,7 @@ const baseProducts: Product[] = [
     h1: "Armeringsbyglar – färdiga byglar och hakar efter mått",
     metaTitle: "Armeringsbyglar Ø6–Ø16 efter mått – märkta per position",
     metaDescription:
-      "Armeringsbyglar efter mått i B500B: slutna byglar, U-byglar, kantbalksbyglar och hakar i serie, buntade per position. Skicka listan – få offert.",
+      "Armeringsbyglar efter mått i B500B: slutna byglar, U-byglar, kantbalksbyglar och hakar i serie, buntade per position. Offert normalt inom en arbetsdag.",
     intro:
       "Färdiga armeringsbyglar efter dina mått – slutna byglar, U-byglar, kantbalksbyglar, trappbyglar och hakar i kamstål B500B. Serietillverkade med samma mått på varje bygel, buntade och märkta per position och levererade på pall till bygget eller elementfabriken.",
     keywords: [
