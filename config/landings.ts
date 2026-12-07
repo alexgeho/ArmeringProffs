@@ -82,7 +82,7 @@ const baseLandings: Landing[] = [
       },
       {
         heading: "Dokumentation och spårbarhet",
-        text: "Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen, vilket underlättar egenkontroll och klimatdeklaration. Armeringsstål har i regel ingen CE-märkning eftersom SS-EN 10080 inte är harmoniserad – i Sverige hänvisar man i stället till SS 212540 och materialcertifikat. Vad ni kan begära står i [CE-märkning och certifikat för armering](/blogg/ce-markning-certifikat-armering) och [armeringens klimatavtryck](/blogg/armering-klimatavtryck). Utförandet på plats följer SS-EN 13670 och dimensioneringen Eurokod 2, som i Sverige tillämpas med Boverkets föreskrifter BFS 2024:6.",
+        text: "Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen, vilket underlättar egenkontroll och klimatdeklaration. Armeringsstål har i regel ingen CE-märkning eftersom SS-EN 10080 inte är harmoniserad – i Sverige hänvisar man i stället till SS 212540 och materialcertifikat. Vad ni kan begära står i [CE-märkning och certifikat för armering](/blogg/ce-markning-certifikat-armering) och [armeringens klimatavtryck](/blogg/armering-klimatavtryck). Utförandet på plats följer SS-EN 13670 och dimensioneringen Eurokod 2, som i Sverige tillämpas med Boverkets föreskrifter BFS 2024:6.",
       },
       {
         heading: "Så väljer ni armeringsleverantör",
@@ -104,7 +104,7 @@ const baseLandings: Landing[] = [
       { q: "Kan ni lämna pris inför ett anbud?", a: "Ja. Skicka förfrågningsunderlaget så lämnar vi offert på hela armeringen eller per etapp." },
       { q: "Hur snabbt får vi offert?", a: "Skicka underlaget via offertformuläret så återkommer vi normalt inom en arbetsdag med pris och leveranstid." },
       { q: "Hur räknas frakten?", a: "Efter mängd och leveransort, utan fast fraktavgift. Frakten anges i offerten." },
-      { q: "Får vi materialcertifikat?", a: "Ja. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen." },
+      { q: "Får vi materialcertifikat?", a: "Ja. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen." },
       { q: "Kan ni även lägga armeringen?", a: "Ja. Armeringsmontage i hela Sverige står som en egen post i offerten." },
     ],
   },
@@ -138,7 +138,7 @@ const baseLandings: Landing[] = [
     body: [
       {
         heading: "Varför prefab?",
-        text: "Att kapa och bocka armering på bygget tar tid, kräver utrymme och ger spill. Med prefab görs jobbet i verkstad efter ritningen, och på bygget återstår bara att lägga och naja. Det ger rätt mått, mindre spill och kortare montagetid. Grunden är [klippt och bockad armering](/produkter/klippt-och-bockad) i kamstål B500B – levererat märkt per position, eller som [inläggningsfärdig ILF-armering](/tjanster/ilf-armering). Det passar både villabyggare och [byggentreprenörer](/armering-for-byggentreprenorer).",
+        text: "Att kapa och bocka armering på bygget tar tid, kräver utrymme och ger spill. Med prefab görs jobbet i verkstad efter ritningen, och på bygget återstår bara att lägga och naja. Det ger rätt mått, mindre spill och kortare montagetid. Grunden är [klippt och bockad armering](/produkter/klippt-och-bockad) i kamstål B500B – levererad märkt per position, eller som [inläggningsfärdig ILF-armering](/tjanster/ilf-armering). Det passar både villabyggare och [byggentreprenörer](/armering-for-byggentreprenorer).",
         table: {
           head: ["Moment", "Prefab armering", "Kapa och bocka på bygget"],
           rows: [
@@ -189,7 +189,7 @@ const baseLandings: Landing[] = [
       },
       {
         heading: "Kvalitet och normer",
-        text: "Kamstålet följer SS-EN 10080 och SS 212540. Bockningsradier följer Eurokod 2 (SS-EN 1992-1-1), som i Sverige tillämpas med Boverkets föreskrifter BFS 2024:6, eller den större radie som ritningen anger. Toleranser och utförande på plats regleras av SS-EN 13670. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen, vilket ofta efterfrågas i [offentliga projekt](/armering-offentlig-upphandling). Dimensioneringen är konstruktörens – vi tillverkar exakt efter ritningen och stämmer av oklarheter innan tillverkning. Mer för dig som ritar finns under [armering för konstruktörer](/armering-for-konstruktorer).",
+        text: "Kamstålet följer SS-EN 10080 och SS 212540. Bockningsradier följer Eurokod 2 (SS-EN 1992-1-1), som i Sverige tillämpas med Boverkets föreskrifter BFS 2024:6, eller den större radie som ritningen anger. Toleranser och utförande på plats regleras av SS-EN 13670. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen, vilket ofta efterfrågas i [offentliga projekt](/armering-offentlig-upphandling). Dimensioneringen är konstruktörens – vi tillverkar exakt efter ritningen och stämmer av oklarheter innan tillverkning. Mer för dig som ritar finns under [armering för konstruktörer](/armering-for-konstruktorer).",
       },
       {
         heading: "Så beställer du",

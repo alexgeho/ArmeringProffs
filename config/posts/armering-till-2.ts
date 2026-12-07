@@ -33,11 +33,11 @@ export const armeringTill2: Post[] = [
       { type: "table", head: ["Del", "Uppgift", "Typisk armering"], rows: [
         ["Pelarfundament (plintar)", "Tar stommens punktlaster och fästbultar", "Plintkorg eller bottenmatta Ø12–Ø20 i två riktningar, byglar, ingjutna bultar"],
         ["Kantbalk / grundsula", "Bär väggar, tar vind och frostlast", "Längsjärn Ø12–Ø16 + byglar Ø8–Ø10, förankring mot golvplattan"],
-        ["Golvplatta", "Truckar, ställage, krympning", "Nät i en eller två lager, ofta Ø8–Ø12 c/c 150, alternativt stålfiber"],
+        ["Golvplatta", "Truckar, ställage, krympning", "Nät i ett eller två lager, ofta Ø8–Ø12 c/c 150, alternativt stålfiber"],
       ], caption: "Typvärden för vanliga lagerhallar – konstruktören avgör dimension och c/c i varje projekt." },
 
       { type: "h2", text: "Pelarfundament – där lasten koncentreras"  },
-      { type: "p", text: "Stålpelarna står på separata fundament med ingjutna ankarbultar. Fundamentet sprider pelarlasten ut i marken och tar dessutom moment och lyftkrafter från vind. Armeringen läggs som en bottenmatta i båda riktningar, ofta kompletterad med en överkantsmatta och byglar som håller ihop fundamentet."  },
+      { type: "p", text: "Stålpelarna står på separata fundament med ingjutna ankarbultar. Fundamentet sprider pelarlasten ut i marken och tar dessutom moment och lyftkrafter från vind. Armeringen läggs som en bottenmatta i båda riktningarna, ofta kompletterad med en överkantsmatta och byglar som håller ihop fundamentet."  },
       { type: "p", text: "Har hallen tjugo eller fyrtio likadana fundament lönar det sig att beställa färdiga korgar. Bultgrupperna ska passa korgen – lämna därför bultritningen tillsammans med armeringsritningen så att inga järn krockar med bultarna."  },
 
       { type: "h2", text: "Kantbalk och sula under väggarna"  },
@@ -325,7 +325,7 @@ export const armeringTill2: Post[] = [
         ["Minsta armeringsmängd", "Det största av 0,10·NEd/fyd och 0,002·Ac"],
         ["Största armeringsmängd", "0,04·Ac utanför skarvar (dubbelt i skarvzon)"],
         ["Bygeldiameter", "Minst 6 mm och minst ¼ av största längsjärnets diameter"],
-        ["Största bygelavstånd", "Minsta av 20 × minsta längsjärn, pelarens minsta mått och 400 mm"],
+        ["Största bygelavstånd", "Det minsta av 20 × minsta längsjärn, pelarens minsta mått och 400 mm"],
         ["Förtätade byglar", "Avståndet × 0,6 nära balk/platta och i skarvar för järn > Ø14"],
         ["Ostagade längsjärn", "Högst 150 mm från ett järn som hålls av bygel"],
       ], caption: "SS-EN 1992-1-1 avsnitt 9.5, rekommenderade värden. Konstruktören avgör." },
@@ -546,7 +546,7 @@ export const armeringTill2: Post[] = [
       "stolpfundament armeringskorg",
     ],
     content: [
-      { type: "p", text: "Ett stolpfundament är ett litet punktfundament som bär en enskild stolpe – till en carport, ett skärmtak, en pergola, ett plank, en grind eller en belysningsstolpe – ett staket av stående kamstänger beskrivs i stället under [staket av armeringsjärn](/armeringsjarn-staket). Till skillnad från en plint under en byggnad tar stolpfundamentet ofta mer moment än vertikal last: vinden vill välta stolpen, och fundamentet ska hålla emot."  },
+      { type: "p", text: "Ett stolpfundament är ett litet punktfundament som bär en enskild stolpe – till en carport, ett skärmtak, en pergola, ett plank, en grind eller en belysningsstolpe. Ett staket av stående kamstänger beskrivs i stället under [staket av armeringsjärn](/armeringsjarn-staket). Till skillnad från en plint under en byggnad tar stolpfundamentet ofta mer moment än vertikal last: vinden vill välta stolpen, och fundamentet ska hålla emot."  },
       { type: "p", text: "Har du många fundament är färdiga [plintkorgar](/produkter/plintkorgar) det snabbaste sättet att få rätt armering i varje gjutning – så levererar vi till [markentreprenörer](/armering-for-markentreprenorer), med korgarna märkta per fundamenttyp. Plintar under hus och attefallshus beskrivs i guiden om [armering till plintar](/blogg/armering-till-plintar)."  },
 
       { type: "h2", text: "Typlösningar"  },
@@ -554,8 +554,8 @@ export const armeringTill2: Post[] = [
         ["Staketstolpe, lätt plank", "Rör Ø150–200 mm", "Ofta oarmerat eller 1–2 järn Ø10"],
         ["Carport, skärmtak, pergola", "Rör Ø200–300 mm eller gjuten plint", "4 Ø10–Ø12 längs + byglar Ø6–Ø8 c/c 200–300"],
         ["Grindstolpe, tungt plank (vindlast)", "Större plint med bredare fot", "Korg 4–6 Ø12 + bottenmatta i foten"],
-        ["Belysnings- och flaggstång", "Enligt leverantörens fundamentritning", "Korg + ingjuten bultgrupp"],
-      ], caption: "Typvärden för vanliga privata projekt. Vid tak, snö- och vindlast avgör konstruktören eller leverantörens anvisning." },
+        ["Belysningsstolpe och flaggstång", "Enligt leverantörens fundamentritning", "Korg + ingjuten bultgrupp"],
+      ], caption: "Typvärden för vanliga privata projekt. Vid tak-, snö- och vindlast avgör konstruktören eller leverantörens anvisning." },
 
       { type: "h2", text: "Frostfritt djup eller isolering"  },
       { type: "p", text: "Tjälen kan lyfta ett fundament som står för grunt. Stolpfundament grundläggs därför på frostfritt djup, eller på ett isolerat och dränerat underlag. Frostdjupet varierar mycket mellan södra Sverige och Norrland och med marktyp – lera och silt är mer tjällyftande än grus. En armerad korg gör fundamentet sammanhållet, men hindrar inte tjällyftning om grundläggningen är för grund."  },
@@ -917,7 +917,7 @@ export const armeringTill2: Post[] = [
       { type: "h2", text: "Logistik till vindparken"  },
       { type: "p", text: "Vindparker ligger ofta på skogsvägar långt från tätort, och gjutningarna styrs av väder och kranplanering. Det som gör skillnad för entreprenören:"  },
       { type: "ol", items: [
-        "Leverans i den ordning armeringen monteras – underkant, skjuv, överkant.",
+        "Leverans i den ordning armeringen monteras – underkant, skjuvarmering, överkant.",
         "Buntar märkta per position och fundament, så att inget behöver sorteras på plats.",
         "Frakt planerad efter vägens bärighet och mottagningen på plats.",
         "En kontakt som tar ändringar när ritningen revideras.",
@@ -1040,7 +1040,7 @@ export const armeringTill2: Post[] = [
 
       { type: "h2", text: "Tre sätt att bygga plattan"  },
       { type: "table", head: ["Utförande", "Hur lasten går", "Huvudarmering"], rows: [
-        ["Platta direkt på pålar", "Plattan spänner mellan pålarna i båda riktningar", "Nät/järn i över- och underkant, förstärkning över pålhuvuden"],
+        ["Platta direkt på pålar", "Plattan spänner mellan pålarna i båda riktningarna", "Nät/järn i över- och underkant, förstärkning över pålhuvuden"],
         ["Platta på grundbalkar", "Plattan bärs av balkar som går mellan pålplintar", "Balkkorgar, plintkorgar, plattan armerad som bjälklag"],
         ["Pålplintar under bärande linjer", "Pålgrupper under väggar och pelare", "Plintkorgar över varje pålgrupp, kantbalk/grundbalk mellan"],
       ], caption: "Typlösningar. Geotekniker och konstruktör väljer system." },
@@ -1061,7 +1061,7 @@ export const armeringTill2: Post[] = [
       { type: "p", text: "Mer om korgarnas uppbyggnad finns i guiden om [armeringskorgar](/blogg/armeringskorgar-palarmering)."  },
 
       { type: "h2", text: "Toleranser för pålarna"  },
-      { type: "p", text: "Pålar hamnar sällan exakt där ritningen säger. Efter pålningen mäts pålarnas verkliga läge in, och konstruktören bedömer om avvikelserna kräver extra armering eller ändrade plintar. Beställ därför plintkorgarna när pålarna är inmätta, eller planera en tolerans i korgarnas mått."  },
+      { type: "p", text: "Pålar hamnar sällan exakt där ritningen säger. Efter pålningen mäts pålarnas verkliga läge in, och konstruktören bedömer om avvikelserna kräver extra armering eller ändrade plintar. Beställ därför plintkorgarna när pålarna är inmätta, eller planera in en tolerans i korgarnas mått."  },
 
       { type: "h2", text: "Märkning och leverans"  },
       { type: "p", text: "En pålad grund kan ha hundratals plintar som liknar varandra men inte är identiska. Märkning per plint och leverans i monteringsordning sparar mycket tid – särskilt när några plintar har fått ändrade mått efter inmätningen."  },

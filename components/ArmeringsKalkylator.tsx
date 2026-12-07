@@ -68,7 +68,7 @@ export function ArmeringsKalkylator() {
       if (r.k) lines.push(`• Kantjärn Ø${r.kd}: ca ${fmt(r.k.lm)} lpm (${kantAntal} järn runt om, ${fmt(r.k.kg)} kg)`);
       lines.push(`• Distanser: ca ${r.m.spacers} st · Najtråd: ca ${fmt(r.m.tieWireKg, 1)} kg`);
     } else {
-      lines.push(`• Kamjärn Ø${dia} c/c ${cc} mm, ${barLayers} lager, båda riktningar, täckskikt ${toNumber(cover)} mm`);
+      lines.push(`• Kamjärn Ø${dia} c/c ${cc} mm, ${barLayers} lager, båda riktningarna, täckskikt ${toNumber(cover)} mm`);
       lines.push(`• ${r.b.x.count} st à ${fmt(r.b.x.len, 2)} m + ${r.b.y.count} st à ${fmt(r.b.y.len, 2)} m per lager`);
       lines.push(`• Totalt ca ${fmt(r.b.lm)} lpm = ${fmt(r.b.kg)} kg (≈ ${r.b.stockBars} st ${stock} m-stänger)`);
     }
@@ -151,7 +151,7 @@ export function ArmeringsKalkylator() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <SelectField label="Lager" value={String(barLayers)} onChange={(v) => setBarLayers(v === "2" ? 2 : 1)}>
-                  <option value="1">1 lager (båda riktningar)</option>
+                  <option value="1">1 lager (båda riktningarna)</option>
                   <option value="2">2 lager (över + under)</option>
                 </SelectField>
                 <NumField label="Täckskikt (mm)" value={cover} onChange={setCover} placeholder="50" />

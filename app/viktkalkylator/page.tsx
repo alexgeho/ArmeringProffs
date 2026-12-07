@@ -36,7 +36,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Varför skiljer sig verklig vikt från kalkylatorn?",
-    a: "Kalkylatorn ger teoretisk vikt. Standarden för armeringsstål tillåter en viss avvikelse i vikt per meter, och ribborna gör att verklig vikt kan skilja något. För frakt och offert räcker den teoretiska vikten.",
+    a: "Kalkylatorn ger teoretisk vikt. Standarden för armeringsstål tillåter en viss avvikelse i vikt per meter, och ribborna gör att verklig vikt kan skilja sig något. För frakt och offert räcker den teoretiska vikten.",
   },
 ];
 

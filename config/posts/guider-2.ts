@@ -36,7 +36,7 @@ export const guider2: Post[] = [
           ["Gjutna väggar", "40–100", "Mer i källar- och stödmurar"],
           ["Stödmur", "60–120", "Beror på höjd och jordtryck"],
           ["Bjälklag", "80–150", "Över- och underkantsarmering"],
-          ["Balkar", "150–250", "Mycket byglar och huvudjärn"],
+          ["Balkar", "150–250", "Många byglar och huvudjärn"],
           ["Pelare", "150–300", "Grova längsjärn och täta byglar"],
         ],
       },
@@ -50,7 +50,7 @@ export const guider2: Post[] = [
         "Lägg till kantjärn, byglar, förstärkningar och cirka 10–15 % för skarvöverlapp.",
       ] },
       { type: "table",
-        caption: "Vikt per m² för ett nätlager (båda riktningar, utan överlapp).",
+        caption: "Vikt per m² för ett nätlager (båda riktningarna, utan överlapp).",
         head: ["Dimension och c/c", "kg/m²", "kg/m³ vid 100 mm platta"],
         rows: [
           ["Ø8 c200", "4,0", "40"],
@@ -72,7 +72,7 @@ export const guider2: Post[] = [
       ] },
 
       { type: "h2", text: "Fallgropar i tidiga kalkyler" },
-      { type: "p", text: "Det vanligaste felet är att använda ett enda kg/m³-värde för hela byggnaden. En villaplatta kan landa på 40 kg/m³ medan kantbalkarna i samma platta ligger på över 100 kg/m³. Räkna därför delarna var för sig. Glöm inte heller skarvar och spill, och tillbehör som distanser och najtråd, som inte syns i kg/m³ men i kostnaden." },
+      { type: "p", text: "Det vanligaste felet är att använda ett enda kg/m³-värde för hela byggnaden. En villaplatta kan landa på 40 kg/m³ medan kantbalkarna i samma platta ligger på över 100 kg/m³. Räkna därför delarna var för sig. Glöm inte heller skarvar och spill, och tillbehör som distanser och najtråd, som inte syns i kg/m³ men väl i kostnaden." },
       { type: "p", text: "Kg/m³ ska heller aldrig användas för att bestämma armeringen. Den siffran är en följd av dimensioneringen, inte ett mått på om konstruktionen håller." },
 
       { type: "h2", text: "Exempel: villaplatta 10 × 12 m" },
@@ -204,7 +204,7 @@ export const guider2: Post[] = [
       ] },
 
       { type: "h2", text: "Sortera och behåll märkningen" },
-      { type: "p", text: "Varje bunt klippt och bockad armering har en etikett med position enligt bockningslistan. Låt etiketterna sitta kvar tills järnen monteras. Sorterad armering går att plocka direkt mot ritningen, medan omärkta järn måste mätas om – och då blir fel lätt. Läs mer om hur [bockningslistan](/blogg/bockningslista-sa-gor-du) och positionsnumren hänger ihop." },
+      { type: "p", text: "Varje bunt klippt och bockad armering har en etikett med position enligt bockningslistan. Låt etiketterna sitta kvar tills järnen monteras. Sorterad armering går att plocka direkt mot ritningen, medan omärkta järn måste mätas om – och då blir det lätt fel. Läs mer om hur [bockningslistan](/blogg/bockningslista-sa-gor-du) och positionsnumren hänger ihop." },
       { type: "table",
         caption: "Praktiska råd per typ av armering.",
         head: ["Typ", "Lagring", "Tänk på"],
@@ -213,7 +213,7 @@ export const guider2: Post[] = [
           ["Bockade järn och byglar", "I buntar per position med etikett", "Stapla inte tunga buntar på lätta byglar"],
           ["Armeringsnät", "Plant på reglar, i högar per nättyp", "Lyft hela högen med lyftok eller stroppar på flera punkter"],
           ["Armeringskorgar", "På underlag, inte i högar", "Lyft i angivna lyftpunkter så att korgen inte vrids"],
-          ["Distanser och najtråd", "Torrt, gärna i container", "Plastdistanser blir sköra i solen över tid"],
+          ["Distanser och najtråd", "Torrt, gärna i container", "Plastdistanser blir sköra i solen med tiden"],
         ],
       },
 
@@ -226,7 +226,7 @@ export const guider2: Post[] = [
         "Lyft långa järn i flera punkter så att de inte böjs.",
         "Lyft aldrig i najtråd eller enstaka svetspunkter på nät och korgar.",
         "Håll dig utanför lastens fallområde och styr med styrlina.",
-        "Bär långa järn två personer och se upp för fjädrande ändar.",
+        "Låt två personer bära långa järn och se upp för fjädrande ändar.",
       ] },
 
       { type: "h2", text: "Ta emot leveransen" },
@@ -264,7 +264,7 @@ export const guider2: Post[] = [
     metaDescription:
       "Armering vintertid: regler för bockning under −5 °C, is och snö på armeringen, tjälad mark, uppvärmning och planering av vintergjutning. Praktiska råd.",
     excerpt:
-      "Det går att armera och gjuta på vintern, men kyla ställer krav. Här är vad som gäller för bockning, is på armeringen, underlaget och planeringen.",
+      "Det går att armera och gjuta på vintern, men kyla ställer krav. Här går vi igenom vad som gäller för bockning, is på armeringen, underlaget och planeringen.",
     date: "2026-10-09",
     readingMinutes: 5,
     keywords: [
@@ -293,7 +293,7 @@ export const guider2: Post[] = [
       },
 
       { type: "h2", text: "Is och snö på armeringen" },
-      { type: "p", text: "Armering och form ska vara fria från is och snö när betongen gjuts. Is försämrar vidhäftningen och tinar sedan till vatten i betongen. Ta bort snö innan den hinner packas och smälta is med varmluft eller täckning med värme. Använd inte salt eller tösalt på armeringen – klorider ökar risken för korrosion." },
+      { type: "p", text: "Armering och form ska vara fria från is och snö när betongen gjuts. Is försämrar vidhäftningen och tinar sedan till vatten i betongen. Ta bort snö innan den hinner packas och smält is med varmluft eller täckning med värme. Använd inte salt eller tösalt på armeringen – klorider ökar risken för korrosion." },
 
       { type: "h2", text: "Underlaget – ingen gjutning på tjäle" },
       { type: "p", text: "En platta får inte gjutas på tjälad mark eller mot frusen makadam. När tjälen går ur kan underlaget sätta sig och plattan spricka. Skydda underlaget med isolering eller täckning innan armeringen läggs och värm vid behov upp det före gjutning. Distanser och nät ska stå på ett stabilt underlag – inte på snö som sjunker undan." },
@@ -383,7 +383,7 @@ export const guider2: Post[] = [
       { type: "p", text: "Sedan 2022 ska de flesta nya byggnader som kräver bygglov ha en klimatdeklaration till Boverket. Den omfattar byggskedet och materialen, där armering ingår. Byggherren kan använda generiska värden från Boverkets klimatdatabas eller produktspecifika värden från en EPD. Produktspecifika värden kan ge ett bättre resultat om stålet har lägre klimatpåverkan än det generiska värdet." },
 
       { type: "h2", text: "CBAM – klimattull på importerat stål" },
-      { type: "p", text: "CBAM (Carbon Border Adjustment Mechanism) är EU:s koldioxidjustering vid gränsen. Den gäller import av bland annat järn och stål – inklusive armeringsstänger – från länder utanför EU. Övergångsperioden 2023–2025 innebar bara rapportering. Sedan 1 januari 2026 gäller den slutliga perioden: importören ska vara godkänd CBAM-deklarant och betala för de inbäddade utsläppen med CBAM-certifikat. Enligt ändringsförordningen (EU) 2025/2083 säljs certifikaten för 2026 års import från februari 2027, och importörer under 50 ton CBAM-varor per år är undantagna. Stål som tillverkas inom EU omfattas av EU:s utsläppshandel i stället för CBAM. Reglerna justeras fortfarande, så kontrollera aktuellt läge (uppgifterna gäller oktober 2026)." },
+      { type: "p", text: "CBAM (Carbon Border Adjustment Mechanism) är EU:s koldioxidjustering vid gränsen. Den gäller import av bland annat järn och stål – inklusive armeringsstänger – från länder utanför EU. Övergångsperioden 2023–2025 innebar bara rapportering. Sedan den 1 januari 2026 gäller den slutliga perioden: importören ska vara godkänd CBAM-deklarant och betala för de inbäddade utsläppen med CBAM-certifikat. Enligt ändringsförordningen (EU) 2025/2083 säljs certifikaten för 2026 års import från februari 2027, och importörer under 50 ton CBAM-varor per år är undantagna. Stål som tillverkas inom EU omfattas av EU:s utsläppshandel i stället för CBAM. Reglerna justeras fortfarande, så kontrollera aktuellt läge (uppgifterna gäller oktober 2026)." },
       { type: "p", text: "För dig som köpare innebär CBAM framför allt att stålets ursprung och utsläppsdata blir viktigare – och att priset på importerat stål från länder med höga utsläpp kan påverkas." },
 
       { type: "h2", text: "Minska klimatavtrycket i ditt projekt" },
@@ -516,7 +516,7 @@ export const guider2: Post[] = [
       "armeringsritning villa",
     ],
     content: [
-      { type: "p", text: "En villagrund – oftast en platta på mark med kantbalkar – kräver armering som stämmer med konstruktionsritningen och kommer till bygget i rätt tid. Med en tydlig plan slipper du både väntan och felbeställningar. Det mesta av armeringen kan beställas som färdig [grundarmering](/produkter/grundarmering): nät, [kantbalksarmering](/produkter/villakorg-kantbalksarmering) och klippt och bockade järn i ett paket." },
+      { type: "p", text: "En villagrund – oftast en platta på mark med kantbalkar – kräver armering som stämmer med konstruktionsritningen och kommer till bygget i rätt tid. Med en tydlig plan slipper du både väntan och felbeställningar. Det mesta av armeringen kan beställas som färdig [grundarmering](/produkter/grundarmering): nät, [kantbalksarmering](/produkter/villakorg-kantbalksarmering) och klippta och bockade järn i ett paket." },
 
       { type: "h2", text: "Steg 1: Konstruktionsritning" },
       { type: "p", text: "Utgångspunkten är [konstruktörens](/armering-for-konstruktorer/) ritning för grunden. Den visar plattans tjocklek, nättyp, kantbalkens form, extraarmering under bärande väggar och täckskikt. Husleverantörer levererar ofta grundritningen med husbeställningen. Saknas den behöver du anlita en konstruktör – armeringen ska dimensioneras, inte gissas." },
@@ -536,7 +536,7 @@ export const guider2: Post[] = [
         rows: [
           ["Konstruktionsritning för grund", "Konstruktör / husleverantör", "Före tekniskt samråd och startbesked"],
           ["Armeringsspecifikation", "Konstruktör, leverantör eller du", "När ritningen är fastställd"],
-          ["Offert och order", "Du och leverantören", "I god tid före markarbetet är klart"],
+          ["Offert och order", "Du och leverantören", "I god tid innan markarbetet är klart"],
           ["Markarbete, isolering, kantelement", "Markentreprenör", "Före leverans"],
           ["Leverans av armering", "Leverantören", "När underlaget är klart"],
           ["Montage och najning", "Du eller montör", "Efter leverans"],
@@ -547,7 +547,7 @@ export const guider2: Post[] = [
 
       { type: "h2", text: "Steg 4: Förbered bygget" },
       { type: "ul", items: [
-        "Markarbete, dränering och makadam klart och avjämnat.",
+        "Markarbete, dränering och makadam klara och avjämnade.",
         "Cellplast och kantelement lagda enligt ritning.",
         "Rör och genomföringar för avlopp och el på plats.",
         "Upplag för armeringen och fri väg för lastbil.",
@@ -596,7 +596,7 @@ export const guider2: Post[] = [
     metaDescription:
       "När behövs dubbelt armeringsnät i en platta? Så placeras över- och undernät, vilka distanser som krävs och hur du räknar höjden mellan näten. Med exempel.",
     excerpt:
-      "Två lager nät används när plattan måste ta upp moment eller sprickor både i under- och överkant. Här är när det behövs, hur näten placeras och hur avståndet räknas.",
+      "Två lager nät används när plattan måste ta upp moment eller sprickor i både under- och överkant. Här är när det behövs, hur näten placeras och hur avståndet räknas.",
     date: "2026-10-09",
     readingMinutes: 5,
     keywords: [
@@ -626,7 +626,7 @@ export const guider2: Post[] = [
       { type: "h2", text: "Räkna höjden mellan näten" },
       { type: "p", text: "Övernätet bärs upp av distanser som står på undernätet eller underlaget, till exempel armeringsstolar, distansstegar eller bockade järn. Höjden räknas från plattans tjocklek minus täckskikt och nätens egna tjocklek." },
       { type: "table",
-        caption: "Exempel: platta 200 mm, täckskikt 30 mm i båda ytor, nät Ø10 (ett nät = två järn ≈ 20 mm).",
+        caption: "Exempel: platta 200 mm, täckskikt 30 mm i båda ytorna, nät Ø10 (ett nät = två järn ≈ 20 mm).",
         head: ["Del", "mm"],
         rows: [
           ["Plattans tjocklek", "200"],
@@ -662,13 +662,13 @@ export const guider2: Post[] = [
       { type: "p", text: "Två lager nät är inte samma sak som ett grövre nät. Ett grövre nät i mitten av plattan ökar mängden stål men hjälper inte mot sprickor i ytan eller moment i överkant. Därför anger konstruktören läget för varje lager och inte bara nättypen. Ibland kombineras ett nät i underkant med lösa järn i överkant över stöd, där övre armering bara behövs lokalt." },
 
       { type: "h2", text: "Planera leveransen" },
-      { type: "p", text: "Två nätlager innebär dubbla mängder nät och fler stöd. Beställ distanser och stöd för båda lagren tillsammans med näten, och be om leverans i den ordning de ska läggas: undernät och distanser först, sedan stöd och övernät. Specialnät efter mått minskar kapning och överlapp, särskilt i plattor med många hörn eller urtag." },
+      { type: "p", text: "Två nätlager innebär dubbel mängd nät och fler stöd. Beställ distanser och stöd för båda lagren tillsammans med näten, och be om leverans i den ordning de ska läggas: undernät och distanser först, sedan stöd och övernät. Specialnät efter mått minskar kapning och överlapp, särskilt i plattor med många hörn eller urtag." },
 
       { type: "h2", text: "Nät och distanser i samma leverans" },
       { type: "p", text: "Vi levererar [armeringsnät](/produkter/armeringsnat) – standardnät och specialnät efter mått – tillsammans med stöd och distanser för båda lagren. Skicka ritning eller mängd via [offertformuläret](/offert) så räknar vi fram nät, överlapp och tillbehör." },
     ],
     faqs: [
-      { q: "När behövs dubbelt armeringsnät?", a: "När plattan får moment i både under- och överkant, vid krav på sprickbegränsning i båda ytor, i tjocka och tungt belastade plattor samt i vattentäta konstruktioner. Konstruktören avgör." },
+      { q: "När behövs dubbelt armeringsnät?", a: "När plattan får moment i både under- och överkant, vid krav på sprickbegränsning i båda ytorna, i tjocka och tungt belastade plattor samt i vattentäta konstruktioner. Konstruktören avgör." },
       { q: "Hur högt ska övernätet ligga?", a: "Plattans tjocklek minus täckskikt i överkant och nätets tjocklek ger nätets underkant. I en 200 mm platta med 30 mm täckskikt och Ø10-nät blir det cirka 100 mm mellan näten." },
       { q: "Vad bär upp det övre nätet?", a: "Armeringsstolar, distansstegar eller bockade järn som står på undernätet eller underlaget, monterade tätt nog att nätet inte sviktar." },
       { q: "Ska skarvarna i två nätlager ligga på samma ställe?", a: "Nej, skarvarna förskjuts mellan lagren så att det inte bildas en svag zon." },
@@ -743,7 +743,7 @@ export const guider2: Post[] = [
       { type: "p", text: "Rör, brunnar och genomföringar som inte finns på konstruktionsritningen är en vanlig orsak till kapad armering. Stäm av VVS- och elritningar mot armeringsritningen innan armeringen beställs, så att håltagningar och ersättningsjärn kommer med från början. Sena ändringar bör alltid stämmas av med konstruktören." },
 
       { type: "h2", text: "Väggar med dörr- och fönsteröppningar" },
-      { type: "p", text: "I gjutna väggar armeras ovanför öppningar som en balk. Konstruktören anger ofta raka järn i underkant av överliggaren, förankrade förbi öppningens sidor, och byglar i öppningens kanter. Vid sidorna läggs vertikala ersättningsjärn för de järn som öppningen tar bort. I hörnen läggs diagonaljärn i båda väggens ytor. Detaljerna blir många och likartade, vilket gör dem lämpliga att beställa färdigbockade efter positionsnummer." },
+      { type: "p", text: "I gjutna väggar armeras partiet ovanför öppningar som en balk. Konstruktören anger ofta raka järn i underkant av överliggaren, förankrade förbi öppningens sidor, och byglar i öppningens kanter. Vid sidorna läggs vertikala ersättningsjärn för de järn som öppningen tar bort. I hörnen läggs diagonaljärn i båda väggens ytor. Detaljerna blir många och likartade, vilket gör dem lämpliga att beställa färdigbockade efter positionsnummer." },
 
       { type: "h2", text: "Hörn och öppningar färdigbockade" },
       { type: "p", text: "Hörnjärn, U-byglar och ersättningsjärn är typiska detaljer där tid och precision vinns med maskinbockning. Vi tillverkar [klippt och bockad armering](/produkter/klippt-och-bockad) efter din ritning eller bockningslista, märkt per position. Begär offert via [offertformuläret](/offert)." },
@@ -797,7 +797,7 @@ export const guider2: Post[] = [
       },
 
       { type: "h2", text: "Minsta täckskikt med hänsyn till beständighet" },
-      { type: "p", text: "I Sverige anges cmin,dur i den svenska tillämpningen av Eurokod 2 (EKS tabell D-1, samma värden som i SS 137003). Värdet beror på exponeringsklass, betongens vattencementtal (vct) och livslängdsklass: L20, L50 eller L100. Boverkets nya byggregler (BFS 2024:6) har ersatt EKS för nya projekt efter övergångstiden som gick ut 30 juni 2026. Konstruktören anger vilken regelversion och vilka värden som gäller i ditt projekt. Utdrag för vanlig armering:" },
+      { type: "p", text: "I Sverige anges cmin,dur i den svenska tillämpningen av Eurokod 2 (EKS tabell D-1, samma värden som i SS 137003). Värdet beror på exponeringsklass, betongens vattencementtal (vct) och livslängdsklass: L20, L50 eller L100. Boverkets nya byggregler (BFS 2024:6) har ersatt EKS för nya projekt efter övergångstiden som gick ut den 30 juni 2026. Konstruktören anger vilken regelversion och vilka värden som gäller i ditt projekt. Utdrag för vanlig armering:" },
       { type: "table",
         caption: "cmin,dur i mm enligt EKS tabell D-1 (utdrag). XC2–XC4 gäller bindemedel med minst 80 % portlandcementklinker. XS-värdena gäller kloridhalt i havet upp till 0,4 % (ostkusten). Konstruktören och ritningen avgör.",
         head: ["Klass", "Max vct", "L50", "L100"],
@@ -971,7 +971,7 @@ export const guider2: Post[] = [
       "prefab armering kostnad",
     ],
     content: [
-      { type: "p", text: "Att köpa raka stänger och kapa och bocka på bygget ser billigt ut på papperet. Men den verkliga kostnaden avgörs av arbetstid, spill och fel. [Prefab armering](/prefab-armering) – klippt, bockad och märkt efter bockningslista – kostar mer per kilo men minskar timmarna på bygget. Här är hur du jämför." },
+      { type: "p", text: "Att köpa raka stänger och kapa och bocka på bygget ser billigt ut på papperet. Men den verkliga kostnaden avgörs av arbetstid, spill och fel. [Prefab armering](/prefab-armering) – klippt, bockad och märkt efter bockningslista – kostar mer per kilo men minskar timmarna på bygget. Så här jämför du." },
 
       { type: "h2", text: "Kostnadens delar" },
       { type: "table",
@@ -1108,7 +1108,7 @@ export const guider2: Post[] = [
           ["Fixeringssvets", "Svets som bara håller järnen på plats i en korg, utan bärande funktion."],
           ["Förankringslängd", "Längd som ett järn behöver gjutas in för att kunna föra över sin kraft till betongen."],
           ["Fördelningsjärn", "Tvärgående järn som fördelar last och håller huvudjärnen på plats."],
-          ["Glödskal", "Oxidskikt från valsningen. Lös flagnande glödskal ska bort före gjutning."],
+          ["Glödskal", "Oxidskikt från valsningen. Löst, flagnande glödskal ska bort före gjutning."],
           ["Hake / krok", "Bockad ände på ett järn för förankring."],
           ["Hörnjärn", "L-format järn som för kraften runt ett hörn."],
           ["ILF", "Inläggningsfärdig armering – armering som levereras klar att läggas på plats."],

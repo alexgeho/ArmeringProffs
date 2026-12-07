@@ -64,12 +64,12 @@ export default function KalkylatorPage() {
             <strong className="text-ink">Armeringsnät:</strong> nätet köps i hela ark, 2,35 × 5 m. Kalkylatorn lägger arken
             med det överlapp du anger (standard 300 mm – vanligen minst två rutor för 150-nät, se{" "}
             <Link href="/blogg/skarvlangd-armering" className={inlineLink}>skarvlängd och överlapp</Link>) och väljer den riktning som
-            ger minst antal ark. Vikten räknas på trådarna i båda riktningar. Kantjärn räknas på plattans omkrets gånger
+            ger minst antal ark. Vikten räknas på trådarna i båda riktningarna. Kantjärn räknas på plattans omkrets gånger
             antal järn, med skarvar på ca 50 × diametern.
           </p>
           <p>
             <strong className="text-ink">Kamjärn c/c:</strong> antal stänger = (bredd − 2 × täckskikt) / centrumavstånd + 1, i båda
-            riktningar och per lager. Stänger längre än lagerlängden (6 eller 12 m) skarvas med omlottskarv – som tumregel
+            riktningarna och per lager. Stänger längre än lagerlängden (6 eller 12 m) skarvas med omlottskarv – som tumregel
             ca 50 × Ø om du inte anger något annat. Vikten räknas med 0,00617 × d² kg/m.
           </p>
           <p>

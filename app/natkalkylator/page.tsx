@@ -59,7 +59,7 @@ export default function NatkalkylatorPage() {
           <p>
             Näten läggs i hela ark, 2,35 × 5 m. Första arket täcker hela sitt mått, varje nytt ark arkets mått minus
             överlappet. Kalkylatorn prövar båda riktningarna och väljer den som ger minst antal ark. Vikten räknas på
-            trådarna i båda riktningar. Samma beräkning används i{" "}
+            trådarna i båda riktningarna. Samma beräkning används i{" "}
             <Link href="/armeringskalkylator" className={link}>armeringskalkylatorn</Link>, där du även får kantjärn och
             distanser.
           </p>

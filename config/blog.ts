@@ -92,7 +92,7 @@ const basePosts: Post[] = [
       },
 
       { type: "h2", text: "Hur mycket armering går åt?" },
-      { type: "p", text: "Nät: plattans yta plus 10–20 % för överlapp och kapspill. Ju större överlapp och ju sämre arkformatet går jämnt ut i plattans mått, desto mer spill. Ett vanligt ark är cirka 2,35 × 5 m, men formatet varierar mellan leverantörer." },
+      { type: "p", text: "Nät: plattans yta plus 10–20 % för överlapp och kapspill. Ju större överlapp och ju sämre arkformatet går ut i plattans mått, desto mer spill. Ett vanligt ark är cirka 2,35 × 5 m, men formatet varierar mellan leverantörer." },
       { type: "p", text: "Kamstål: kantbalkens längd (plattans omkrets) gånger antal längsgående järn, plus skarvar och hörnjärn. Räkneexempel och tabell finns i [armeringsåtgång per m²](/blogg/armering-atgang-per-m2)." },
 
       { type: "h2", text: "Så ska armeringen ligga" },
@@ -101,7 +101,7 @@ const basePosts: Post[] = [
         "Ett nätlager läggs normalt centriskt eller i övre halvan av plattan. Två lager placeras i över- och underkant.",
         "Nätskarvar överlappar minst två rutor, cirka 300 mm för 150-nät, och binds ihop. Se [skarvlängd och överlapp](/blogg/skarvlangd-armering).",
         "Täckskikt: ofta 25–35 mm mot cellplast eller form, minst 40 mm mot avjämnad mark och minst 75 mm direkt mot jord (Eurokod 2).",
-        "Kantjärnen går runt hörnen med hörnjärn – inte avslutade i hörnet.",
+        "Kantjärnen går runt hörnen med hörnjärn – de avslutas inte i hörnet.",
       ] },
 
       { type: "h2", text: "Vanligaste felen" },
@@ -113,7 +113,7 @@ const basePosts: Post[] = [
       ] },
 
       { type: "h2", text: "Skicka ritningen – få offert på grundarmeringen" },
-      { type: "p", text: "Vi tillverkar [grundarmering](/produkter/grundarmering) efter din ritning eller bockningslista: [armeringsnät](/produkter/armeringsnat), kantbalksbyglar och [klippt och bockade järn](/produkter/klippt-och-bockad), märkta per position. Frakten räknas efter mängd och ort, och vi levererar i hela Sverige, även Norrland. [Begär offert](/offert) med ritningen bifogad." },
+      { type: "p", text: "Vi tillverkar [grundarmering](/produkter/grundarmering) efter din ritning eller bockningslista: [armeringsnät](/produkter/armeringsnat), kantbalksbyglar och [klippta och bockade järn](/produkter/klippt-och-bockad), märkta per position. Frakten räknas efter mängd och ort, och vi levererar i hela Sverige, även Norrland. [Begär offert](/offert) med ritningen bifogad." },
       { type: "p", text: "Ska plattan bära ett garage eller en [pool](/armering-for-poolbyggare/)? Se [armering till garageplatta](/blogg/armering-till-garage) och [armering till pool](/blogg/armering-till-pool)." },
       { type: "p", text: "Vi levererar armering till betongplattor i hela landet – från [Stockholm](/armering/stockholm) i öster till [Göteborg](/armering/goteborg) i väster och orterna däremellan." },
     ],
@@ -152,7 +152,7 @@ const basePosts: Post[] = [
 
       { type: "h2", text: "Storlekar, vikt och användning" },
       { type: "table",
-        caption: "Teoretiska värden för kvadratiska nät med samma tråd i båda riktningar. Ritningen avgör vilket nät som krävs.",
+        caption: "Teoretiska värden för kvadratiska nät med samma tråd i båda riktningarna. Ritningen avgör vilket nät som krävs.",
         head: ["Nät", "Tråd / ruta", "Vikt kg/m²", "Area mm²/m", "Vanlig användning"],
         rows: [
           ["5150", "Ø5 / 150 mm", "2,06", "131", "Uterum, förråd, mindre plattor"],
@@ -185,7 +185,7 @@ const basePosts: Post[] = [
       { type: "p", text: "Behöver du nät på annan ort? Vi skickar armeringsnät bland annat till [Malmö](/armering/malmo) och [Uppsala](/armering/uppsala) – och resten av landet." },
     ],
     faqs: [
-      { q: "Vad betyder 5x150 eller 5150 på ett armeringsnät?", a: "Ø5 mm tråd med 150 mm mellan trådarna i båda riktningar. Första siffran är tråddiametern, de tre sista rutstorleken i mm." },
+      { q: "Vad betyder 5x150 eller 5150 på ett armeringsnät?", a: "Ø5 mm tråd med 150 mm mellan trådarna i båda riktningarna. Första siffran är tråddiametern, de tre sista rutstorleken i mm." },
       { q: "Vilket armeringsnät ska jag ha till en garageplatta?", a: "Vanligen 6150, med kamstål i kantbalken och vid portöppningen. Tunga fordon kan kräva grövre nät eller två lager – ritningen avgör." },
       { q: "Vilka mått har ett armeringsnät?", a: "Ett vanligt ark är cirka 2,35 × 5 m, men formatet varierar mellan leverantörer. Vi kapar också nät till valfria mått." },
       { q: "Vad väger ett armeringsnät?", a: "5150 väger cirka 2,06 kg/m² och 6150 cirka 2,96 kg/m². Ett ark 6150 på 2,35 × 5 m väger alltså runt 35 kg." },
@@ -316,7 +316,7 @@ const basePosts: Post[] = [
       ] },
 
       { type: "h2", text: "Skicka ritningen – få offert på poolarmeringen" },
-      { type: "p", text: "Vi tillverkar [poolarmering](/produkter/poolarmering) efter konstruktörens ritning: botten, väggar, hörnjärn och distanser, märkt per position och levererat till bygget i hela Sverige. Saknar du bockningslista tar vi fram den från ritningen. [Begär offert](/offert). Grunderna för plattan finns i [armering till betongplatta](/blogg/armering-till-betongplatta). Bygger du pooler åt kunder – se [armering för poolbyggare](/armering-for-poolbyggare)." },
+      { type: "p", text: "Vi tillverkar [poolarmering](/produkter/poolarmering) efter konstruktörens ritning: botten, väggar, hörnjärn och distanser, märkt per position och levererad till bygget i hela Sverige. Saknar du bockningslista tar vi fram den från ritningen. [Begär offert](/offert). Grunderna för plattan finns i [armering till betongplatta](/blogg/armering-till-betongplatta). Bygger du pooler åt kunder – se [armering för poolbyggare](/armering-for-poolbyggare)." },
       { type: "p", text: "Bygger du pool i [Helsingborg](/armering/helsingborg), [Linköping](/armering/linkoping) eller på annan ort levererar vi poolarmeringen dit." },
     ],
     faqs: [
@@ -348,7 +348,7 @@ const basePosts: Post[] = [
       { type: "p", text: "Vill du räkna direkt finns [armeringskalkylatorn](/armeringskalkylator). Skickar du mått eller ritning räknar vi mängden åt dig och lämnar offert på [armeringsnät](/produkter/armeringsnat) och järn." },
 
       { type: "h2", text: "Armeringsnät" },
-      { type: "p", text: "Med 300 mm överlapp i båda riktningar täcker ett ark på 2,35 × 5 m bara cirka 2,05 × 4,7 m, alltså drygt 80 % av arkets yta. Spillet blir därför 10–20 % beroende på överlapp och hur arken går ut i plattans mått." },
+      { type: "p", text: "Med 300 mm överlapp i båda riktningarna täcker ett ark på 2,35 × 5 m bara cirka 2,05 × 4,7 m, alltså drygt 80 % av arkets yta. Spillet blir därför 10–20 % beroende på överlapp och hur arken går ut i plattans mått." },
       { type: "table",
         caption: "Riktvärde för nät att beställa, inklusive överlapp och spill.",
         head: ["Plattans yta", "Nät att beställa (ca)", "Ark 2,35 × 5 m (ca)"],
@@ -686,7 +686,7 @@ const basePosts: Post[] = [
 
       { type: "h2", text: "Skicka underlaget nu" },
       { type: "p", text: "Vi tillverkar [klippt och bockad armering](/produkter/klippt-och-bockad), [armeringskorgar](/produkter/armeringskorgar) och [armeringsnät](/produkter/armeringsnat) och levererar [kamstål](/produkter/armeringsjarn) och [distanser](/produkter/distanser) i samma leverans. Behöver du hjälp på plats sköter vi även [armeringsmontage](/tjanster/armeringsmontage). [Begär offert](/offert) med ritning, lista eller mått." },
-      { type: "p", text: "Beställer du från [Västerås](/armering/vasteras), [Örebro](/armering/orebro) eller annan ort spelar ingen roll – vi levererar i hela Sverige." },
+      { type: "p", text: "Det spelar ingen roll om du beställer från [Västerås](/armering/vasteras), [Örebro](/armering/orebro) eller en annan ort – vi levererar i hela Sverige." },
     ],
     faqs: [
       { q: "Kan jag köpa armering direkt utan offert?", a: "Vi arbetar med offert eftersom pris och leveranstid beror på mängd, bearbetning och ort. Skicka mängd, ritning eller bockningslista så får du ett fast pris för just ditt projekt." },
@@ -872,7 +872,7 @@ const basePosts: Post[] = [
       { type: "ul", items: [
         "Längsjärn – kamstål, ofta Ø10–Ø16 beroende på last.",
         "Byglar – håller ihop korgen och längsjärnen på plats.",
-        "Bottenmatta – nät eller järn i båda riktningar i plintsulan.",
+        "Bottenmatta – nät eller järn i båda riktningarna i plintsulan.",
         "Startjärn – sticker upp och förankrar pelare eller vägg.",
         "Distanser – ger täckskikt mot marken runt hela korgen.",
       ] },
@@ -994,7 +994,7 @@ const basePosts: Post[] = [
       },
 
       { type: "h2", text: "Kan jag ersätta nät med lösa järn?" },
-      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 189 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningar, vilket tar betydligt längre tid än att rulla ut ett nät." },
+      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 189 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningarna, vilket tar betydligt längre tid än att rulla ut ett nät." },
       { type: "p", text: "Omvänt kan du sällan ersätta kantbalkens kamstål med nät. Kantbalken behöver grövre järn som går obrutna runt plattan." },
 
       { type: "h2", text: "Typisk kombination i en platta på mark" },
@@ -1013,7 +1013,7 @@ const basePosts: Post[] = [
     faqs: [
       { q: "Vad är skillnaden på armeringsnät och armeringsjärn?", a: "Nät är svetsade rutnät som armerar en hel yta. Armeringsjärn är lösa kamstänger som läggs där det behövs extra – i kanter, hörn och under laster." },
       { q: "Kan man armera en platta med bara nät?", a: "Mindre, lätt belastade plattor klarar sig ofta med enbart nät. Plattor med kantbalk eller bärande väggar behöver även kamstål." },
-      { q: "Kan man ersätta armeringsnät med lösa järn?", a: "Ja, med minst samma stålarea och konstruktörens godkännande. 6150 motsvarar ungefär Ø8 s250 i båda riktningar, men det tar mycket längre tid att lägga." },
+      { q: "Kan man ersätta armeringsnät med lösa järn?", a: "Ja, med minst samma stålarea och konstruktörens godkännande. 6150 motsvarar ungefär Ø8 s250 i båda riktningarna, men det tar mycket längre tid att lägga." },
       { q: "Är armeringsnät eller kamjärn billigast?", a: "Per kvadratmeter yta är nät oftast billigast räknat med arbetstid. Kamstål behövs ändå i kanter och vid punktlaster – begär offert på kombinationen." },
     ],
   },
@@ -1283,7 +1283,7 @@ const basePosts: Post[] = [
       { type: "p", text: "Slutna byglar förankras med krokar som bockas in mot bygelns insida. Enligt [Eurokod 2](/blogg/eurokod-2-armering) (SS-EN 1992-1-1:2005, avsnitt 8.5, figur 8.5) ska en 135°-krok ha en rak ände på minst 5 × Ø och minst 50 mm, och en 90°-bock minst 10 × Ø och minst 70 mm. Ett längsgående järn ska ligga inuti kroken. Byt aldrig en 135°-krok mot 90° utan konstruktörens godkännande – vid vridning krävs till exempel 135°-krok eller omlott." },
 
       { type: "h2", text: "Bygelavstånd och antal byglar" },
-      { type: "p", text: "Bygelavståndet (s) står på ritningen. Som riktvärden anger Eurokod 2 ett största avstånd i balkar på 0,75 × d (d = balkens effektiva höjd) och i pelare det minsta av 20 × minsta huvudjärnets diameter, pelarens minsta sida och 400 mm. Det är gränsvärden – inte en dimensionering." },
+      { type: "p", text: "Bygelavståndet (s) står på ritningen. Som riktvärden anger Eurokod 2 ett största avstånd i balkar på 0,75 × d (d = balkens effektiva höjd) och i pelare det minsta av 20 × det minsta huvudjärnets diameter, pelarens minsta sida och 400 mm. Det är gränsvärden – inte en dimensionering." },
       { type: "p", text: "Antalet byglar räknar du ungefär som längd / bygelavstånd + 1. En 6 meter lång balk med byglar c/c 200 mm behöver alltså cirka 31 byglar." },
 
       { type: "h2", text: "Bygelkorg – byglar och huvudjärn som färdig korg" },
@@ -1368,7 +1368,7 @@ const basePosts: Post[] = [
         "Bocka med jämn kraft i en rörelse – några grader förbi önskad vinkel, eftersom stålet fjädrar tillbaka lite.",
         "Kontrollera vinkel och mått mot ritningen innan nästa bock.",
       ] },
-      { type: "p", text: "Bocka i kallt tillstånd. Värm inte armeringsjärnet för att underlätta bockningen – värme förändrar stålets egenskaper, och enligt SS-EN 13670 är det inte tillåtet om arbetsbeskrivningen inte uttryckligen medger det. Bocka inte heller i sträng kyla: under −5 °C får armering bara bockas om arbetsbeskrivningen tillåter det och särskilda försiktighetsåtgärder vidtas. Att räta ut och bocka om ett järn som redan är bockat är likaså inte tillåtet utan uttryckligt medgivande – stålet kan spricka i bocken." },
+      { type: "p", text: "Bocka i kallt tillstånd. Värm inte armeringsjärnet för att underlätta bockningen – värme förändrar stålets egenskaper, och enligt SS-EN 13670 är det inte tillåtet om arbetsbeskrivningen inte uttryckligen medger det. Bocka inte heller i sträng kyla: under −5 °C får armering bara bockas om arbetsbeskrivningen tillåter det och särskilda försiktighetsåtgärder vidtas. Att räta ut och bocka om ett järn som redan är bockat är inte heller tillåtet utan uttryckligt medgivande – stålet kan spricka i bocken." },
 
       { type: "h2", text: "Klipplängd – hur långt ska järnet vara?" },
       { type: "p", text: "Ett bockat järn blir något kortare än summan av yttermåtten, eftersom järnet följer en radie i varje bock. Den exakta klipplängden beror på dimension, bockningsradie och vinkel. Som tumregel vid minsta bockningsradie drar du av ungefär 2 × Ø per 90°-bock från summan av yttermåtten. Exempel: ett L-järn Ø10 med yttermåtten 300 + 500 mm → 800 − 20 ≈ 780 mm klipplängd. För byglar i serie måste klipplängden räknas ut exakt – annars stämmer inte måtten. Bockningsverkstäder räknar fram den automatiskt ur måtten i [bockningslistan](/blogg/bockningslista-sa-gor-du)." },
@@ -1454,7 +1454,7 @@ const basePosts: Post[] = [
 
       { type: "h2", text: "Överlapp för armeringsnät – hur mycket?" },
       { type: "p", text: "Svetsade armeringsnät skarvas genom att arken läggs omlott. En vanlig praxis är att nätet överlappar minst två maskor (rutor) – för 150-nät i praktiken cirka 300–400 mm. Överlappa i båda riktningarna och klipp bort hörnet där fyra ark möts, så att det inte blir fyra lager nät på samma ställe. Eurokod 2 anger minsta skarvlängd för nätets fördelningsjärn:" },
-      { type: "table", head: ["Tråddiameter (fördelningsjärn)", "Minsta skarvlängd", "Minst antal maskdelningar i skarven"], rows: [
+      { type: "table", head: ["Tråddiameter (fördelningsjärn)", "Minsta skarvlängd", "Minsta antal maskdelningar i skarven"], rows: [
         ["Ø ≤ 6 mm", "≥ 150 mm", "1"],
         ["6 < Ø ≤ 8,5 mm", "≥ 250 mm", "2"],
         ["8,5 < Ø ≤ 12 mm", "≥ 350 mm", "2"],
@@ -1487,7 +1487,7 @@ const basePosts: Post[] = [
     title: "Armeringsstål – B500B, K500C-T, vikt per meter och längder",
     metaTitle: "Armeringsstål B500B – vikt per meter & längder",
     metaDescription:
-      "Armeringsstål B500B och K500C-T: vikt per meter för Ø6–Ø32 i tabell, längder 6 och 12 m och vad SS 212540 innebär. Beställ kamstål raka eller bockade.",
+      "Armeringsstål B500B och K500C-T: vikt per meter för Ø6–Ø32 i tabell, längder 6 och 12 m och vad SS 212540 innebär. Beställ kamstål rakt eller bockat.",
     excerpt:
       "Armeringsstål, armeringsjärn, kamstål – samma sak. Här reder vi ut beteckningarna B500B och K500C-T, vad järnen väger, vilka längder som finns och vad som påverkar priset.",
     date: "2026-09-23",
@@ -1624,7 +1624,7 @@ const basePosts: Post[] = [
       ] },
 
       { type: "h2", text: "Bocka själv eller köpa färdiga kantbalksbyglar?" },
-      { type: "p", text: "En villagrund kräver ofta 100–200 kantbalksbyglar. Att [bocka armeringsjärn](/blogg/bocka-armeringsjarn) för hand i den mängden tar tid och ger ojämna mått. Skicka kantelementets invändiga mått eller ritningen, så tillverkar vi byglar, kantjärn och hörnjärn som [kantbalksarmering](/produkter/villakorg-kantbalksarmering), märkt och levererat med frakt efter mängd och ort. [Begär offert](/offert) på din grund. Alla bygeltyper finns i [armeringsbyglar](/blogg/armeringsbyglar)." },
+      { type: "p", text: "En villagrund kräver ofta 100–200 kantbalksbyglar. Att [bocka armeringsjärn](/blogg/bocka-armeringsjarn) för hand i den mängden tar tid och ger ojämna mått. Skicka kantelementets invändiga mått eller ritningen, så tillverkar vi byglar, kantjärn och hörnjärn som [kantbalksarmering](/produkter/villakorg-kantbalksarmering), märkt och levererad med frakt efter mängd och ort. [Begär offert](/offert) på din grund. Alla bygeltyper finns i [armeringsbyglar](/blogg/armeringsbyglar)." },
     ],
     faqs: [
       { q: "Vad är en kantbalksbygel?", a: "En bygel som håller ihop de längsgående järnen i kantbalken runt en platta på mark. Vanligast är villabygeln – en öppen K-bygel med ett förlängt ben in i plattan." },

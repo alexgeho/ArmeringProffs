@@ -48,7 +48,7 @@ export default function OmdomenPage() {
                   <IconStar key={j} className="h-4 w-4" />
                 ))}
               </div>
-              <blockquote className="mt-4 flex-1 text-ink-soft">“{r.text}”</blockquote>
+              <blockquote className="mt-4 flex-1 text-ink-soft">”{r.text}”</blockquote>
               <figcaption className="mt-4 text-sm font-semibold text-ink">
                 {r.name} <span className="font-normal text-muted">· {r.place}</span>
               </figcaption>

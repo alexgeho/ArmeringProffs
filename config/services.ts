@@ -134,7 +134,7 @@ const baseServices: Service[] = [
       { q: "Vad ska en bockningslista innehålla?", a: "Positionsnummer, typform, mått per skänkel, dimension (Ø) och antal – gärna även täckskikt och bockningsradie om ritningen anger dem." },
       { q: "Kan ni göra listan åt mig?", a: "Ja. Skicka konstruktionsritningen så tar vi fram listan och du godkänner den före tillverkning. Eventuell kostnad för det anges i offerten." },
     ],
-    resource: { href: "/bockningslista-mall.csv", label: "Ladda ner bockningslista-mall (CSV)" },
+    resource: { href: "/bockningslista-mall.csv", label: "Ladda ner mall för bockningslista (CSV)" },
   },
 ];
 

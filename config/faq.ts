@@ -5,7 +5,7 @@ export type Faq = { q: string; a: string };
 export const faq: Faq[] = [
   {
     q: "Vad är prefab armering?",
-    a: "Prefabricerad armering är armering som tillverkas färdig i verkstad efter din bockningslista eller ritning – klippt och bockat kamstål, armeringskorgar och svetsade nät. Den levereras märkt och sorterad så att den bara ska monteras på bygget, vilket sparar tid och minskar spill.",
+    a: "Prefabricerad armering är armering som tillverkas färdig i verkstad efter din bockningslista eller ritning – klippt och bockat kamstål, armeringskorgar och svetsade nät. Den levereras märkt och sorterad så att den bara behöver monteras på bygget, vilket sparar tid och minskar spill.",
   },
   {
     q: "Kan ni tillverka efter min bockningslista eller ritning?",
@@ -25,7 +25,7 @@ export const faq: Faq[] = [
   },
   {
     q: "Vilken kvalitet och vilka dimensioner tillverkar ni?",
-    a: "Vi arbetar med varmvalsat kamstål B500B i dimensioner Ø6–Ø32 mm samt svetsade armeringsnät i olika trådgrovlekar och maskvidder. Allt tillverkas enligt gällande normer och din konstruktionsritning.",
+    a: "Vi arbetar med varmvalsat kamstål B500B i dimensionerna Ø6–Ø32 mm samt svetsade armeringsnät i olika trådgrovlekar och maskvidder. Allt tillverkas enligt gällande normer och din konstruktionsritning.",
   },
   {
     q: "Hur snabbt får jag en offert?",
@@ -49,7 +49,7 @@ export const faq: Faq[] = [
   },
   {
     q: "Följer armeringen svenska normer och standarder?",
-    a: "Ja. Vi tillverkar i kamstål B500B och svetsade nät enligt gällande svenska normer och Eurokod, efter din konstruktionsritning. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen.",
+    a: "Ja. Vi tillverkar i kamstål B500B och svetsade nät enligt gällande svenska normer och Eurokod, efter din konstruktionsritning. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen.",
   },
   {
     q: "Levererar ni även till mindre projekt och privatpersoner?",

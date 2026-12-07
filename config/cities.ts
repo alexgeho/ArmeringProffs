@@ -85,7 +85,7 @@ export const cities: City[] = [
     angle:
       "Malmö och Öresundsregionen växer med stadsdelar som Hyllie, Västra hamnen och Nyhamnen. Vi levererar prefab armering efter din bockningslista eller ritning till projekt i Malmö och hela Skåne.",
     intro2:
-      "Skånes milda klimat ger kortare tjäldjup än i resten av landet och en lång byggsäsong. Närheten till havet ställer i stället krav på betongens beständighet: i kust- och hamnnära konstruktioner styr kloridexponeringen täckskiktet och därmed hur armeringen ska placeras.",
+      "Skånes milda klimat ger mindre tjäldjup än i resten av landet och en lång byggsäsong. Närheten till havet ställer i stället krav på betongens beständighet: i kust- och hamnnära konstruktioner styr kloridexponeringen täckskiktet och därmed hur armeringen ska placeras.",
     sectors: ["Stadsutveckling i Hyllie och hamnområdena", "Kust- och hamnnära konstruktioner", "Flerbostadshus och kontor", "Villagrunder i sydvästra Skåne"],
     ground:
       "Under Malmö ligger kalksten, och ovanpå den lerig morän som bär de flesta grunder. Tjäldjupet är bland de minsta i Sverige, men för konstruktioner nära havet ger salt och klorider högre krav på täckskikt (exponeringsklass XS) – det anges på konstruktionsritningen.",
@@ -178,7 +178,7 @@ export const cities: City[] = [
       "Stadsförnyelsen H+ och Oceanhamnen bygger nya kvarter på gammal hamn- och industrimark, nära Öresund. Där styr havsmiljön täckskiktet, och armeringen behöver distanser i rätt höjd för att hamna där konstruktören ritat den.",
     sectors: ["Stadsförnyelse i H+ och Oceanhamnen", "Hamn-, kaj- och logistikbyggnation", "Kustnära konstruktioner vid Öresund", "Villagrunder i Höganäs och Ängelholm"],
     ground:
-      "Nordvästra Skåne har mest moränlera och kort tjäldjup. Nära havet hamnar betongen ofta i exponeringsklass XS, med större täckskikt som följd. Värdet står på konstruktionsritningen.",
+      "Nordvästra Skåne har mest moränlera och litet tjäldjup. Nära havet hamnar betongen ofta i exponeringsklass XS, med större täckskikt som följd. Värdet står på konstruktionsritningen.",
     groundGuides: [{ slug: "tackskikt-exponeringsklass", label: "täckskikt och exponeringsklass" }, { slug: "armering-platta-pa-mark", label: "armering till platta på mark" }],
     faqs: [
       { q: "Påverkar havsnära läge armeringen i Helsingborg?", a: "Ja, genom täckskiktet. Salt och klorider ger ofta exponeringsklass XS och större täckskikt. Konstruktören anger värdet, och vi levererar distanser i rätt höjd." },
@@ -232,7 +232,7 @@ export const cities: City[] = [
       "I Umeå är byggsäsongen kort och vintrarna långa. Färdig armering, kapad, bockad och märkt per position, gör att formen kan armeras snabbt när vädret tillåter – och minskar tiden med kapning och bockning ute i kylan.",
     sectors: ["Järnvägs- och anläggningsprojekt i Västerbotten", "Bostäder och samhällsfastigheter", "Hamn och industri i Holmsund", "Grundläggning med tjälskydd"],
     ground:
-      "Umeå ligger på sand- och siltavlagringar längs Umeälven, och silt är mycket tjälfarligt. Tjäldjupet är betydligt större än i södra Sverige, så grunder kräver tjälisolering eller tillräckligt grundläggningsdjup. Vintergjutning ställer dessutom krav på uppvärmning och skydd av betongen – armeringen påverkas inte av kylan, men leveransen bör planeras mot gjutningen.",
+      "Umeå ligger på sand- och siltavlagringar längs Umeälven, och silt är mycket tjälfarlig. Tjäldjupet är betydligt större än i södra Sverige, så grunder kräver tjälisolering eller tillräckligt grundläggningsdjup. Vintergjutning ställer dessutom krav på uppvärmning och skydd av betongen – armeringen påverkas inte av kylan, men leveransen bör planeras mot gjutningen.",
     groundGuides: [{ slug: "armering-vintertid", label: "armering vintertid" }, { slug: "armering-husgrund", label: "armering till husgrund" }],
     faqs: [
       { q: "Kan ni leverera armering till Umeå på vintern?", a: "Ja, vi levererar året runt. Frakt och leveranstid till Umeå anges i offerten utifrån mängd och ort, så att armeringen finns på plats till gjutningen." },

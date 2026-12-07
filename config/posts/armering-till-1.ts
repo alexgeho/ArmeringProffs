@@ -92,7 +92,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Bifoga grundritningen så räknar vi fram hela paketet: nät, kantjärn, byglar, korgar och distanser i B500B, märkt per position. Saknar du bockningslista tar vi fram den ur ritningen. [Begär offert](/offert) eller läs mer om [grundarmering](/produkter/grundarmering)." },
     ],
     faqs: [
-      { q: "Vilken husgrund är vanligast?", a: "Platta på mark är vanligast för nya villor i Sverige. Krypgrund och källare förekommer framför allt i sluttande tomter eller där man vill ha källarplan. Valet görs av konstruktör och geotekniker." },
+      { q: "Vilken husgrund är vanligast?", a: "Platta på mark är vanligast för nya villor i Sverige. Krypgrund och källare förekommer framför allt på sluttande tomter eller där man vill ha källarplan. Valet görs av konstruktör och geotekniker." },
       { q: "Vilken armering behöver en husgrund?", a: "Det beror på grundtyp. En platta på mark har nät i plattan och armerad kantbalk, en källare har dessutom armerade väggar, och en plintgrund armeras plint för plint. Mängder och dimensioner står på konstruktionsritningen." },
       { q: "Kan jag beställa all armering till grunden från samma ställe?", a: "Ja. Vi levererar nät, kantjärn, kantbalksbyglar, korgar och distanser som ett paket efter ritning, märkt per position. Pris och leveransdag anges i offerten." },
       { q: "Jag har ritning men ingen bockningslista – går det ändå?", a: "Ja. Skicka konstruktionsritningen så gör vi bockningslistan och offererar utifrån den. Du får listan att kontrollera innan tillverkning." },
@@ -347,7 +347,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Anslutningsjärn (startjärn) gjuts in i bottenplattan och sticker upp så att väggens vertikaler kan skarvas mot dem. De måste ligga på rätt plats före plattgjutningen – i efterhand går det inte att rätta. Skarvlängden står på ritningen; läs mer i [skarvlängd armering](/blogg/skarvlangd-armering)." },
 
       { type: "h2", text: "Exempel: anslutningsjärn till en källare 8 × 10 m" },
-      { type: "p", text: "Anslutningsjärnen är en av de största positionerna i en källare och den som oftast underskattas. Med Ø12 c/c 200 i båda sidor längs en omkrets på 36 m blir det cirka 2 × 180 = 360 järn. Är varje järn cirka 1,2 m blir det drygt 430 m, eller ungefär 380 kg – innan en enda väggjärn är räknad. Längd och form står på ritningen." },
+      { type: "p", text: "Anslutningsjärnen är en av de största positionerna i en källare och den som oftast underskattas. Med Ø12 c/c 200 i båda sidor längs en omkrets på 36 m blir det cirka 2 × 180 = 360 järn. Är varje järn cirka 1,2 m blir det drygt 430 m, eller ungefär 380 kg – innan ett enda väggjärn är räknat. Längd och form står på ritningen." },
 
       { type: "h2", text: "Fukt, grundvatten och tätning" },
       { type: "p", text: "En källarvägg har jord på ena sidan och ett varmt rum på den andra. Betongen ska vara tät, och sprickor kan släppa in vatten. Därför är sprickbegränsningen lika viktig som bärförmågan. Vid högt grundvatten kan konstruktören kräva tätare armering och vattentät betong, och gjutfogen mellan platta och vägg tätas med fogband eller injekteringsslang." },
@@ -381,7 +381,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Skicka armeringsritningen så offererar vi bottenplatta och källarväggar tillsammans – gärna i två leveranser, så att anslutningsjärnen kommer före plattgjutningen och väggjärnen när formen ska resas. Se [grundarmering](/produkter/grundarmering) eller [begär offert](/offert)." },
     ],
     faqs: [
-      { q: "Hur armeras en källarvägg?", a: "Oftast med två lager kamjärn, Ø10–Ø12 c/c 150–200 mm i båda riktningar, plus anslutningsjärn från bottenplattan och byglar i hörn. Konstruktören avgör." },
+      { q: "Hur armeras en källarvägg?", a: "Oftast med två lager kamjärn, Ø10–Ø12 c/c 150–200 mm i båda riktningarna, plus anslutningsjärn från bottenplattan och byglar i hörn. Konstruktören avgör." },
       { q: "Vad är anslutningsjärn?", a: "Järn som gjuts in i bottenplattan och sticker upp så att väggens vertikala armering kan skarvas mot dem. De binder ihop vägg och platta." },
       { q: "Vilket täckskikt behövs på källarväggens utsida?", a: "Ofta 35–50 mm på jordsidan beroende på exponeringsklass. Gjuts betongen direkt mot jord krävs minst 75 mm enligt Eurokod 2." },
       { q: "Är grundmur och stödmur samma sak?", a: "Nej. En grundmur eller källarvägg hålls upptill av bjälklaget, medan en stödmur står fritt och måste klara jordtrycket på egen hand. Armeringen skiljer sig därför." },
@@ -449,7 +449,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Väggens vertikaler skarvas mot anslutningsjärn från plattan eller bjälklaget under. Skarvlängden beror på dimension och betong, ofta 40–60 gånger diametern. Vid höga väggar eller gjutning i etapper behövs även skarvar i höjdled. Horisontella järn skarvas med förskjutning så att inte alla skarvar hamnar i samma snitt. Se [skarvlängd armering](/blogg/skarvlangd-armering)." },
       { type: "p", text: "Där väggen möter en annan vägg eller ett bjälklag binds armeringen ihop med U-byglar eller bockade anslutningsjärn. Det är dessa detaljer som gör att byggnaden samverkar som en helhet – och som oftast saknas när armering köps styckvis." },
       { type: "h2", text: "Mängd per vägg" },
-      { type: "p", text: "Ett räkneexempel: en vägg 200 mm tjock, 2,5 m hög och 8 m lång, med Ø10 c/c 200 i båda riktningar och båda sidor, har cirka 2 × 41 vertikaler à 2,5 m och 2 × 13 horisontaler à 8 m. Det blir cirka 205 + 208 m, alltså drygt 410 m järn eller ungefär 255 kg (Ø10 väger 0,617 kg/m), plus skarvar och byglar." },
+      { type: "p", text: "Ett räkneexempel: en vägg 200 mm tjock, 2,5 m hög och 8 m lång, med Ø10 c/c 200 i båda riktningarna och båda sidor, har cirka 2 × 41 vertikaler à 2,5 m och 2 × 13 horisontaler à 8 m. Det blir cirka 205 + 208 m, alltså drygt 410 m järn eller ungefär 255 kg (Ø10 väger 0,617 kg/m), plus skarvar och byglar." },
       { type: "h2", text: "Montage steg för steg" },
       { type: "ol", items: [
         "Kontrollera att anslutningsjärnen från plattan eller bjälklaget står rätt.",
@@ -518,7 +518,7 @@ export const armeringTill1: Post[] = [
         head: ["Del", "Typiskt utförande"],
         rows: [
           ["Tjocklek", "Ofta 200–250 mm i bostäder"],
-          ["Underkant, fält", "Ø10–Ø12 c/c 150–200 i båda riktningar, eller nät"],
+          ["Underkant, fält", "Ø10–Ø12 c/c 150–200 i båda riktningarna, eller nät"],
           ["Överkant, över stöd", "Ø10–Ø16 c/c 150–200, utsträckt en bit in i fältet"],
           ["Fria kanter", "U-byglar som binder ihop över- och underkant"],
           ["Håltagningar", "Avväxlingsjärn runt om, diagonaljärn i hörn"],
@@ -531,7 +531,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Överkantsjärnen över ett mellanstöd ska täcka området där böjningen är negativ, plus förankringslängd. I kontinuerliga bjälklag hamnar det ofta i storleksordningen en fjärdedel till en tredjedel av spännvidden ut i fältet på var sida. Ritningen anger exakta längder – kapas järnen kortare uppstår sprickor i överkant en bit från stödet." },
 
       { type: "h2", text: "Räkneexempel: underkant i ett fält 6 × 8 m" },
-      { type: "p", text: "Med Ø10 c/c 150 i båda riktningar blir det 54 järn à 6 m och 41 järn à 8 m – cirka 650 m eller drygt 400 kg (Ø10 väger 0,617 kg/m). Till det kommer överkant över stöd, kantbyglar och skarvar." },
+      { type: "p", text: "Med Ø10 c/c 150 i båda riktningarna blir det 54 järn à 6 m och 41 järn à 8 m – cirka 650 m eller drygt 400 kg (Ø10 väger 0,617 kg/m). Till det kommer överkant över stöd, kantbyglar och skarvar." },
 
       { type: "h2", text: "Platsgjutet eller på plattbärlag?" },
       { type: "p", text: "Ett helt platsgjutet bjälklag kräver form och stämp, och all armering läggs på plats. Med plattbärlag (prefabricerade tunna betongplattor med fackverksbalkar) ligger underkantsarmeringen redan ingjuten i bärlaget. På byggplatsen läggs då skarvarmering över bärlagsfogarna, överkantsarmering och eventuella förstärkningar innan pågjutningen." },
@@ -663,7 +663,7 @@ export const armeringTill1: Post[] = [
     faqs: [
       { q: "Var ska armeringen ligga i en balkong?", a: "I en utkragande balkong ligger huvudarmeringen i överkant, eftersom det är där dragkraften uppstår. Den förankras in i bjälklaget eller i en bärande infästning." },
       { q: "Vilket täckskikt behövs på en balkong?", a: "Större än inomhus eftersom balkongen utsätts för fukt och frost – ofta 30–45 mm. Exponeringsklass och ritning avgör." },
-      { q: "Varför spricker gamla balkonger?", a: "Ofta för att armeringen ligger för nära ytan och har rostat. Rosten sprängs ut betongen. Rätt täckskikt och rätt höjd på armeringen förebygger det." },
+      { q: "Varför spricker gamla balkonger?", a: "Ofta för att armeringen ligger för nära ytan och har rostat. Rosten spränger loss betongen. Rätt täckskikt och rätt höjd på armeringen förebygger det." },
       { q: "Kan jag gjuta en balkong själv?", a: "En balkong är bärande och ska dimensioneras av konstruktör. Armering och infästning måste följa ritningen exakt." },
       { q: "Måste balkongen vara utkragande?", a: "Nej. En balkong kan också bäras av pelare eller väggar. Då ändras armeringen, eftersom dragkraften hamnar i underkant i fältet." },
     ],
@@ -1091,7 +1091,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Ett helårsisolerat uterum med golvvärme räknas i praktiken som en tillbyggnad. Grunden byggs då som en isolerad platta på mark med kantbalk, nät och kantbalksbyglar – samma princip som för en villa, beskriven i [platta på mark – uppbyggnad och armering](/blogg/armering-platta-pa-mark). Glaspartierna ger ofta koncentrerade laster vid hörnstolparna, där kantbalken kan behöva förstärkas." },
 
       { type: "h2", text: "Anslutningen mot huset" },
-      { type: "p", text: "Uterummets platta och husets grund rör sig olika. Ofta görs en rörelsefog mellan dem, men ibland förankras plattan i husgrunden med borrade och ingjutna järn. Vilken lösning som gäller beror på husets grundtyp och ska framgå av ritningen. Fukt och kallras vid anslutningen är vanliga problem om detaljen slarvas." },
+      { type: "p", text: "Uterummets platta och husets grund rör sig olika. Ofta görs en rörelsefog mellan dem, men ibland förankras plattan i husgrunden med borrade och ingjutna järn. Vilken lösning som gäller beror på husets grundtyp och ska framgå av ritningen. Fukt och kallras vid anslutningen är vanliga problem om man slarvar med detaljen." },
 
       { type: "h2", text: "Exempel: uterum 3 × 5 m" },
       { type: "ul", items: [
@@ -1198,7 +1198,7 @@ export const armeringTill1: Post[] = [
       },
 
       { type: "h2", text: "Fristående bastu" },
-      { type: "p", text: "En vedeldad bastustuga vid sjön kan stå på plintar med trägolv, men vill du ha gjutet golv byggs en platta. För en bastu som bara värms vid användning räcker ofta en oisolerad platta med markisolering. En året-runt-uppvärmd bastustuga byggs som en liten platta på mark – se [platta på mark – uppbyggnad och armering](/blogg/armering-platta-pa-mark)." },
+      { type: "p", text: "En vedeldad bastustuga vid sjön kan stå på plintar med trägolv, men vill du ha gjutet golv byggs en platta. För en bastu som bara värms vid användning räcker ofta en oisolerad platta med markisolering. En bastustuga som är uppvärmd året runt byggs som en liten platta på mark – se [platta på mark – uppbyggnad och armering](/blogg/armering-platta-pa-mark)." },
 
       { type: "h2", text: "Värme och temperaturrörelser" },
       { type: "p", text: "Ett bastugolv värms upp och svalnar varje gång bastun används. Temperaturrörelserna ger spänningar i plattan, särskilt där golvet möter väggarna och runt aggregatet. Nätet fördelar dessa spänningar så att sprickor blir fina. Ett vedeldat aggregat ska stå på ett underlag som klarar värmen enligt tillverkarens anvisning – ofta är det inte själva plattan som är problemet utan avståndet till brännbart material." },
@@ -1248,7 +1248,7 @@ export const armeringTill1: Post[] = [
     metaTitle: "Armering i platta med golvvärme – nät & slingor",
     metaDescription: "Armering i platta med golvvärme: nätet som fästbas, slingornas läge, täckskikt, distanser och vad du ska undvika vid fogar och skarvar.",
     excerpt:
-      "I en platta med golvvärme gör armeringsnätet dubbel nytta – det armerar plattan och håller slingorna på plats. Här är hur nät, slingor och distanser ska ligga.",
+      "I en platta med golvvärme gör armeringsnätet dubbel nytta – det armerar plattan och håller slingorna på plats. Så här ska nät, slingor och distanser ligga.",
     date,
     readingMinutes: 5,
     keywords: [
@@ -1290,7 +1290,7 @@ export const armeringTill1: Post[] = [
       ] },
 
       { type: "h2", text: "Distanser – fler än du tror" },
-      { type: "p", text: "Nätet bär både sin egen vikt, slingorna och montörerna som går på det. Med för få distanser sjunker nätet mellan stöden. Ett vanligt riktvärde är distanser c/c 0,6–1,0 m i båda riktningar, alltså 1–3 per m², tätare där man går mycket. Distanser med stor fotplatta för cellplast fördelar trycket och sjunker inte ned i isoleringen." },
+      { type: "p", text: "Nätet bär både sin egen vikt, slingorna och montörerna som går på det. Med för få distanser sjunker nätet mellan stöden. Ett vanligt riktvärde är distanser c/c 0,6–1,0 m i båda riktningarna, alltså 1–3 per m², tätare där man går mycket. Distanser med stor fotplatta för cellplast fördelar trycket och sjunker inte ned i isoleringen." },
       { type: "h2", text: "Fogar och sprickor i golvvärmeplattor" },
       { type: "p", text: "Golvvärme ger temperaturrörelser i plattan. En villaplatta gjuts ofta utan sågfogar och litar på nätet för att begränsa sprickor. Är plattan stor eller har ojämn form kan konstruktören föreskriva fogar. Slingorna ska då passera fogen i skyddsrör, och fogens läge måste vara känt innan slingorna läggs." },
       { type: "p", text: "Nätet bör levereras plant och oskadat så att det går att gå på och fästa rören i. Böjda nät är svåra att få att ligga på rätt höjd – en anledning att låta näten levereras på pall direkt till platsen." },
@@ -1393,7 +1393,7 @@ export const armeringTill1: Post[] = [
         "Armeringsritningen omsätts i nätplan och bockningslistor per gjutetapp.",
         "Nät och järn tillverkas och märks per etapp och position.",
         "Leveranserna anpassas till gjutordningen, så att arbetsplatsen inte fylls i onödan.",
-        "Montage sker med vår [armeringsmontage](/tjanster/armeringsmontage) eller egen personal.",
+        "Montage sker med vårt [armeringsmontage](/tjanster/armeringsmontage) eller egen personal.",
       ] },
 
       { type: "h2", text: "Dimensioneras alltid av konstruktör" },

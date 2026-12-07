@@ -49,7 +49,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
           <div style={{ height: "8px", width: "80px", background: "#ea580c", borderRadius: "4px" }} />
           <div style={{ color: "#94a3b8", fontSize: "30px" }}>
-            Tillverkning · Leverans · Montage — efter din bockningslista
+            Tillverkning · Leverans · Montage – efter din bockningslista
           </div>
         </div>
       </div>

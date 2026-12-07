@@ -331,7 +331,7 @@ export const guider1: Post[] = [
       ] },
 
       { type: "h2", text: "Från ritning till beställning" },
-      { type: "p", text: "Ritningen visar var armeringen ska ligga. För att tillverka den behövs en förteckning med varje position: form, mått, Ø och antal. Finns den inte på ritningen måste den tas fram – det är vad som kallas armeringsspecifikation eller bockningslista, och arbetet kallas [specning av armering](/tjanster/armeringsspecifikation). Hur en sådan ser ut visar vi i [armeringsspecifikation – exempel](/blogg/armeringsspecifikation-exempel)." },
+      { type: "p", text: "Ritningen visar var armeringen ska ligga. För att tillverka den behövs en förteckning med varje position: form, mått, Ø och antal. Finns den inte på ritningen måste den tas fram – det är det som kallas armeringsspecifikation eller bockningslista, och arbetet kallas [specning av armering](/tjanster/armeringsspecifikation). Hur en sådan ser ut visar vi i [armeringsspecifikation – exempel](/blogg/armeringsspecifikation-exempel)." },
       { type: "p", text: "Skicka din ritning (PDF, DWG eller foto) till oss via [armeringsspecifikation](/tjanster/armeringsspecifikation) eller [offertformuläret](/offert). Vi tar fram specifikationen, du godkänner den och vi tillverkar, märker per position och levererar i hela Sverige – så kallad [ILF-armering](/blogg/ilf-inlaggningsfardig-armering). Mer om tillverkningen: [klippt och bockad armering efter ritning](/produkter/klippt-och-bockad) och [prefabricerade armeringskorgar och nät](/prefab-armering)." },
     ],
     faqs: [
@@ -435,7 +435,7 @@ export const guider1: Post[] = [
       { q: "Vad ska en armeringsspecifikation innehålla?", a: "Positionsnummer, antal, dimension (Ø), typform, mått per skänkel, klipplängd, total längd och vikt – gärna uppdelat per byggdel eller gjutetapp." },
       { q: "Hur räknar man vikten i en armeringsspecifikation?", a: "Antal × klipplängd i meter × vikt per meter för dimensionen. Ø10 väger 0,617 kg/m och Ø12 0,888 kg/m, så 40 järn Ø12 à 6 m väger 213,1 kg." },
       { q: "Är armeringsspecifikation samma sak som bockningslista?", a: "I praktiken ja. Båda listar varje position med form, mått, dimension och antal. Specifikationen innehåller ofta också vikter och uppdelning per byggdel." },
-      { q: "Finns det en mall för armeringsspecifikation?", a: "Ja, vår bockningslista-mall i CSV-format har kolumnerna för position, antal, Ø, form och mått och kan öppnas i Excel." },
+      { q: "Finns det en mall för armeringsspecifikation?", a: "Ja, vår mall för bockningslista i CSV-format har kolumnerna för position, antal, Ø, form och mått och kan öppnas i Excel." },
     ],
     target: { href: "/tjanster/armeringsspecifikation", label: "Få armeringsspec från ritning" },
     category: "guider",
@@ -483,7 +483,7 @@ export const guider1: Post[] = [
         "Sortering per byggdel, våning eller gjutetapp.",
         "Leverans enligt tidplan – en etapp i taget eller allt på en gång.",
       ] },
-      { type: "p", text: "Svetsade korgar, nät och distanser räknas oftast inte som ILF i strikt mening men levereras gärna i samma leverans. Se även [armeringskorgar](/produkter/armeringskorgar)." },
+      { type: "p", text: "Svetsade korgar, nät och distanser räknas oftast inte som ILF i strikt mening men följer gärna med i samma leverans. Se även [armeringskorgar](/produkter/armeringskorgar)." },
 
       { type: "h2", text: "Flödet – från ritning till form" },
       { type: "ol", items: [
@@ -507,7 +507,7 @@ export const guider1: Post[] = [
       ] },
 
       { type: "h2", text: "Märkningen – så läser du etiketten" },
-      { type: "p", text: "Varje bunt får en etikett som kopplar den till specifikationen. Den innehåller normalt projekt eller byggdel, positionsnummer, dimension, typform med mått, antal järn och vikt. Armeraren tar fram rätt bunt för den position som ritningen visar – utan att mäta och jämföra järn. Kontrollera vid mottagningen att antalet buntar och positioner stämmer mot följesedeln." },
+      { type: "p", text: "Varje bunt får en etikett som kopplar den till specifikationen. Den innehåller normalt projekt eller byggdel, positionsnummer, dimension, typform med mått, antal järn och vikt. Armeraren tar fram rätt bunt för den position som ritningen visar – utan att mäta och jämföra järn. Kontrollera vid mottagningen att antalet buntar och positioner stämmer med följesedeln." },
 
       { type: "h2", text: "Det här behöver leverantören av dig" },
       { type: "ul", items: [
@@ -787,7 +787,7 @@ export const guider1: Post[] = [
         "Balkar: största bygelavstånd i längdled 0,75 · d (för lodräta byglar).",
         "Pelare: längsgående järn minst Ø8 (rekommenderat värde), i rektangulära pelare minst fyra järn – ett i varje hörn.",
         "Pelarbyglar: diameter minst 6 mm eller Ø/4 av längsjärnen.",
-        "Pelarbyglar: avstånd högst det minsta av 20 × minsta längsjärnets Ø, pelarens minsta mått och 400 mm. Nära balkar, plattor och skarvar multipliceras avståndet med 0,6.",
+        "Pelarbyglar: avstånd högst det minsta av 20 × det minsta längsjärnets Ø, pelarens minsta mått och 400 mm. Nära balkar, plattor och skarvar multipliceras avståndet med 0,6.",
         "Byglar förankras med krokar eller svetsade tvärjärn.",
       ] },
 
@@ -876,7 +876,7 @@ export const guider1: Post[] = [
     ],
     faqs: [
       { q: "Förhindrar armering att betong spricker?", a: "Nej. Armeringen förhindrar inte att betongen krymper och spricker, men den fördelar sprickorna så att de blir många och fina i stället för få och breda." },
-      { q: "Varför får en ny betongplatta krympsprickor?", a: "Oftast för att ytan torkar för snabbt de första timmarna (plastisk krympning) eller för att plattan krymper vid uttorkning och hindras att röra sig. Härdningsskydd, fogar och rätt placerad armering minskar problemet." },
+      { q: "Varför får en ny betongplatta krympsprickor?", a: "Oftast för att ytan torkar för snabbt de första timmarna (plastisk krympning) eller för att plattan krymper vid uttorkning och hindras från att röra sig. Härdningsskydd, fogar och rätt placerad armering minskar problemet." },
       { q: "Var ska sprickarmering ligga i en platta?", a: "Nära den yta där sprickorna ska begränsas, i en platta på mark oftast ovansidan, med det täckskikt ritningen anger. Ett nät som ligger på marken gör ingen nytta mot ytsprickor." },
       { q: "Vilket nät används som sprickarmering?", a: "Vanligt är nät med 150 mm maska, t.ex. 6x150 eller 8x150. Tunna järn tätt fördelar sprickorna bättre än grova järn glest. Konstruktören avgör dimensionen." },
     ],
@@ -963,7 +963,7 @@ export const guider1: Post[] = [
       { type: "p", text: "Fiber flyttar kostnaden från armeringsarbete till betongpris. Jämför därför totalkostnaden: nät plus distanser plus läggning mot fibertillägg per kubikmeter plus eventuell extra ytbehandling. För en villaplatta är nät oftast enklast; för ett stort industrigolv kan fiber vinna. Mängden nät per m² räknar du i [armeringsnät – storlekar och mått](/blogg/armeringsnat-storlekar-och-matt)." },
 
       { type: "h2", text: "Beställ armeringsnät" },
-      { type: "p", text: "Har du bestämt dig för nät – eller en kombination – levererar vi [armeringsnät](/produkter/armeringsnat), kantjärn och distanser till samma leverans i hela Sverige. Skicka mått eller ritning via [offert](/offert)." },
+      { type: "p", text: "Har du bestämt dig för nät – eller en kombination – levererar vi [armeringsnät](/produkter/armeringsnat), kantjärn och distanser i samma leverans i hela Sverige. Skicka mått eller ritning via [offert](/offert)." },
     ],
     faqs: [
       { q: "Kan fiberarmering ersätta armeringsnät?", a: "I vissa golv och plattor på mark med jämnt fördelad last, ja – om det är dimensionerat. I bärande konstruktioner och där sprickbredden ska begränsas med säkerhet behövs konventionell armering." },
@@ -1017,7 +1017,7 @@ export const guider1: Post[] = [
         "Ingen korrosion – intressant i saltmiljö, vid avisningssalt och i havsnära konstruktioner.",
         "Låg vikt – lätt att bära och hantera.",
         "Omagnetisk och isolerande – används nära MR-utrustning, transformatorer och mätinstrument.",
-        "Går att såga igenom – t.ex. i tillfälliga väggar som ska borras av tunnelborrmaskiner.",
+        "Går att såga igenom – t.ex. i tillfälliga väggar som ska borras igenom av tunnelborrmaskiner.",
       ] },
 
       { type: "h2", text: "Nackdelar och fallgropar" },
@@ -1036,7 +1036,7 @@ export const guider1: Post[] = [
       { type: "p", text: "Där korrosion eller magnetism är det avgörande problemet och en konstruktör har dimensionerat för det: kajer och bryggor, broöverbyggnader i saltmiljö, specialrum för medicinsk utrustning och tillfälliga konstruktioner som ska kapas. För en villagrund, ett garage eller ett vanligt golv finns sällan skäl att välja bort stål – rätt täckskikt räcker för att skydda armeringen. Läs om täckskiktet i [distanser och täckskikt](/blogg/distanser-tackskikt-armering)." },
 
       { type: "h2", text: "Varför E-modulen spelar så stor roll" },
-      { type: "p", text: "Armeringen gör nytta först när betongen spricker och stålet börjar töjas. Stål är ungefär fyra gånger styvare än glasfiber. Med samma stålarea och samma last töjs GFRP därför ungefär fyra gånger mer – sprickorna blir bredare och plattan böjer ned mer. För att kompensera behövs ofta mer armering, eller grövre dimensioner, än med stål. Det äter upp en del av viktfördelen och kräver en konstruktör som kan materialet." },
+      { type: "p", text: "Armeringen gör nytta först när betongen spricker och stålet börjar töjas. Stål är ungefär fyra gånger styvare än glasfiber. Med samma armeringsarea och samma last töjs GFRP därför ungefär fyra gånger mer – sprickorna blir bredare och plattan böjer ned mer. För att kompensera behövs ofta mer armering, eller grövre dimensioner, än med stål. Det äter upp en del av viktfördelen och kräver en konstruktör som kan materialet." },
       { type: "p", text: "Även temperaturrörelsen skiljer sig. Stål och betong utvidgar sig nästan lika mycket vid uppvärmning, medan GFRP rör sig annorlunda på tvären. Det är en av anledningarna till att täckskikt och avstånd ofta ökas med kompositarmering." },
 
       { type: "h2", text: "Alternativ om rost är oron" },
@@ -1090,7 +1090,7 @@ export const guider1: Post[] = [
         "Kajer, bryggor och konstruktioner i havsvatten eller skvalpzon (XS3).",
         "Konstruktioner med mycket lång avsedd livslängd där reparation är svår.",
         "Tunna element där tillräckligt täckskikt inte får plats.",
-        "Infästningar som går genom isolering, t.ex. balkonginfästningar och köldbryggebrytare.",
+        "Infästningar som går genom isolering, t.ex. balkonginfästningar och köldbryggsbrytare.",
         "Reparationer där ny armering läggs i gammal, kloridförorenad betong.",
       ] },
 

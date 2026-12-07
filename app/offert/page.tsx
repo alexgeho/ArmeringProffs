@@ -68,10 +68,10 @@ export default function OffertPage() {
             <h2 className="type-h4 mt-4 text-ink">Ingen bockningslista?</h2>
             <p className="mt-2 flex-1 text-ink-soft">
               Ladda ner vår mall för bockningslista, fyll i dina positioner och bifoga den i
-              förfrågan – så räknar vi på den. Saknar du underlag hjälper vi dig fram.
+              förfrågan – så räknar vi på den. Saknar du underlag hjälper vi dig att ta fram det.
             </p>
             <div className="mt-5">
-              <ArrowLink href="/bockningslista-mall.csv" download>Ladda ner bockningslista-mall (CSV)</ArrowLink>
+              <ArrowLink href="/bockningslista-mall.csv" download>Ladda ner mall för bockningslista (CSV)</ArrowLink>
             </div>
           </Panel>
         </div>

@@ -8,7 +8,7 @@ export const b2bLandings: Service[] = [
     h1: "Armering för byggentreprenörer – levererad etapp för etapp",
     metaTitle: "Armering för byggentreprenörer – per etapp",
     metaDescription:
-      "Prefab armering till byggentreprenörer: grund, väggar och bjälklag efter bockningslista, märkt per position och levererat per etapp. Begär offert.",
+      "Prefab armering till byggentreprenörer: grund, väggar och bjälklag efter bockningslista, märkt per position och levererad per etapp. Begär offert.",
     intro:
       "Armeringen ska komma när formen är klar, i rätt ordning och med rätt nummer på varje bunt. Vi tillverkar grund-, stom- och bjälklagsarmering i kamstål B500B efter er bockningslista och levererar den etapp för etapp till arbetsplatsen.",
     keywords: [
@@ -161,7 +161,7 @@ export const b2bLandings: Service[] = [
     h1: "Armering för husfabriker – ett grundpaket per hus",
     metaTitle: "Armering för husfabriker – grundpaket per hus",
     metaDescription:
-      "Armering för husfabriker och småhusproducenter: grundarmering per hus med korgar, nät och distanser, märkt per hus och levererat till tomten.",
+      "Armering för husfabriker och småhusproducenter: grundarmering per hus med korgar, nät och distanser, märkt per hus och levererad till tomten.",
     intro:
       "Samma husmodell, ny tomt varje vecka. Vi gör ett grundpaket per hus med kantbalkskorgar, nät, hörnjärn och distanser, märkt och packat per hus och levererat direkt till tomten.",
     keywords: [
@@ -352,7 +352,7 @@ export const b2bLandings: Service[] = [
     ],
     faqs: [
       { q: "Vilka filformat tar ni emot?", a: "Vanligast är PDF av armeringsritningen och bockningslista i PDF eller Excel. DWG går också bra. Hör av er om ni har ett annat format." },
-      { q: "Ändrar ni i konstruktionen?", a: "Nej. Vi tillverkar efter ritningen. Om något är oklart frågar vi innan tillverkning, dimensioneringen är konstruktörens ansvar." },
+      { q: "Ändrar ni i konstruktionen?", a: "Nej. Vi tillverkar efter ritningen. Om något är oklart frågar vi innan tillverkning. Dimensioneringen är konstruktörens ansvar." },
       { q: "Vad gör ni om dornmått saknas på ritningen?", a: "Vi frågar konstruktören. Vi gissar inte, även om Eurokod 2 anger minsta dorndiameter." },
       { q: "Märks armeringen med våra positionsnummer?", a: "Ja, varje bunt märks med positionsnumret från ritningen eller bockningslistan." },
     ],
@@ -402,7 +402,7 @@ export const b2bLandings: Service[] = [
       },
     ],
     faqs: [
-      { q: "Vilka certifikat levererar ni?", a: "Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen. CE-märkning gäller normalt inte armeringsstål." },
+      { q: "Vilka certifikat levererar ni?", a: "Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen. CE-märkning gäller normalt inte armeringsstål." },
       { q: "Är armeringsstål CE-märkt?", a: "Normalt inte. SS-EN 10080 är inte harmoniserad, så CE-märkning och prestandadeklaration gäller i regel inte armeringsstål. I Sverige hänvisas i stället till SS 212540 och materialcertifikat." },
       { q: "Vad är ett inspektionsintyg 3.1?", a: "Ett materialcertifikat enligt SS-EN 10204 där tillverkaren intygar provade egenskaper för den levererade chargen, kontrollerat av en från produktionen oberoende representant." },
       { q: "Kan ni lämna pris innan vi vunnit upphandlingen?", a: "Ja. Vi räknar på förfrågningsunderlaget så att ni har ett armeringspris till anbudet." },

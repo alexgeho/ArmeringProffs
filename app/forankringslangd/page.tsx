@@ -70,7 +70,7 @@ export default function ForankringslangdPage() {
             avgör alltid slutliga längder.
           </p>
 
-          <h2>Färdigt bockad efter ritning</h2>
+          <h2>Färdigbockad efter ritning</h2>
           <p>
             Förankringar, krokar och byglar tillverkar vi som{" "}
             <Link href="/produkter/klippt-och-bockad" className={link}>klippt och bockad armering</Link> efter din

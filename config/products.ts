@@ -99,7 +99,7 @@ const baseProducts: Product[] = [
         },
       },
       {
-        heading: "Färdig bockad armering eller bocka själv?",
+        heading: "Färdigbockad armering eller bocka själv?",
         text: "Några enstaka byglar går att bocka på plats med handbockare – se [bocka armeringsjärn för hand och med verktyg](/blogg/bocka-armeringsjarn). Men bockning i kyla och omböjning av redan bockade järn begränsas av SS-EN 13670, och grova dimensioner kräver maskin. Med färdigbockad armering slipper du verktyg, kap, spill och mätfel, och montaget börjar så fort leveransen är lossad. Räkna på skillnaden i [prefab armering eller bocka själv](/blogg/prefab-eller-bocka-sjalv).",
       },
       {
@@ -108,7 +108,7 @@ const baseProducts: Product[] = [
       },
       {
         heading: "Material och dokumentation",
-        text: "På ritningen står oftast B500B. Kamstålet följer SS-EN 10080 och den svenska produktspecifikationen SS 212540, och stål i klass C (K500C-T) uppfyller kraven för B500B. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen – ange det i förfrågan om projektet kräver det.",
+        text: "På ritningen står oftast B500B. Kamstålet följer SS-EN 10080 och den svenska produktspecifikationen SS 212540, och stål i klass C (K500C-T) uppfyller kraven för B500B. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen – ange det i förfrågan om projektet kräver det.",
       },
       {
         heading: "Till villa, entreprenad och prefabindustri",
@@ -132,7 +132,7 @@ const baseProducts: Product[] = [
       { q: "Kan jag beställa en liten mängd?", a: "Ja. Frakten räknas efter mängd och ort, så du betalar ingen fast avgift anpassad för stora leveranser." },
       { q: "Hur lång är leveranstiden?", a: "Den beror på mängd, antal positioner och leveransort och anges i offerten. Skriv gärna önskat leveransdatum i förfrågan." },
       { q: "Vad kostar klippt och bockad armering?", a: "Priset beror på vikt, dimensioner och antal bockningar. Skicka bockningslistan eller ritningen så får du pris och frakt i offerten." },
-      { q: "Följer materialcertifikat med den bockade armeringen?", a: "Ja. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan levereras med leveransen." },
+      { q: "Följer materialcertifikat med den bockade armeringen?", a: "Ja. Materialcertifikat 3.1 enligt SS-EN 10204 och EPD kan följa med leveransen." },
     ],
     featured: true,
   },
@@ -336,7 +336,7 @@ const baseProducts: Product[] = [
       },
       {
         heading: "Distanser till armeringsnät",
-        text: "Nätet ska ligga i betongen, inte på marken. Distanserna ger rätt täckskikt – mot cellplast i platta på mark anger ritningen ofta 25–35 mm. Ett vanligt riktvärde är distanser c/c 0,6–1,0 m i båda riktningar, tätare där man går mycket och för klena nät som lätt sviktar. Vi skickar [distanser](/produkter/distanser) och [najtråd](/produkter/najtrad-och-tillbehor) i samma leverans som näten. Läs mer i [distanser och täckskikt](/blogg/distanser-tackskikt-armering).",
+        text: "Nätet ska ligga i betongen, inte på marken. Distanserna ger rätt täckskikt – mot cellplast i platta på mark anger ritningen ofta 25–35 mm. Ett vanligt riktvärde är distanser c/c 0,6–1,0 m i båda riktningarna, tätare där man går mycket och för klena nät som lätt sviktar. Vi skickar [distanser](/produkter/distanser) och [najtråd](/produkter/najtrad-och-tillbehor) i samma leverans som näten. Läs mer i [distanser och täckskikt](/blogg/distanser-tackskikt-armering).",
         image: {
           src: "/images/foto/armeringsnat-platta-pa-mark.webp",
           alt: "Armeringsnät över cellplast i formen till en stor platta på mark, klar för gjutning",
@@ -381,9 +381,9 @@ const baseProducts: Product[] = [
     faqs: [
       { q: "Vilket armeringsnät till garageplatta?", a: "Ofta 6150, kompletterat med kantjärn och kantbalksbyglar. Tyngre last kan kräva grövre nät eller två lager. Konstruktionsritningen gäller." },
       { q: "Hur mycket väger ett armeringsnät 6150?", a: "Ett 150-nät väger ca 2,1 kg/m² (5150), 3,0 (6150), 4,0 (7150) och 5,3 kg/m² (8150). Ett nät på 2,35 × 5 m i 6150 väger omkring 35 kg." },
-      { q: "Vad betyder 8150?", a: "Tråd Ø8 mm med 150 mm mellan trådarna i båda riktningar. Det är ett grövre nät för golv och plattor med tyngre last." },
+      { q: "Vad betyder 8150?", a: "Tråd Ø8 mm med 150 mm mellan trådarna i båda riktningarna. Det är ett grövre nät för golv och plattor med tyngre last." },
       { q: "Hur mycket ska armeringsnät överlappa?", a: "Minst två rutor, för 150-nät ca 300 mm, och skarven najas. Fingerskarvnät ger kortare överlapp." },
-      { q: "Hur många distanser behövs till armeringsnät?", a: "Ett vanligt riktvärde är c/c 0,6–1,0 m i båda riktningar, tätare för klena nät och där man går mycket. Täckskiktet på ritningen avgör distansens höjd." },
+      { q: "Hur många distanser behövs till armeringsnät?", a: "Ett vanligt riktvärde är c/c 0,6–1,0 m i båda riktningarna, tätare för klena nät och där man går mycket. Täckskiktet på ritningen avgör distansens höjd." },
       { q: "Kan ni räkna ut hur många nät jag behöver?", a: "Ja. Skicka plattans mått eller ritningen så räknar vi antal nät med överlapp samt kantjärn och distanser, i en samlad offert." },
       { q: "Kan ni kapa armeringsnät efter mått?", a: "Ja. Vi kapar nät till valfria mått efter plattan eller ritningen, så att du får färdiga ark utan kapning på bygget." },
       { q: "Finns armeringsnät med mindre rutor?", a: "Lagernäten har 150 mm ruta. Tätare ruta tillverkas som specialnät efter ritningens maskvidd och tråd." },
@@ -426,7 +426,7 @@ const baseProducts: Product[] = [
       },
       {
         heading: "Det här behöver vi",
-        text: "Yttermått, maskvidd i båda riktningar, tråddimension, eventuella utstick och urtag samt antal per typ. Enklast är att skicka ritningen eller en nätförteckning. Vi stämmer av måtten innan tillverkning.",
+        text: "Yttermått, maskvidd i båda riktningarna, tråddimension, eventuella utstick och urtag samt antal per typ. Enklast är att skicka ritningen eller en nätförteckning. Vi stämmer av måtten innan tillverkning.",
       },
       {
         heading: "Nät, järn och distanser i en leverans",
@@ -568,7 +568,7 @@ const baseProducts: Product[] = [
     h1: "Distanser för armering – distansklossar och nätstöd",
     metaTitle: "Distanser armering – distansklossar och nätstöd",
     metaDescription:
-      "Distanser för armering: distansklossar, distanslister och nätstöd för rätt täckskikt – höjd efter ritningen, levererat med armeringen i hela Sverige.",
+      "Distanser för armering: distansklossar, distanslister och nätstöd för rätt täckskikt – höjd efter ritningen, levererade med armeringen i hela Sverige.",
     intro:
       "Distanser håller armeringen på rätt höjd så att täckskiktet blir det ritningen anger. Vi levererar distansklossar, distanslister och nätstöd i rätt höjd och antal, i samma leverans som armeringen.",
     image: {

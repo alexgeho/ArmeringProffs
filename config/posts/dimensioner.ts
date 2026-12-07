@@ -139,7 +139,7 @@ const jarn: Post[] = [
         ["150 mm", "335 mm²/m", "6,7", "ca 2,6 kg"],
         ["200 mm", "252 mm²/m", "5", "ca 2,0 kg"],
         ["300 mm", "168 mm²/m", "3,3", "ca 1,3 kg"],
-      ], caption: "*En riktning, ett lager. Ø8 s150 i båda riktningar ger samma area som nät 8150." },
+      ], caption: "*En riktning, ett lager. Ø8 s150 i båda riktningarna ger samma area som nät 8150." },
 
       { type: "h2", text: "Byglar och krokar i Ø8" },
       { type: "p", text: "Bockas Ø8 runt en 32 mm dorn blir innerradien 16 mm. En 135°-krok ska ha en rak ände på minst 50 mm (5 × Ø = 40 mm, men 50 mm är golvet). En 90°-bock på en bygel behöver minst 80 mm. Hur byglarna formas och mäts går vi igenom i [armeringsbyglar](/blogg/armeringsbyglar)." },
@@ -221,7 +221,7 @@ const jarn: Post[] = [
         ["150 mm", "524 mm²/m", "6,7", "ca 4,1 kg"],
         ["200 mm", "392 mm²/m", "5", "ca 3,1 kg"],
         ["300 mm", "262 mm²/m", "3,3", "ca 2,1 kg"],
-      ], caption: "*En riktning, ett lager. Ø10 s150 i båda riktningar motsvarar nät 10150." },
+      ], caption: "*En riktning, ett lager. Ø10 s150 i båda riktningarna motsvarar nät 10150." },
       { type: "p", text: "Ø10 s200 ger ungefär samma area som Ø8 s125. Grövre järn med större avstånd ger färre stänger att lägga och binda, men kräver längre skarvar." },
 
       { type: "h2", text: "Bockning och krokar" },
@@ -294,7 +294,7 @@ const jarn: Post[] = [
         "Kantjärn i över- och underkant av kantbalken runt en platta på mark.",
         "Förstärkning under bärande innerväggar och vid punktlaster.",
         "Plintar och mindre grundsulor.",
-        "Källarväggar och stödmurar – vertikala järn i dragen sida.",
+        "Källarväggar och stödmurar – vertikala järn i den dragna sidan.",
         "Hörnjärn (L-järn) som för kantjärnen runt hörnen.",
       ] },
 
@@ -503,7 +503,7 @@ const jarn: Post[] = [
       { type: "p", text: "En 12-metersstång Ø20 väger nästan 30 kg och är svår att bära ensam. Kapade och bockade järn i rätt längd minskar lyft och spill. Märkta buntar per position gör att rätt järn hamnar på rätt plats direkt från lastbilen." },
 
       { type: "h2", text: "Ø20 i pelare och fundament" },
-      { type: "p", text: "I pelare med Ø20 som huvudjärn ska byglarna vara minst 6 mm och minst en fjärdedel av huvudjärnets diameter – Ø6 räcker alltså formellt, men Ø8 är vanligt i praktiken – ritningen avgör. Startjärn från fundamentet bockas ofta som L-järn med fot, och den stora dornen gör att foten tar mer plats än man tror. Rita in radien när du kontrollerar måtten." },
+      { type: "p", text: "I pelare med Ø20 som huvudjärn ska byglarna vara minst 6 mm och minst en fjärdedel av huvudjärnets diameter – Ø6 räcker alltså formellt, men Ø8 är vanligt i praktiken. Ritningen avgör. Startjärn från fundamentet bockas ofta som L-järn med fot, och den stora dornen gör att foten tar mer plats än man tror. Rita in radien när du kontrollerar måtten." },
 
       { type: "h2", text: "Ø20 bockat med 7Ø-dorn" },
       { type: "p", text: "Vi bockar Ø20 i maskin med rätt dorn och räknar klipplängden efter den större radien, så att yttermåtten stämmer. Buntarna märks per position. Skicka bockningslistan via [klippt och bockad armering](/produkter/klippt-och-bockad) eller [offert](/offert)." },
@@ -586,7 +586,7 @@ const jarn: Post[] = [
         "Byglar i pelare med Ø25 som huvudjärn måste vara minst Ø8 – en fjärdedel av 25 mm är mer än 6 mm (Eurokod 2, 9.5.3).",
       ] },
 
-      { type: "figure", illustration: "rebar-diameters", caption: "Ø25 är fyra gånger så grov i area som Ø12." },
+      { type: "figure", illustration: "rebar-diameters", caption: "Ø25 har fyra gånger så stor area som Ø12." },
 
       { type: "h2", text: "Hantering och leverans" },
       { type: "p", text: "Ett ton Ø25 är bara cirka 22 stänger à 12 m, men varje stång väger 46 kg. Kapade och bockade järn i rätt längd minskar lyft på arbetsplatsen. Vi märker varje bunt per position så att rätt järn lyfts till rätt plint." },
@@ -843,7 +843,7 @@ const nat: Post[] = [
         "Räknat med ark på 2 × 5 m: sex ark.",
         "Vikt: sex ark à ca 30 kg ≈ 178 kg levererat (cirka 163 kg i plattan inkl. överlapp).",
       ] },
-      { type: "p", text: "Till det kommer kantjärn, byglar och distanser. En garageplatta med 6150 och kantbalk ryms ofta på en och samma leverans." },
+      { type: "p", text: "Till det kommer kantjärn, byglar och distanser. En garageplatta med 6150 och kantbalk ryms ofta i en och samma leverans." },
 
       { type: "h2", text: "Fingerskarvnät och specialnät" },
       { type: "p", text: "Fingerskarvnät har trådar som sticker ut i kanterna så att två ark kan skarvas utan dubbla lager tråd. Det sparar stål och gör plattan jämnare i tjocklek. Specialnät tillverkas med andra yttermått när lagerformatet ger för mycket spill." },
@@ -859,7 +859,7 @@ const nat: Post[] = [
       { q: "Hur mycket väger armeringsnät 6150?", a: "Cirka 2,96 kg per m². Ett ark på 2 × 5 m väger runt 30 kg." },
       { q: "Är 6150 rätt nät till garageplatta?", a: "Ofta ja, kompletterat med kantjärn och byglar i kantbalken. Laster och ritning avgör." },
       { q: "Hur mycket ska 6150 överlappa?", a: "Minst 150 mm och en maska enligt Eurokod 2 tabell 8.4. I praktiken läggs två rutor, cirka 300 mm, omlott." },
-      { q: "Vad betyder 6150?", a: "Ø6 mm tråd med 150 mm mellan trådarna i båda riktningar." },
+      { q: "Vad betyder 6150?", a: "Ø6 mm tråd med 150 mm mellan trådarna i båda riktningarna." },
     ],
     target: { href: "/produkter/armeringsnat", label: "Beställ armeringsnät 6150" },
     category: "dimensioner",
@@ -926,7 +926,7 @@ const nat: Post[] = [
         "Räknat med ark på 2 × 5 m: 18 ark.",
         "Vikt: 172 m² × 4,03 kg ≈ 690 kg nät.",
       ] },
-      { type: "p", text: "Ett ark på cirka 40 kg är tungt men går att bära för två personer. Lägg distanserna tätt nog att nätet inte sjunker när man går på det." },
+      { type: "p", text: "Ett ark på cirka 40 kg är tungt men går att bära för två personer. Lägg distanserna så tätt att nätet inte sjunker när man går på det." },
 
       { type: "h2", text: "Lagernät eller specialnät?" },
       { type: "p", text: "7150 finns inte hos alla leverantörer i lager. När måtten inte passar standardformatet tillverkas nätet som specialnät med anpassade yttermått och trådlängder, vilket minskar kapning och spill. Mer om beteckningar och format finns i [armeringsnät – storlekar och mått](/blogg/armeringsnat-storlekar-och-matt)." },
@@ -1071,7 +1071,7 @@ const nat: Post[] = [
       ] },
 
       { type: "h2", text: "Nät eller lösa järn Ø10 s150?" },
-      { type: "p", text: "10150 ger samma area som lösa Ø10-järn med 150 mm centrumavstånd i båda riktningar (se [armeringsjärn 10 mm](/blogg/armeringsjarn-10-mm)). Skillnaden ligger i montaget:" },
+      { type: "p", text: "10150 ger samma area som lösa Ø10-järn med 150 mm centrumavstånd i båda riktningarna (se [armeringsjärn 10 mm](/blogg/armeringsjarn-10-mm)). Skillnaden ligger i montaget:" },
       { type: "ul", items: [
         "Nät: korsningarna är redan svetsade – ingen najning av varje kryss.",
         "Nät: jämn delning över hela ytan.",
@@ -1123,7 +1123,7 @@ const byglar: Post[] = [
     metaDescription:
       "U-bygel i armering: typform C med måtten a, b och c. Så räknar du mått och klipplängd, var U-byglar används i vägg och kantbalk och hur du beställer dem.",
     excerpt:
-      "U-bygeln är ett U-format armeringsjärn som används i väggändar, kantbalkar och skarvar. Här är hur måtten anges, hur du räknar klipplängd och vikt – och hur du beställer rätt.",
+      "U-bygeln är ett U-format armeringsjärn som används i väggändar, kantbalkar och skarvar. Här ser du hur måtten anges, hur du räknar klipplängd och vikt – och hur du beställer rätt.",
     date,
     readingMinutes: 6,
     keywords: [
@@ -1203,7 +1203,7 @@ const byglar: Post[] = [
     title: "B-bygel – vinkeljärn och hörnjärn i armering",
     metaTitle: "B-bygel armering – vinkeljärn & hörnjärn",
     metaDescription:
-      "B-bygel är typform B: ett vinkeljärn med 90° bock. Så används den som hörnjärn i kantbalk och som anslutningsjärn, så räknar du mått, klipplängd och antal.",
+      "B-bygel är typform B: ett vinkeljärn med 90°-bock. Så används den som hörnjärn i kantbalk och som anslutningsjärn, så räknar du mått, klipplängd och antal.",
     excerpt:
       "B-bygeln är egentligen ett L-format vinkeljärn. Den gör att kantjärn och väggarmering kan fortsätta runt hörn och in i nästa gjutning. Här är mått, räkneexempel och regler.",
     date,
@@ -1230,7 +1230,7 @@ const byglar: Post[] = [
       { type: "figure", illustration: "bending-shapes", caption: "Vinkeljärn (typform B) bland de vanligaste bockformerna." },
 
       { type: "h2", text: "Hörnjärn i kantbalk" },
-      { type: "p", text: "Kantjärnen i en kantbalk ligger raka längs sidorna. I hörnen tar de slut, och kraften måste föras runt hörnet. Det görs med B-byglar som läggs omlott med kantjärnen i båda riktningar. Varje ben behöver därför vara minst lika långt som skarvlängden." },
+      { type: "p", text: "Kantjärnen i en kantbalk ligger raka längs sidorna. I hörnen tar de slut, och kraften måste föras runt hörnet. Det görs med B-byglar som läggs omlott med kantjärnen i båda riktningarna. Varje ben behöver därför vara minst lika långt som skarvlängden." },
       { type: "ul", items: [
         "Ett hörnjärn per kantjärn och hörn – fyra kantjärn ger fyra hörnjärn i varje hörn.",
         "En rektangulär platta har fyra hörn: 16 hörnjärn med fyra kantjärn.",
@@ -1271,7 +1271,7 @@ const byglar: Post[] = [
       { type: "p", text: "Ett par hörnjärn går att bocka för hand – se [bocka armeringsjärn](/blogg/bocka-armeringsjarn). Anslutningsjärn längs en hel vägg blir däremot många och måste vara lika. Vi bockar dem i maskin och märker dem per position. Skicka listan via [byglar och hakar](/produkter/byglar-och-hakar) eller [offert](/offert)." },
     ],
     faqs: [
-      { q: "Vad är en B-bygel?", a: "Ett vinkeljärn med 90° bock – typform B. Det används som hörnjärn i kantbalkar och som anslutningsjärn mellan platta och vägg." },
+      { q: "Vad är en B-bygel?", a: "Ett vinkeljärn med 90°-bock – typform B. Det används som hörnjärn i kantbalkar och som anslutningsjärn mellan platta och vägg." },
       { q: "Hur långa ska benen på ett hörnjärn vara?", a: "Minst skarvlängden mot kantjärnen, ofta 40–60 × Ø. Ritningen anger längden." },
       { q: "Hur många hörnjärn behövs?", a: "Ett per kantjärn och hörn. Med fyra kantjärn och fyra hörn blir det 16 hörnjärn." },
       { q: "Vad är skillnaden mellan B- och D-form?", a: "Typform B har 90° vinkel. Är vinkeln en annan anges den som typform D med vinkeln utskriven." },
@@ -1287,7 +1287,7 @@ const byglar: Post[] = [
     metaDescription:
       "N-bygel är en sluten bygel (typform N) för balkar och pelare. Så räknar du ut a och b, tätare byglar vid skarvar och pelarändar, vikt och antal per meter.",
     excerpt:
-      "N-bygeln omsluter huvudjärnen i balkar och pelare. Här är hur måtten räknas fram ur tvärsnittet, var byglarna ska sitta tätare och hur du räknar antal och vikt.",
+      "N-bygeln omsluter huvudjärnen i balkar och pelare. Här ser du hur måtten räknas fram ur tvärsnittet, var byglarna ska sitta tätare och hur du räknar antal och vikt.",
     date,
     updated: "2026-11-18",
     readingMinutes: 6,
@@ -1368,7 +1368,7 @@ const byglar: Post[] = [
     title: "C-bygel och hårnål – byglar för fria kanter och förankring",
     metaTitle: "C-bygel & hårnål – fria kanter, förankring",
     metaDescription:
-      "C-bygel och hårnål i armering: kantbyglar i fria kanter enligt Eurokod 2, hårnål (typform S) med 180° bock, dorndiameter, mått och när de används.",
+      "C-bygel och hårnål i armering: kantbyglar i fria kanter enligt Eurokod 2, hårnål (typform S) med 180°-bock, dorndiameter, mått och när de används.",
     excerpt:
       "C-byglar stänger fria kanter i plattor och väggar. Hårnålen förankrar järn med en 180°-bock. Här är reglerna, måtten och skillnaden mellan formerna.",
     date,
@@ -1439,7 +1439,7 @@ const byglar: Post[] = [
     ],
     faqs: [
       { q: "Vad är en C-bygel?", a: "En U-formad bygel – typform C. Namnet används ofta om byglar som stänger fria kanter i plattor och väggar." },
-      { q: "Vad är en hårnål i armering?", a: "Ett järn med två parallella ben och en 180° rund bock – typform S. Den används för förankring vid upplag, ändar och konsoler." },
+      { q: "Vad är en hårnål i armering?", a: "Ett järn med två parallella ben och en rund 180°-bock – typform S. Den används för förankring vid upplag, ändar och konsoler." },
       { q: "Måste fria plattkanter ha byglar?", a: "Eurokod 2 anger att fria kanter normalt ska ha längs- och tvärarmering, typiskt U-byglar runt kanten. Ritningen avgör utformningen." },
       { q: "Vilken bockningsradie har en hårnål?", a: "Minst dorn 4 × Ø upp till Ø16 och 7 × Ø för grövre. Konstruktören kan kräva större radie." },
     ],
@@ -1499,7 +1499,7 @@ const byglar: Post[] = [
       { type: "p", text: "Observera att typform S i svensk bockningslista är hårnålen – inte S-haken. S-haken anges ofta som en rak stång med ändkrokar åt motsatt håll, eller som specialform med skiss. Skriv ut krokarnas vinkel och riktning så blir det rätt. Se alla koder i [typformer för bockning](/tjanster/bockningslista) och skillnaden mot hårnålen i [C-bygel och hårnål](/blogg/c-bygel-harnal-armering)." },
 
       { type: "h2", text: "Antal" },
-      { type: "p", text: "Antalet anges ofta som st per m² vägg eller som ett visst avstånd i båda riktningar, till exempel varannan korsning. En vägg på 3 × 10 m med hakar i ett rutmönster på 600 × 600 mm kräver cirka 6 × 18 ≈ 108 hakar. Ritningen gäller." },
+      { type: "p", text: "Antalet anges ofta som st per m² vägg eller som ett visst avstånd i båda riktningarna, till exempel varannan korsning. En vägg på 3 × 10 m med hakar i ett rutmönster på 600 × 600 mm kräver cirka 6 × 18 ≈ 108 hakar. Ritningen gäller." },
 
       { type: "h2", text: "Vanliga misstag" },
       { type: "p", text: "Hakar som är för långa sticker ut mot formen och ger för litet täckskikt. Hakar som är för korta går inte att trä på. Därför är exakta mått viktigare för hakar än för de flesta andra järn. Ett annat fel är att hakarna inte griper om de yttersta järnen utan bara hängs på nätet – då håller de inte ihop lagren." },
@@ -1524,7 +1524,7 @@ const byglar: Post[] = [
     metaDescription:
       "Kantjärn i kantbalken och förankringsjärn i anslutningar: dimensioner, hur du räknar löpmeter och skarvar, uppstickare och inborrning i befintlig betong.",
     excerpt:
-      "Kantjärnen bär kantbalken och förankringsjärnen kopplar ihop gjutningar. Här är hur du räknar mängd, skarvar och hörn – och vad som gäller vid anslutning till befintlig betong.",
+      "Kantjärnen bär kantbalken och förankringsjärnen kopplar ihop gjutningar. Här ser du hur du räknar mängd, skarvar och hörn – och vad som gäller vid anslutning till befintlig betong.",
     date,
     readingMinutes: 6,
     keywords: [
@@ -1544,7 +1544,7 @@ const byglar: Post[] = [
         "Dimension: ofta Ø10–Ø12 i villagrunder, grövre vid större laster.",
         "Antal: vanligen två eller fler järn i både över- och underkant – ritningen anger.",
         "Läge: i byglarnas hörn, med täckskikt mot form och mark.",
-        "Hörn: kantjärnen förs runt hörnet med hörnjärn (B-form) som skarvas i båda riktningar.",
+        "Hörn: kantjärnen förs runt hörnet med hörnjärn (B-form) som skarvas i båda riktningarna.",
       ] },
 
       { type: "h2", text: "Räkna mängden kantjärn" },
