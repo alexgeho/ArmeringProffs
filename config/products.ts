@@ -352,7 +352,7 @@ const baseProducts: Product[] = [
       },
       {
         heading: "Armeringsnät med små rutor",
-        text: "Lagernäten 5150–8150 har 150 mm ruta. Kräver ritningen tätare ruta tillverkar vi [specialnät](/produkter/svetsad-armering) med den maskvidd och tråd som anges. Till uteplats, förråd och andra mindre plattor räcker oftast ett vanligt 150-nät – se [armeringsmatta till platta och trädgård](/armeringsmatta).",
+        text: "Lagernäten 5150–8150 har 150 mm ruta. Kräver ritningen tätare ruta tillverkar vi [specialnät](/produkter/svetsad-armering) med den maskvidd och tråd som anges. Till uteplats, förråd och andra mindre plattor räcker oftast ett vanligt 150-nät – se [armeringsmatta till platta och uteplats](/armeringsmatta).",
       },
       {
         heading: "Galvaniserat eller rostfritt armeringsnät?",

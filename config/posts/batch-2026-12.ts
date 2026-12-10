@@ -29,6 +29,7 @@ export const batch202612: Post[] = [
       { type: "h2", text: "Varför betong behöver armering" },
       { type: "p", text: "Betongens draghållfasthet är bara ungefär en tiondel av tryckhållfastheten. En oarmerad balk som belastas uppifrån spricker därför i underkant långt innan överkanten är i närheten av att krossas. Samma sak händer i en platta som torkar och krymper: krympningen ger dragspänningar, och utan stål samlas de i några få breda sprickor." },
       { type: "p", text: "Stålet har ungefär samma draghållfasthet som tryckhållfasthet och klarar många gånger mer drag än betongen. När sprickan uppstår tar stålet över kraften och fördelar den. Resultatet blir många fina sprickor i stället för en enda bred – och det är just sprickbredden som avgör om konstruktionen håller tätt och om armeringen rostar." },
+      { type: "photo", src: "/images/foto/armerad-betong-1-v2.webp", alt: "Armerad betong i en balk: tryck i överkant tas av betongen, drag i underkant tas av armeringen", caption: "Betongen tar trycket i överkant, armeringen i underkant tar draget och håller ihop sprickorna." },
 
       { type: "h2", text: "Därför fungerar stål och betong ihop" },
       { type: "ul", items: [
@@ -37,7 +38,7 @@ export const batch202612: Post[] = [
         "Korrosionsskydd – betongen är starkt basisk och bildar en skyddande hinna på stålet. Så länge täckskiktet är tätt och tillräckligt tjockt rostar armeringen inte.",
         "Brandskydd – betongen isolerar stålet, som annars tappar hållfasthet vid höga temperaturer.",
       ] },
-      { type: "photo", src: "/images/foto/armerad-betong-2.webp", alt: "Nygjuten platta på mark av armerad betong med formen kvar", caption: "Platta på mark – den vanligaste formen av armerad betong i villabygge." },
+      { type: "photo", src: "/images/foto/armerad-betong-2-v2.webp", alt: "Nygjuten platta på mark av armerad betong med kantelement runt om", caption: "Platta på mark – den vanligaste formen av armerad betong i villabygge." },
 
       { type: "h2", text: "Var armeringen ska ligga" },
       { type: "p", text: "Armeringen gör bara nytta där betongen dras. I en fritt upplagd balk är det underkanten, över ett stöd är det överkanten, i en stödmur är det sidan mot jorden. Därför ritar konstruktören ut läget för varje järn – och därför spelar det stor roll att armeringen ligger kvar på rätt höjd när betongen pumpas in." },
@@ -61,7 +62,6 @@ export const batch202612: Post[] = [
       { type: "p", text: "Linor eller stänger av höghållfast stål spänns innan eller efter gjutningen. Förspänningen trycker ihop betongen i förväg, så att den aldrig – eller sällan – utsätts för drag. Det ger längre spännvidder och tunnare bjälklag, till exempel i håldäck och broar. Förspänd betong tillverkas i fabrik eller med särskild utrustning på plats." },
       { type: "h3", text: "Fiberarmerad betong" },
       { type: "p", text: "Korta fibrer av stål eller plast blandas i betongen. Fibrerna begränsar krympsprickor och kan ersätta nät i vissa industrigolv och plattor, men de kan sällan ersätta huvudarmering i balkar och kantbalkar. Jämförelsen finns i [fiberarmering eller armeringsnät](/blogg/fiberarmering-eller-armeringsnat)." },
-      { type: "photo", src: "/images/foto/armerad-betong-1.webp", alt: "Prefabricerade element av armerad betong med utstickande armeringsbyglar", caption: "Prefabricerade väggelement – byglarna som sticker ut gjuts ihop med nästa del på bygget." },
 
       { type: "h2", text: "Hur mycket armering går det åt?" },
       { type: "p", text: "Mängden anges ofta i kilo stål per kubikmeter betong. En villaplatta på mark ligger ofta kring 30–70 kg/m³, grundbalkar och bjälklag kring 80–150 kg/m³ och balkar och pelare ännu högre. Siffrorna är riktvärden för tidiga kalkyler – den verkliga mängden räknas fram ur ritningen. Fler värden och ett räkneexempel finns i [armering kg per m³](/blogg/armering-kg-per-m3)." },
@@ -146,7 +146,7 @@ export const batch202612: Post[] = [
       { type: "ol", items: [
         "Bestäm höjd och bredd. Ett ark kapat på mitten ger två spaljéer på ca 2,35 × 2,5 m.",
         "Sätt stolpar eller reglar. Mot en vägg: lämna några centimeters luft mellan nät och fasad så att fasaden torkar upp efter regn.",
-        "Fäst nätet med skruv och bricka, rörsvep eller najtråd vid varje stolpe och korsning.",
+        "Fäst nätet med skruv och bricka, buntband eller najtråd vid varje stolpe och korsning.",
         "Lägg grus eller jord närmast nätet i stället för stenplattor – rostvatten kan missfärga sten och ljusa fasader.",
       ] },
 
@@ -158,12 +158,12 @@ export const batch202612: Post[] = [
         "Låt de kapade trådändarna gå ner i jorden eller fäst dem mot lådans insida – då står bågen stadigt.",
         "En tomatbur: rulla ett stycke nät till en cylinder med ca 50 cm diameter och naja ihop kanten.",
       ] },
-      { type: "photo", src: "/images/foto/armeringsnat-i-tradgarden-1.webp", alt: "Odlingsbåge av armeringsnät över en upphöjd odlingslåda med ärtor", caption: "Odlingsbåge av ett böjt nät – ärtor och bönor klättrar upp av sig själva." },
+      { type: "photo", src: "/images/foto/armeringsnat-i-tradgarden-1-v2.webp", alt: "Odlingsbåge av armeringsnät med 150 mm rutor över en odlingslåda", caption: "Odlingsbåge av ett böjt nät – växterna klättrar upp av sig själva." },
 
       { type: "h2", text: "Insynsskydd och avgränsning" },
       { type: "p", text: "Armeringsnät i en ram av trä eller stål blir en lätt skärm mot grannen eller runt uteplatsen. Nätet i sig skymmer inte mycket – insynsskyddet kommer från växterna som klättrar upp. Räkna med att det tar en eller ett par säsonger innan skärmen är tät." },
       { type: "p", text: "Höga skärmar tar vind när växterna har vuxit till, så stolparna behöver stå stadigt – gärna i gjutna plintar. Hur plintar armeras finns i [armering till stolpfundament](/blogg/armering-till-stolpfundament). Bygglov för staket och plank beskrivs på sidan om [staket av armeringsjärn](/armeringsjarn-staket)." },
-      { type: "photo", src: "/images/foto/armeringsnat-i-tradgarden-2.webp", alt: "Insynsskydd av armeringsnät i träramar vid ett trädäck", caption: "Nät i ramar som skärm vid altanen – växterna gör skyddet tätt." },
+      { type: "photo", src: "/images/foto/armeringsnat-i-tradgarden-2-v2.webp", alt: "Klätterskärm av armeringsnät med 150 mm rutor på trästolpar vid en uteplats", caption: "Nät på stolpar som skärm vid uteplatsen – växterna gör skyddet tätt." },
 
       { type: "h2", text: "Kapa och böja armeringsnät" },
       { type: "ul", items: [
@@ -171,7 +171,7 @@ export const batch202612: Post[] = [
         "Med vinkelslip går det snabbare, men det ger gnistor – skyddsglasögon, hörselskydd och handskar.",
         "Kapade ändar är vassa. Vik in dem, fila av dem eller sätt skyddshattar där barn eller djur rör sig.",
         "Böj tråd för tråd med ett rör som hävarm, eller lägg nätet över en kant och tryck försiktigt.",
-        "Bära ett helt ark: håll i varsin kortsida och använd handskar – trådarna har kammar.",
+        "Bär ett helt ark två och två – håll i varsin kortsida och använd handskar, trådarna har kammar.",
       ] },
 
       { type: "h2", text: "Rost, livslängd och alternativ" },
@@ -220,8 +220,8 @@ export const batch202612: Post[] = [
 
       { type: "h2", text: "Vad gör skjuvarmeringen?" },
       { type: "p", text: "En belastad balk böjs, och nära stöden verkar dessutom en tvärkraft som försöker skjuva balken. Kombinationen ger dragspänningar snett genom livet. Betongen spricker då i cirka 45° från stödet och uppåt – en skjuvspricka. Utan armering som korsar sprickan kan balken gå sönder plötsligt, utan att först böja sig synligt." },
-      { type: "p", text: "Med skjuvarmering fungerar balken som ett fackverk: betongen mellan sprickorna bildar snedställda trycksträvor, byglarna fungerar som vertikala dragband och längsjärnen som över- och underramstång. Därför måste byglarna omsluta längsjärnen och vara väl förankrade – annars kan fackverket inte bära." },
-      { type: "photo", src: "/images/foto/skjuvarmering-1.webp", alt: "Skjuvarmering i form av slutna byglar runt längsjärn i en balkkorg", caption: "Slutna byglar runt längsjärnen – de är balkens skjuvarmering." },
+      { type: "p", text: "Med skjuvarmering fungerar balken som ett fackverk: betongen mellan sprickorna bildar snedställda trycksträvor, byglarna fungerar som vertikala dragband, dragarmeringen i underkant som underramstång och betongens tryckzon (med överkantsjärnen) som överramstång. Därför måste byglarna omsluta längsjärnen och vara väl förankrade – annars kan fackverket inte bära." },
+      { type: "photo", src: "/images/foto/skjuvarmering-1-v2.webp", alt: "Skjuvarmering i tvärsnitt: sluten bygel med 135°-krokar, längsjärn i hörnen, najtråd och distanser", caption: "Tvärsnitt: den slutna bygeln omsluter längsjärnen, täckskiktet mäts till bygelns utsida." },
 
       { type: "h2", text: "Typer av skjuvarmering" },
       { type: "table",
@@ -278,7 +278,6 @@ export const batch202612: Post[] = [
         "Täckskiktet räknas till bygeln, som ligger ytterst – inte till längsjärnen.",
         "Uppbockade järn bockas normalt i 45° och förankras i tryckzonen.",
       ] },
-      { type: "photo", src: "/images/foto/skjuvarmering-2.webp", alt: "Balkform med armeringskorg och skjuvarmering på distanser", caption: "Korgen på distanser i formen – täckskiktet mäts till byglarnas utsida." },
 
       { type: "h2", text: "Genomstansning i plattor" },
       { type: "p", text: "I ett pelardäck eller en platta på pelare koncentreras tvärkraften runt pelaren. Risken är att pelaren stansar igenom plattan längs en kon. Konstruktören kontrollerar genomstansning enligt avsnitt 6.4 i Eurokod 2 och kan behöva skjuvarmering i ringar runt pelaren – byglar, uppbockade järn eller dubbskenor. Tjockare platta, pelarhuvud eller högre betongklass är alternativ som ibland gör skjuvarmeringen onödig." },

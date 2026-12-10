@@ -268,8 +268,8 @@ const baseLandings: Landing[] = [
   {
     slug: "armeringsmatta",
     name: "Armeringsmatta",
-    h1: "Armeringsmatta – nät till platta, uteplats och trädgård",
-    metaTitle: "Armeringsmatta – köp nät till platta & trädgård",
+    h1: "Armeringsmatta – nät till platta och uteplats",
+    metaTitle: "Armeringsmatta – köp nät till platta och uteplats",
     metaDescription:
       "Armeringsmatta 5150–8150 till uteplats, förråd, uterum och garage. Vi räknar antal mattor med överlapp och levererar även små beställningar. Begär offert.",
     intro:
@@ -280,7 +280,6 @@ const baseLandings: Landing[] = [
       "köpa armeringsmatta",
       "armeringsmatta 5150",
       "armeringsmatta 6150",
-      "armeringsnät trädgård",
       "armeringsmatta uteplats",
       "armeringsmatta förråd",
     ],
@@ -309,7 +308,7 @@ const baseLandings: Landing[] = [
         text: "Samma sak. Beteckningen anger tråd och ruta: 6150 är Ø6 mm tråd med 150 mm mellan trådarna. Mattorna säljs i ark, ofta cirka 2,35 × 5 m – formatet varierar mellan leverantörer. Mer om storlekar finns i guiden [armeringsnät – storlekar och mått](/blogg/armeringsnat-storlekar-och-matt).",
       },
       {
-        heading: "Armeringsmatta till trädgården",
+        heading: "Armeringsmatta till uteplats och andra gjutna ytor",
         text: "Gjutna ytor i trädgården armeras oftast med ett lager matta: [uteplats och altan](/blogg/armering-uteplats-betong), platta till [friggebod](/blogg/armering-friggebod) eller [attefallshus](/blogg/armering-attefallshus), [uterum](/blogg/armering-uterum) och [carport](/blogg/armering-carport). Mattan ska ligga i betongen på distanser, inte direkt på marken – annars gör den nästan ingen nytta och rostar lätt. Till staket och insynsskydd används i stället raka järn – se [staket av armeringsjärn](/armeringsjarn-staket). Ska nätet stå ovan jord som spaljé eller odlingsbåge finns tips i [armeringsnät i trädgården](/blogg/armeringsnat-i-tradgarden).",
       },
       {
@@ -408,7 +407,7 @@ const baseLandings: Landing[] = [
       },
       {
         heading: "Armeringsnät i trädgården",
-        text: "Ska du gjuta en uteplats, en platta till förrådet eller en gång i trädgården är det armeringsnät som behövs, inte lösa järn. Mattor, storlekar och hur många du behöver finns under [armeringsmatta till trädgården](/armeringsmatta). Nät som spaljé, odlingsbåge eller insynsskydd beskrivs i [armeringsnät i trädgården](/blogg/armeringsnat-i-tradgarden).",
+        text: "Ska du gjuta en uteplats, en platta till förrådet eller en gång i trädgården är det armeringsnät som behövs, inte lösa järn. Mattor, storlekar och hur många du behöver finns under [armeringsmatta till platta och uteplats](/armeringsmatta). Nät som spaljé, odlingsbåge eller insynsskydd beskrivs i [armeringsnät i trädgården](/blogg/armeringsnat-i-tradgarden).",
       },
       {
         heading: "Så beställer du",
