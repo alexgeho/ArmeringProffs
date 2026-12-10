@@ -5,6 +5,7 @@
 - Ny blocktyp `photo` i artiklar (config/blog.ts + app/blogg/[slug]/page.tsx): foto visas helt (h-auto, ingen beskärning). Varje ny guide: hero + 2 foton (Replicate: flux-1.1-pro för hero armerad-betong/trädgård, ideogram-v3-turbo för resten – flux gav tekniskt fel armering). SourceNote: Wikipedia «Armerad betong», Eurokoder.
 - Internlänkar in: armeringsmatta + armeringsjarn-staket → trädgård; armeringsbyglar + armering-till-balk → skjuvarmering; armeringsstal → armerad betong (sitemap lastmod 10.12).
 - SEO-poäng live: armerad-betong 96, trädgård 92, skjuvarmering 97. Ord (artikel) ~1 200–1 300. Ingen horisontell scroll 390/1440 (skärmdumpar ~/Desktop/sites-hub/_arbetsfiler/2026-12-10/armeringproffs.se/).
+- Kritik 10.12 (`517d7e2`): AI-foton av byglar/korgar var tekniskt fel (alla modeller) → skjuvarmering: hero + tvärsnitt som egna ritningar (SVG → webp, sluten bygel, 135°-krokar, najtråd, distanser), 2 bilder i stället för 3; armerad betong: hero = prefab-element, inline = ritning tryck/drag + platta på mark med kantelement; trädgård -1/-2 med 150 mm-nät. Utbytta bilder heter <namn>-v2.webp (immutable cache 1 år), lib/foto.ts tar -v2 först. /armeringsmatta utan «trädgård» i title/H1/keywords. Actions-rsync föll (3 försök) → manuell rsync av out/ med samma kommando som deploy.yml.
 - Kvar: /armeringsjarn-staket/ 83 (kw_meta/kw_url/densitet – inte rört utöver en länkmening).
 
 ## 🟢 2026-12-04 — SEO-plan segment Stroyka: offertformulär i alla artiklar + CTR
