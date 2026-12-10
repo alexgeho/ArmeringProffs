@@ -68,14 +68,17 @@ jobs:
       - name: Rsync out/ to docroot (with retry)
         uses: nick-fields/retry@v3
         with:
+          # 10.12: alla tre försöken föll på ssh-anslutningen (timeout, 0 byte mottaget) i ~10 min,
+          # nästa körning gick igen utan ändring → tillfällig blockering hos Inleed, inte nycklar/sökväg.
+          # Kort ConnectTimeout + längre väntan mellan försök täcker ett ~15 min långt avbrott.
           timeout_minutes: 15
-          max_attempts: 3
-          retry_wait_seconds: 45
+          max_attempts: 5
+          retry_wait_seconds: 150
           command: |
             rsync -az --delete \
               --exclude '.well-known/' \
               --exclude 'cgi-bin/' \
-              -e "ssh -p $SSH_PORT -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" \
+              -e "ssh -p $SSH_PORT -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=20 -o ServerAliveInterval=15 -o ServerAliveCountMax=4" \
               out/ "$SSH_USER@$SSH_HOST:$DOCROOT/"
 
       - name: Smoke test (fresh static build live)
