@@ -761,10 +761,12 @@ export const guider2: Post[] = [
   {
     slug: "tackskikt-exponeringsklass",
     title: "Täckskikt per exponeringsklass – tabell XC, XD, XS och XF",
-    metaTitle: "Täckskikt per exponeringsklass – tabell",
-    metaDescription: "Täckskikt per exponeringsklass XC1–XC4, XD, XS och XF enligt Eurokod 2 och EKS, för livslängd L50 och L100. Med exempel och tolerans.",
+    metaTitle: "Exponeringsklasser och täckskikt för betong – tabell",
+    metaDescription:
+      "Exponeringsklasser för betong X0–XF och minsta täckskikt i mm per klass enligt EKS tabell D-1: XC1 10 mm, XC2 20 mm, XD3 35 mm (L50). Med räkneexempel.",
     excerpt:
       "Hur stort täckskikt armeringen behöver beror på miljön betongen står i. Här är exponeringsklasserna och tabellen över minsta täckskikt enligt svensk tillämpning av Eurokod 2.",
+    answer: [{ type: "p", text: "Exponeringsklassen beskriver miljön betongen står i – XC för karbonatisering, XD och XS för klorider, XF för frost – och styr hur stort täckskikt armeringen behöver. Vid livslängd L50 är minsta täckskikt till exempel 10 mm i XC1, 20 mm i XC2 och 35 mm i XD3. Till det läggs normalt 10 mm tolerans för utförandet." }],
     date: "2026-10-09",
     readingMinutes: 7,
     keywords: [

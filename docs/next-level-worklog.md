@@ -1,5 +1,9 @@
 # next-level-brief — worklog (2026-09-08)
 
+## 🟢 2026-12-10 — CTR-pass 5 guider (GSC 28 d, pos 4–7, låg CTR; brief ~/sites-hub/_data/brief-betong.md)
+- Ny metaTitle/metaDescription efter frågan med flest visningar + konkreta svaret: tackskikt-exponeringsklass («exponeringsklasser», tabell mm per klass), skarvlangd-armering (10/12/16 mm), armeringsstal («vikt armeringsjärn», kg/m), distanser-tackskikt-armering («täckskikt», 25–75 mm), armeringsnat-storlekar-och-matt («armeringsnät mått»). FAQ-rubriken följer titelns första led (faqHeading) – kontrollerad.
+- Nytt fält `answer?: Block[]` i Post – renderas i `prose-body` direkt efter H1 + ingress (före omslagsbilden). Skarvlängd och armeringsnät: första stycket flyttat till answer (ingen dubblett); övriga tre fick 2–3 meningar med siffror ur artikelns tabeller. Produktpriser orörda, URL/H1 oförändrade.
+
 ## 🟢 2026-12-10 — SEO-batch (KP SE 10.12): 3 nya guider live
 - /blogg/armerad-betong/ («armerad betong» 100–1K), /blogg/armeringsnat-i-tradgarden/ («armeringsnät trädgård» 100–1K, vinkel: nät ovan jord – spaljé, odlingsbåge, insynsskydd; gjutning → /armeringsmatta), /blogg/skjuvarmering/ (10–100; valt före «armering ringmur», som överlappar armering-till-murfundament/kantbalk/husgrund). Fil: config/posts/batch-2026-12.ts.
 - Ny blocktyp `photo` i artiklar (config/blog.ts + app/blogg/[slug]/page.tsx): foto visas helt (h-auto, ingen beskärning). Varje ny guide: hero + 2 foton (Replicate: flux-1.1-pro för hero armerad-betong/trädgård, ideogram-v3-turbo för resten – flux gav tekniskt fel armering). SourceNote: Wikipedia «Armerad betong», Eurokoder.

@@ -31,6 +31,8 @@ export type Post = {
   readingMinutes: number;
   keywords: string[];
   content: Block[];
+  /** Kort svar på huvudfrågan – visas direkt under H1 + ingress (första skärmen). */
+  answer?: Block[];
   /** Frågor & svar – visas i artikeln och som FAQPage-schema. */
   faqs?: Faq[];
   /** Kommersiell målsida som artikeln leder till (länk under ingressen + CTA). */
@@ -131,11 +133,12 @@ const basePosts: Post[] = [
   {
     slug: "armeringsnat-storlekar-och-matt",
     title: "Armeringsnät – storlekar, mått och rätt val till plattan",
-    metaTitle: "Armeringsnät – storlekar & mått",
+    metaTitle: "Armeringsnät – mått, vikt och storlekar 5150–10150",
     metaDescription:
-      "Armeringsnät 5150, 6150, 8150 och 10150: vad beteckningen betyder, vikt per m², arkformat och vilket nät som passar plattan. Beställ nät efter mått.",
+      "Armeringsnät 5150, 6150, 8150 och 10150: tråd och ruta, vikt per m², arkformat ca 2,35 × 5 m och vilket nät som passar uterum, garage och villagrund.",
     excerpt:
       "Vad 5150 och 6150 betyder, vad näten väger per m², vanliga arkformat och vilket nät som brukar väljas till uterum, garage, villagrund och industrigolv.",
+    answer: [{ type: "p", text: "Ett armeringsnät anges med tråddiameter och rutstorlek. 6150 betyder Ø6 mm tråd med 150 mm mellan trådarna (skrivs även 6x150 eller Ø6 c/c 150). Till uterum och mindre plattor räcker ofta 5150, till garage och villagrund är 6150 vanligast och tyngre golv kräver 8150 eller grövre." }],
     date: "2026-08-31",
     updated: "2026-10-21",
     readingMinutes: 6,
@@ -149,7 +152,6 @@ const basePosts: Post[] = [
       "armeringsnät 5x150",
     ],
     content: [
-      { type: "p", text: "Ett armeringsnät anges med tråddiameter och rutstorlek. 6150 betyder Ø6 mm tråd med 150 mm mellan trådarna (skrivs även 6x150 eller Ø6 c/c 150). Till uterum och mindre plattor räcker ofta 5150, till garage och villagrund är 6150 vanligast och tyngre golv kräver 8150 eller grövre." },
       { type: "p", text: "Vi levererar [armeringsnät](/produkter/armeringsnat) i standardformat och kapar nät till valfria mått när arken inte går jämnt ut i plattan. Nätet kallas också [armeringsmatta](/armeringsmatta)." },
 
       { type: "h2", text: "Storlekar, vikt och användning" },
@@ -400,11 +402,12 @@ const basePosts: Post[] = [
   {
     slug: "distanser-tackskikt-armering",
     title: "Distanser och täckskikt – så placeras armeringen rätt",
-    metaTitle: "Täckskikt armering – distanser & placering",
+    metaTitle: "Täckskikt i betong: 25–75 mm – tabell och distanser",
     metaDescription:
-      "Täckskikt är betongen mellan armering och yta. Riktvärden mot cellplast, mark och jord, rätt distans och hur tätt den ska sitta. Beställ distanser.",
+      "Täckskikt i betong: 25–35 mm mot cellplast, minst 40 mm mot avjämnad mark, minst 75 mm mot jord. Rätt distans per underlag och hur tätt de ska sitta.",
     excerpt:
       "Riktvärden för täckskikt mot cellplast, mark och jord, vilken distans som passar vilket underlag och hur tätt de ska sitta.",
+    answer: [{ type: "p", text: "Täckskiktet för en platta på mark är ca 25–35 mm mot cellplast eller form, minst 40 mm mot avjämnad mark och minst 75 mm när betongen gjuts direkt mot jord. På cellplast används plaststolar med bred fot, mot mark och makadam betongdistanser – minst en distans per m² under nät. Ritningens nominella täckskikt gäller." }],
     date: "2026-08-31",
     updated: "2026-10-09",
     readingMinutes: 4,
@@ -1400,11 +1403,12 @@ const basePosts: Post[] = [
   {
     slug: "skarvlangd-armering",
     title: "Skarvlängd och överlapp för armering – tabell och beräkning",
-    metaTitle: "Skarvlängd armering – tabell Ø8–Ø25",
+    metaTitle: "Skarvlängd armering – tabell för 10, 12 och 16 mm",
     metaDescription:
-      "Skarvlängd för armeringsjärn Ø8–Ø25 i tabell, hur du beräknar den enligt Eurokod 2 och hur mycket armeringsnät ska överlappa. Ritningen gäller alltid.",
+      "Skarvlängd armering: Ø10 400–600 mm, Ø12 480–720 mm, Ø16 640–960 mm (40–60 × Ø enligt Eurokod 2). Tabell Ø8–Ø25 och överlapp för armeringsnät.",
     excerpt:
       "Armeringsjärn och nät måste skarvas med tillräcklig överlappning för att krafterna ska föras över. Här är riktvärden för skarvlängd, hur den beräknas och hur mycket armeringsnät ska överlappa.",
+    answer: [{ type: "p", text: "Skarvlängden för dragna armeringsjärn blir enligt Eurokod 2 oftast 40–60 × Ø i vanlig husbyggnadsbetong – till exempel 480–720 mm för Ø12. Armeringsnät överlappas normalt minst två rutor, cirka 300 mm för 150-nät. Den verkliga skarvlängden står alltid på ritningen." }],
     date: "2026-09-23",
     updated: "2026-10-09",
     readingMinutes: 7,
@@ -1423,7 +1427,6 @@ const basePosts: Post[] = [
       "hur mycket överlapp armeringsnät",
     ],
     content: [
-      { type: "p", text: "Skarvlängden för dragna armeringsjärn blir enligt Eurokod 2 oftast 40–60 × Ø i vanlig husbyggnadsbetong – till exempel 480–720 mm för Ø12. Armeringsnät överlappas normalt minst två rutor, cirka 300 mm för 150-nät. Den verkliga skarvlängden står alltid på ritningen." },
       { type: "p", text: "[Armeringsjärn](/produkter/armeringsjarn) levereras i 6 eller 12 meter. Där armeringen behöver vara längre läggs två järn omlott, och kraften förs över via betongen. Är överlappningen för kort fungerar skarven inte." },
 
       { type: "h2", text: "Vad är skarvlängd?" },
@@ -1487,11 +1490,12 @@ const basePosts: Post[] = [
   {
     slug: "armeringsstal",
     title: "Armeringsstål – B500B, K500C-T, vikt per meter och längder",
-    metaTitle: "Armeringsstål B500B – vikt per meter & längder",
+    metaTitle: "Armeringsjärn – vikt per meter i tabell, Ø6–Ø32 B500B",
     metaDescription:
-      "Armeringsstål B500B och K500C-T: vikt per meter för Ø6–Ø32 i tabell, längder 6 och 12 m och vad SS 212540 innebär. Beställ kamstål rakt eller bockat.",
+      "Vikt armeringsjärn: Ø12 väger 0,888 kg/m, en 6-metersstång 5,33 kg. Tabell kg/m för Ø6–Ø32 (0,00617 × Ø²), B500B, K500C-T och längder 6 och 12 m.",
     excerpt:
       "Armeringsstål, armeringsjärn, kamstål – samma sak. Här reder vi ut beteckningarna B500B och K500C-T, vad järnen väger, vilka längder som finns och vad som påverkar priset.",
+    answer: [{ type: "p", text: "Armeringsjärn väger 0,00617 × Ø² kg per meter: Ø8 väger 0,395 kg/m, Ø10 0,617 kg/m, Ø12 0,888 kg/m och Ø16 1,58 kg/m. En 6-metersstång Ø12 väger 5,33 kg och en 12-metersstång 10,66 kg. Hela tabellen för Ø6–Ø32 finns nedan." }],
     date: "2026-09-23",
     updated: "2026-12-10",
     readingMinutes: 6,

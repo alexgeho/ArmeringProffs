@@ -201,6 +201,7 @@ export default async function PostPage({
           </div>
           <h1 className="type-h1 mt-3 text-ink">{p.title}</h1>
           <p className="mt-4 text-xl leading-relaxed text-ink-soft">{p.excerpt}</p>
+          {p.answer && <div className="prose-body mt-6">{p.answer.map((b, i) => renderBlock(b, i))}</div>}
           {bild && (
             <figure className="mt-8 overflow-hidden rounded-panel border border-line">
               <Image src={bild} alt={p.title} width={1600} height={900} priority sizes="(min-width: 768px) 768px, 100vw" className="h-auto w-full object-cover" />
