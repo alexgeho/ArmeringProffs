@@ -1,5 +1,12 @@
 # next-level-brief — worklog (2026-09-08)
 
+## 🟢 2026-12-10 — SEO-batch (KP SE 10.12): 3 nya guider live
+- /blogg/armerad-betong/ («armerad betong» 100–1K), /blogg/armeringsnat-i-tradgarden/ («armeringsnät trädgård» 100–1K, vinkel: nät ovan jord – spaljé, odlingsbåge, insynsskydd; gjutning → /armeringsmatta), /blogg/skjuvarmering/ (10–100; valt före «armering ringmur», som överlappar armering-till-murfundament/kantbalk/husgrund). Fil: config/posts/batch-2026-12.ts.
+- Ny blocktyp `photo` i artiklar (config/blog.ts + app/blogg/[slug]/page.tsx): foto visas helt (h-auto, ingen beskärning). Varje ny guide: hero + 2 foton (Replicate: flux-1.1-pro för hero armerad-betong/trädgård, ideogram-v3-turbo för resten – flux gav tekniskt fel armering). SourceNote: Wikipedia «Armerad betong», Eurokoder.
+- Internlänkar in: armeringsmatta + armeringsjarn-staket → trädgård; armeringsbyglar + armering-till-balk → skjuvarmering; armeringsstal → armerad betong (sitemap lastmod 10.12).
+- SEO-poäng live: armerad-betong 96, trädgård 92, skjuvarmering 97. Ord (artikel) ~1 200–1 300. Ingen horisontell scroll 390/1440 (skärmdumpar ~/Desktop/sites-hub/_arbetsfiler/2026-12-10/armeringproffs.se/).
+- Kvar: /armeringsjarn-staket/ 83 (kw_meta/kw_url/densitet – inte rört utöver en länkmening).
+
 ## 🟢 2026-12-04 — SEO-plan segment Stroyka: offertformulär i alla artiklar + CTR
 - Offertformuläret (befintlig ContactForm i OffertForm-kortet: rubrik + fält, E-post obligatorisk, Telefon valfri) står nu i slutet av alla 100 artiklar (förut 10). Topp-10 behåller formuläret även i mitten; övriga har kvar CTA-rutan i mitten. Kontroll: alla out/blogg/*/index.html har name="email".
 - Descriptions med «Offert normalt inom en arbetsdag.» (fakta som redan står på sajten) på /produkter/armeringskorgar, /produkter/byglar-och-hakar, grundarmering-sidan; title /produkter/svetsad-armering «Svetsad armering och specialnät efter mått» (fråga «svetsad armering» pos 6,8 utan klick).

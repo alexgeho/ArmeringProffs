@@ -100,7 +100,7 @@ export const batch202612: Post[] = [
     title: "Armeringsnät i trädgården – spaljé, odlingsbåge och insynsskydd",
     metaTitle: "Armeringsnät i trädgården – spaljé, båge och skydd",
     metaDescription:
-      "Armeringsnät i trädgården: spaljé, odlingsbåge, tomatbur och insynsskydd. Vilket nät, hur du kapar och böjer det, vikter per ark och när nätet ska gjutas in.",
+      "Armeringsnät i trädgården: spaljé, odlingsbåge, tomatbur och insynsskydd. Vilket nät, hur du kapar och böjer det och när nätet ska gjutas in.",
     excerpt:
       "Rostbrunt armeringsnät är billigt, starkt och passar bra för klätterväxter. Så använder du nätet ovan jord – och vad som gäller när det ska gjutas in i en platta.",
     date: "2026-12-10",
