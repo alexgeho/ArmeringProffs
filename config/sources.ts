@@ -16,6 +16,7 @@ export const SOURCES = {
   armeringsstal: wiki("Armeringsjärn", "Armeringsstål"),
   kamstal: wiki("Kamstål", "Kamstål"),
   betong: wiki("Betong", "Betong"),
+  armeradBetong: wiki("Armerad_betong", "Armerad betong"),
   betongelement: wiki("Betongelement", "Betongelement"),
   eurokoder: wiki("Eurokoder", "Eurokoder"),
   ceMarkning: wiki("CE-märkning", "CE-märkning"),
@@ -31,6 +32,8 @@ export type SourceId = keyof typeof SOURCES;
 /** Källa per sökväg (med avslutande /). Saknas sökvägen används mallens standard. */
 export const PAGE_SOURCE: Record<string, SourceId> = {
   "/blogg/eurokod-2-armering/": "eurokoder",
+  "/blogg/armerad-betong/": "armeradBetong",
+  "/blogg/skjuvarmering/": "eurokoder",
   "/blogg/dorndiameter-armering/": "eurokoder",
   "/blogg/tackskikt-exponeringsklass/": "eurokoder",
   "/blogg/forankringslangd-armering/": "eurokoder",

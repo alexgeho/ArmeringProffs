@@ -41,6 +41,9 @@ const CHANGED: Record<string, string> = {
   "/produkter/klippt-och-bockad": "2026-11-18",
   "/prefab-armering": "2026-11-25",
   "/armering-for-byggentreprenorer": "2026-11-18",
+  // SEO 2026-12-10: länkar till nya guider (armeringsnät i trädgården).
+  "/armeringsmatta": "2026-12-10",
+  "/armeringsjarn-staket": "2026-12-10",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -88,6 +88,13 @@ function renderBlock(b: Block, i: number) {
         caption={b.caption ? renderText(b.caption) : undefined}
       />
     );
+  if (b.type === "photo")
+    return (
+      <figure key={i} className="!mt-8">
+        <Image src={b.src} alt={b.alt} width={1600} height={900} loading="lazy" sizes="(min-width: 768px) 768px, 100vw" className="h-auto w-full rounded-panel border border-line" />
+        {b.caption && <figcaption className="mt-3 text-center text-sm text-muted">{renderText(b.caption)}</figcaption>}
+      </figure>
+    );
   if (b.type === "figure") {
     const Illustration = figures[b.illustration];
     return (

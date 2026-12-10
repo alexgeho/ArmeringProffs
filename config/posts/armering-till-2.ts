@@ -379,7 +379,7 @@ export const armeringTill2: Post[] = [
     excerpt:
       "En balk böjs av lasten. Underkantsjärnen tar draget, byglarna tar tvärkraften. Här är minimireglerna och hur en balkkorg är uppbyggd.",
     date: D,
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     readingMinutes: 6,
     keywords: [
       "armering balk",
@@ -390,7 +390,7 @@ export const armeringTill2: Post[] = [
       "överliggare armering",
     ],
     content: [
-      { type: "p", text: "En betongbalk som bär last böjs nedåt. Överkanten trycks ihop och underkanten dras isär – och betong klarar nästan inget drag. Därför ligger huvudarmeringen i underkant av en fritt upplagd balk. Nära upplagen är det tvärkraften som dominerar, och den tas upp av byglar. En kontinuerlig balk över flera stöd har dessutom drag i överkant över stöden."  },
+      { type: "p", text: "En betongbalk som bär last böjs nedåt. Överkanten trycks ihop och underkanten dras isär – och betong klarar nästan inget drag. Därför ligger huvudarmeringen i underkant av en fritt upplagd balk. Nära upplagen är det tvärkraften som dominerar, och den tas upp av byglar – [skjuvarmering](/blogg/skjuvarmering). En kontinuerlig balk över flera stöd har dessutom drag i överkant över stöden."  },
       { type: "p", text: "Armeringen byggs som en [armeringskorg](/produkter/armeringskorgar) av längsjärn och byglar. Vi tillverkar färdiga [pelar- och balkkorgar](/produkter/pelar-och-balkkorgar) efter ritning – från korta överliggare till långa balkar i flera delar."  },
 
       { type: "h2", text: "Delarna i en balkkorg"  },
@@ -410,7 +410,7 @@ export const armeringTill2: Post[] = [
         "Största armering: 0,04 · Ac utanför skarvar.",
         "Minsta byglar: ρw,min = 0,08 · √fck / fyk.",
         "Största bygelavstånd längs balken: 0,75 · d (för vertikala byglar).",
-        "Minst hälften av den erforderliga tvärkraftsarmeringen ska vara byglar.",
+        "Minst hälften av den erforderliga tvärkraftsarmeringen ska vara byglar – se [skjuvarmering](/blogg/skjuvarmering).",
       ] },
       { type: "p", text: "Räkneexempel: balk 200 × 400 mm, effektiv höjd d ≈ 350 mm, betong C30/37 (fctm = 2,9 MPa) och B500B. As,min = 0,26 × 2,9/500 × 200 × 350 ≈ 106 mm². Två Ø10 (157 mm²) uppfyller minimikravet – men den verkliga lasten kräver nästan alltid mer. Bygelavståndet får vara högst 0,75 × 350 ≈ 260 mm."  },
 

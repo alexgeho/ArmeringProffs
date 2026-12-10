@@ -16,7 +16,9 @@ export type Block =
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   | { type: "table"; head: string[]; rows: string[][]; caption?: string }
-  | { type: "figure"; illustration: FigureKey; caption?: string };
+  | { type: "figure"; illustration: FigureKey; caption?: string }
+  /** Foto i artikeln (public/images/foto/…), visas helt – aldrig beskuret. */
+  | { type: "photo"; src: string; alt: string; caption?: string };
 
 export type Post = {
   slug: string;
@@ -1221,7 +1223,7 @@ const basePosts: Post[] = [
     excerpt:
       "Sluten bygel, U-bygel och K-bygel – typkoder, hur måtten anges, krokar enligt Eurokod 2 och hur du räknar antal byglar.",
     date: "2026-09-23",
-    updated: "2026-11-18",
+    updated: "2026-12-10",
     readingMinutes: 6,
     target: { href: "/produkter/byglar-och-hakar", label: "Beställ färdiga armeringsbyglar" },
     keywords: [
@@ -1242,7 +1244,7 @@ const basePosts: Post[] = [
 
       { type: "h2", text: "Vad gör en bygel?" },
       { type: "ul", items: [
-        "Tar upp tvärkraft (skjuvning) i balkar – betongen bildar trycksträvor och byglarna verkar som dragband.",
+        "Tar upp tvärkraft (skjuvning) i balkar – betongen bildar trycksträvor och byglarna verkar som dragband. Mer i guiden [skjuvarmering](/blogg/skjuvarmering).",
         "Håller längsgående armering på rätt plats under gjutningen.",
         "Förhindrar att tryckt armering i pelare knäcks ut (omslutande byglar).",
         "Binder ihop över- och underkantsarmering i kantbalkar och bjälklag.",
@@ -1491,7 +1493,7 @@ const basePosts: Post[] = [
     excerpt:
       "Armeringsstål, armeringsjärn, kamstål – samma sak. Här reder vi ut beteckningarna B500B och K500C-T, vad järnen väger, vilka längder som finns och vad som påverkar priset.",
     date: "2026-09-23",
-    updated: "2026-10-09",
+    updated: "2026-12-10",
     readingMinutes: 6,
     target: { href: "/produkter/armeringsjarn", label: "Köp armeringsjärn" },
     category: "dimensioner",
@@ -1510,7 +1512,7 @@ const basePosts: Post[] = [
       "vikt armeringsjärn per meter",
     ],
     content: [
-      { type: "p", text: "Armeringsstål, armeringsjärn och kamstål är samma sak: stål med kammar på ytan som gjuts in i betong och tar upp dragkrafter. I Sverige används B500B enligt SS-EN 10080 och SS 212540, och Ø12 väger 0,888 kg per meter. Vi levererar [armeringsjärn och kamstål](/produkter/armeringsjarn) i Ø6–Ø32, raka eller kapade och bockade. Kamstål används också till [staket av armeringsjärn](/armeringsjarn-staket) i trädgården." },
+      { type: "p", text: "Armeringsstål, armeringsjärn och kamstål är samma sak: stål med kammar på ytan som gjuts in i betong och tar upp dragkrafter – tillsammans blir de [armerad betong](/blogg/armerad-betong). I Sverige används B500B enligt SS-EN 10080 och SS 212540, och Ø12 väger 0,888 kg per meter. Vi levererar [armeringsjärn och kamstål](/produkter/armeringsjarn) i Ø6–Ø32, raka eller kapade och bockade. Kamstål används också till [staket av armeringsjärn](/armeringsjarn-staket) i trädgården." },
 
       { type: "h2", text: "B500B – vad betyder beteckningen?" },
       { type: "ul", items: [

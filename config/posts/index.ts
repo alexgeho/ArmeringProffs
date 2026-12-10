@@ -8,5 +8,6 @@ import { armeringTill1 } from "./armering-till-1";
 import { armeringTill2 } from "./armering-till-2";
 import { guider1 } from "./guider-1";
 import { guider2 } from "./guider-2";
+import { batch202612 } from "./batch-2026-12";
 
-export const extraPosts: Post[] = [...dimensioner, ...armeringTill1, ...armeringTill2, ...guider1, ...guider2];
+export const extraPosts: Post[] = [...dimensioner, ...armeringTill1, ...armeringTill2, ...guider1, ...guider2, ...batch202612];
