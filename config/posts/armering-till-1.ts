@@ -163,7 +163,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Exempel: en villaplatta på 10 × 12 m (120 m², omkrets 44 m) med nät 6150, kantbalk med fyra kantjärn Ø12 och kantbalksbyglar Ø8 c/c 250 mm." },
       { type: "table",
         caption: "Förenklat exempel. Vikterna bygger på 2,96 kg/m² för 6150, 0,888 kg/m för Ø12 och 0,395 kg/m för Ø8.",
-        wide: [1],
+        wide: [1, 2],
         head: ["Post", "Beräkning", "Mängd (ca)"],
         rows: [
           ["Nät 6150", "120\u00a0m² + 15\u00a0% överlapp och spill ≈ 138\u00a0m² → 12 ark 2,35\u00a0×\u00a05\u00a0m", "410 kg"],
