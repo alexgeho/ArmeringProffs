@@ -696,7 +696,7 @@ export const guider2: Post[] = [
       "armering fönsteröppning betongvägg",
     ],
     content: [
-      { type: "p", text: "Vid en öppning eller ett inåtgående hörn koncentreras spänningarna i betongen. Det är där sprickorna startar, ofta diagonalt från hörnet. Därför kräver konstruktören extraarmering på dessa ställen – oftast bockade detaljer som kan beställas som [klippt och bockad armering](/produkter/klippt-och-bockad) efter ritningen." },
+      { type: "p", text: "Vid en öppning eller ett inåtgående hörn koncentreras spänningarna i betongen. Det är där sprickorna startar, ofta diagonalt från hörnet. Därför kräver konstruktören extraarmering på dessa ställen – oftast bockade detaljer som kan beställas som [klippt och bockad armering](/produkter/klippt-och-bockad) efter ritningen. Grunderna – typer, dimensioner och täckskikt – finns i guiden om [armering](/blogg/armering)." },
 
       { type: "h2", text: "Öppningar och håltagningar" },
       { type: "p", text: "När en öppning skär av armeringsjärn ska kraften föras runt öppningen. Den vanliga principen är att de avbrutna järnen ersätts med minst samma armeringsarea på öppningens sidor, med tillräcklig förankring förbi hörnen. Konstruktören avgör mängd och längder." },
@@ -1075,7 +1075,7 @@ export const guider2: Post[] = [
       "armering förklaring",
     ],
     content: [
-      { type: "p", text: "Ritningar, bockningslistor och offerter använder många facktermer. Ordlistan förklarar de vanligaste kort och enkelt. Vill du veta vad din armering kostar kan du läsa om [priset på armering](/armering-pris) eller skicka ritningen direkt." },
+      { type: "p", text: "Ritningar, bockningslistor och offerter använder många facktermer. Ordlistan förklarar de vanligaste kort och enkelt. Överblicken över typer och dimensioner finns i grundguiden om [armering](/blogg/armering). Vill du veta vad din armering kostar kan du läsa om [priset på armering](/armering-pris) eller skicka ritningen direkt." },
 
       { type: "h2", text: "A–D" },
       { type: "table",

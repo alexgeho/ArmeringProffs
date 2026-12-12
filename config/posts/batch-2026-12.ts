@@ -3,6 +3,130 @@ import type { Post } from "@/config/blog";
 
 export const batch202612: Post[] = [
   {
+    slug: "armering",
+    title: "Armering – typer, dimensioner och hur du armerar betong",
+    metaTitle: "Armering – typer, dimensioner & hur du armerar",
+    metaDescription:
+      "Armering förklarad: armeringsjärn, nät, byglar och korgar, dimensioner med vikt per meter, täckskikt och hur du armerar betong steg för steg.",
+    excerpt:
+      "Allt om armering på ett ställe: vilka typer som finns, vilka dimensioner som används till vad och hur du armerar en platta, kantbalk eller mur steg för steg.",
+    date: "2026-12-12",
+    readingMinutes: 9,
+    target: { href: "/prefab-armering", label: "Begär offert på armering efter ritning" },
+    category: "guider",
+    keywords: [
+      "armering",
+      "armering betong",
+      "armera betong",
+      "typer av armering",
+      "armering dimensioner",
+      "hur armerar man",
+    ],
+    answer: [
+      { type: "p", text: "Armering är stål som gjuts in i betong för att ta upp dragkrafter. De vanligaste typerna är armeringsjärn (kamstål B500B, Ø6–Ø32), armeringsnät, bockade byglar och färdiga armeringskorgar. Armeringen ska ligga på distanser med rätt täckskikt och skarvas med föreskriven överlapp – dimension, avstånd och läge står på konstruktörens ritning." },
+    ],
+    content: [
+      { type: "p", text: "Betong tål stort tryck men spricker redan vid litet drag. Därför armeras nästan all gjuten betong: plattor, kantbalkar, plintar, väggar, balkar och pelare. Den här guiden ger överblicken – typer, dimensioner, regler och arbetsgång – och länkar vidare till de detaljerade guiderna för varje del." },
+      { type: "p", text: "Vill du förstå samverkan mellan stål och betong mer i detalj finns guiden [armerad betong](/blogg/armerad-betong). Har du redan en ritning kan du få stålet färdigt som [prefab armering](/prefab-armering), kapat, bockat och märkt per position." },
+
+      { type: "h2", text: "Vad gör armeringen?" },
+      { type: "ul", items: [
+        "Tar upp dragkrafter där betongen böjs – i underkant av en balk, i överkant över ett stöd, på jordsidan av en stödmur.",
+        "Fördelar krympning och temperaturrörelser så att sprickorna blir många och fina i stället för få och breda.",
+        "Håller ihop konstruktionen vid ojämna laster och sättningar i marken.",
+        "Tar tvärkraft (skjuvning) i balkar via byglar, och hindrar att tryckta järn i pelare knäcks ut.",
+      ] },
+
+      { type: "h2", text: "Typer av armering" },
+      { type: "table",
+        caption: "De vanligaste armeringstyperna i husbygge och anläggning. Ritningen avgör vilken som används.",
+        head: ["Typ", "Vad det är", "Används till", "Läs mer"],
+        rows: [
+          ["Armeringsjärn (kamstål)", "Raka stänger B500B/K500C-T, Ø6–Ø32", "Kantbalkar, plintar, väggar, balkar", "[Armeringsjärn – dimensioner](/blogg/armeringsjarn-dimensioner)"],
+          ["Armeringsnät", "Svetsade ark, t.ex. 5150 och 6150", "Plattor och golv", "[Armeringsnät – storlekar](/blogg/armeringsnat-storlekar-och-matt)"],
+          ["Klippt och bockad armering", "Järn kapade och bockade efter bockningslista", "Allt med hörn, krokar och skarvar", "[Klippt och bockad armering](/blogg/klippt-bockad-armering)"],
+          ["Byglar", "Bockade järn som omsluter huvudjärnen", "Kantbalkar, balkar, pelare", "[Armeringsbyglar](/blogg/armeringsbyglar)"],
+          ["Armeringskorgar", "Huvudjärn och byglar monterade till färdig korg", "Pelare, balkar, pålar, plintar", "[Armeringskorgar](/blogg/armeringskorgar-palarmering)"],
+          ["Fiberarmering", "Stål- eller plastfibrer i betongen", "Vissa golv, mot krympsprickor", "[Fiber eller nät](/blogg/fiberarmering-eller-armeringsnat)"],
+          ["Rostfri och kompositarmering", "Rostfritt stål eller glasfiber (GFRP)", "Kloridmiljö, särskilda krav", "[Rostfri armering](/blogg/rostfri-armering)"],
+        ],
+      },
+      { type: "figure", illustration: "bending-shapes", caption: "Bockade former anges med typform och mått – så beskrivs varje järn i bockningslistan." },
+
+      { type: "h2", text: "Armering dimensioner och vikt" },
+      { type: "p", text: "Armeringsjärn anges med nominell diameter i millimeter. Vikten per meter är 0,00617 × Ø² kg. Tabellen visar de vanligaste dimensionerna och var de brukar användas." },
+      { type: "table",
+        caption: "Teoretisk vikt för kamstål. Hela tabellen till Ø32 finns i [armeringsstål – vikt per meter](/blogg/armeringsstal).",
+        head: ["Dimension", "Vikt kg/m", "Vanlig användning"],
+        rows: [
+          ["Ø6", "0,222", "Byglar, nät"],
+          ["Ø8", "0,395", "Byglar, kantbalksbyglar"],
+          ["Ø10", "0,617", "Byglar, plattor, väggar"],
+          ["Ø12", "0,888", "Kantjärn, plattor, plintar"],
+          ["Ø16", "1,58", "Balkar, grundsulor"],
+          ["Ø20", "2,47", "Balkar, pelare"],
+          ["Ø25", "3,85", "Tunga konstruktioner"],
+        ],
+      },
+      { type: "p", text: "Armeringsnät benämns efter tråd och maskvidd: 5150 är Ø5 med 150 mm ruta och väger cirka 2,06 kg/m², 6150 är Ø6 med 150 mm ruta och väger cirka 2,96 kg/m². Ett vanligt ark är cirka 2,35 × 5 m. Varje dimension har en egen guide, till exempel [armeringsjärn 12 mm](/blogg/armeringsjarn-12-mm) och [armeringsnät 6150](/blogg/armeringsnat-6150)." },
+      { type: "figure", illustration: "rebar-diameters", caption: "Vanliga dimensioner av kamstål i jämförelse." },
+
+      { type: "h2", text: "Hur du armerar betong – steg för steg" },
+      { type: "ol", items: [
+        "Utgå från konstruktörens ritning. Den anger dimension, centrumavstånd, täckskikt, skarvar och extra järn – läs den med hjälp av [så läser du en armeringsritning](/blogg/lasa-armeringsritning).",
+        "Gör en [bockningslista](/blogg/bockningslista-sa-gor-du) med typform, mått och antal per position, eller låt leverantören ta fram den.",
+        "Ställ form eller kantelement och lägg ut [distanser](/blogg/distanser-tackskikt-armering) så att armeringen får rätt täckskikt.",
+        "Montera byglar och längsgående järn i kantbalkar och förtjockningar, sedan hörnjärn.",
+        "Lägg nät eller järn i fältet med föreskriven överlapp – se [skarvlängd](/blogg/skarvlangd-armering) och [förankringslängd](/blogg/forankringslangd-armering).",
+        "[Naja armeringen](/blogg/naja-armering) i skarvar och korsningar så att inget flyttar sig vid gjutningen.",
+        "Förstärk runt öppningar, hörn och golvbrunnar enligt ritningen.",
+        "Kontrollera allt mot ritningen innan betongen kommer – checklistan finns i [kontroll före gjutning](/blogg/kontroll-fore-gjutning-armering).",
+      ] },
+
+      { type: "h2", text: "Armering till olika konstruktioner" },
+      { type: "table",
+        caption: "Typisk armering per byggdel. Siffrorna är vanliga i småhus – ritningen gäller alltid.",
+        head: ["Byggdel", "Typisk armering", "Guide"],
+        rows: [
+          ["Platta på mark", "Nät 5150/6150 i fält, kantbalk med kantjärn och byglar", "[Armering platta på mark](/blogg/armering-platta-pa-mark)"],
+          ["Kantbalk", "Kantjärn Ø10–Ø12 i över- och underkant, byglar Ø8", "[Kantbalksarmering](/blogg/armering-kantbalk)"],
+          ["Betongplatta utan isolering", "Nät, ibland två lager", "[Armering till betongplatta](/blogg/armering-till-betongplatta)"],
+          ["Plintar", "Plintkorg eller bottennät med startjärn", "[Armering till plintar](/blogg/armering-till-plintar)"],
+          ["Stödmur", "Vertikala järn mot jordsidan, fördelningsjärn", "[Armera stödmur](/blogg/armera-stodmur)"],
+          ["Balk och pelare", "Längsjärn och byglar, ofta som korg", "[Armering till balk](/blogg/armering-till-balk)"],
+        ],
+      },
+
+      { type: "h2", text: "Täckskikt, skarvar och förankring" },
+      { type: "p", text: "Tre regler avgör om armeringen gör nytta. Täckskiktet – betongen utanför stålet – skyddar mot rost: mot cellplast eller form ofta 25–35 mm, direkt mot jord minst 75 mm. Skarvarna måste vara så långa att kraften förs över mellan järnen. Och järnen måste förankras i hörn och ändar, annars släpper de när betongen belastas. Kraven per miljö finns i [täckskikt och exponeringsklass](/blogg/tackskikt-exponeringsklass)." },
+      { type: "figure", illustration: "mesh-overlap", caption: "Nät skarvas med överlapp – längden står på ritningen." },
+
+      { type: "h2", text: "Hur mycket armering går åt?" },
+      { type: "p", text: "En villa- eller garageplatta med nät 6150 och armerad kantbalk landar ofta på 6–8 kg stål per m². Nätet beställs som plattans yta plus 10–20 % för överlapp och spill. Ett komplett räkneexempel finns i [armeringsåtgång per m²](/blogg/armering-atgang-per-m2), och du kan räkna själv i [armeringskalkylatorn](/armeringskalkylator)." },
+
+      { type: "h2", text: "Vanliga fel" },
+      { type: "ul", items: [
+        "Nät som ligger direkt på marken eller cellplasten utan distanser.",
+        "För korta skarvar och järn som slutar i hörn utan hörnjärn.",
+        "Byglar som bockats för hand med olika mått, så att huvudjärnen inte passar.",
+        "Glömd extra armering under bärande väggar och runt öppningar.",
+      ] },
+      { type: "p", text: "Fler exempel finns i [vanliga fel vid armering](/blogg/vanliga-fel-armering). Okända ord förklaras i [armeringsordlistan](/blogg/armeringsordlista)." },
+
+      { type: "h2", text: "Köpa armering – lösa järn eller färdigt från fabrik" },
+      { type: "p", text: "Raka järn och nät kan du kapa och bocka själv, men det tar tid och måtten blir ojämna. Med [klippt och bockad armering](/produkter/klippt-och-bockad) kommer varje järn färdigt efter ritningen, märkt per position. Byglar, korgar och nät levereras i samma leverans, med frakt efter mängd och ort i hela Sverige. Hur en beställning går till står i [beställa armering](/blogg/bestalla-armering). [Skicka ritningen och få offert](/offert)." },
+    ],
+    faqs: [
+      { q: "Vad är armering?", a: "Stål som gjuts in i betong för att ta upp dragkrafter. Vanligast är kamstål B500B i form av raka järn, nät, byglar och korgar." },
+      { q: "Vilka typer av armering finns?", a: "Armeringsjärn (kamstål), armeringsnät, klippt och bockad armering med byglar, färdiga armeringskorgar samt fiberarmering, rostfri armering och kompositarmering för särskilda krav." },
+      { q: "Vilken dimension på armering ska jag välja?", a: "Den står på ritningen. Som riktvärde används Ø6–Ø10 till byglar och nät, Ø10–Ø12 till plattor och kantbalkar och Ø16 och grövre till balkar och pelare." },
+      { q: "Hur djupt ska armeringen ligga i betongen?", a: "Täckskiktet beror på miljön: mot cellplast eller form ofta 25–35 mm, direkt mot jord minst 75 mm. Armeringen hålls på plats med distanser." },
+      { q: "Hur mycket armering går det åt till en platta?", a: "En villa- eller garageplatta hamnar ofta på 6–8 kg stål per m². Exakt mängd räknas fram ur ritningen." },
+      { q: "Kan jag köpa armeringen färdigbockad?", a: "Ja. Skicka ritning eller bockningslista så får du offert på nät, järn, byglar och korgar, kapade, bockade och märkta per position." },
+    ],
+  },
+
+  {
     slug: "armerad-betong",
     title: "Armerad betong – så samverkar stål och betong",
     metaTitle: "Armerad betong – så fungerar stål i betong",

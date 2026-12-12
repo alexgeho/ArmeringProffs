@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { posts, type PostCategory } from "@/config/blog";
 import { site } from "@/config/site";
-import { Section, SectionHeading, Button, cardClass } from "@/components/ui";
+import { Section, SectionHeading, Button, cardClass, inlineLink } from "@/components/ui";
 import { Breadcrumbs, CtaBanner } from "@/components/sections";
 import { IconArrow, IconClock } from "@/components/icons";
 import { JsonLd, breadcrumbSchema } from "@/lib/jsonld";
@@ -59,7 +59,13 @@ export default function BloggPage() {
           as="h1"
           eyebrow="Guider"
           title="Guider om armering"
-          intro="Praktiska guider och svar på vanliga frågor om armeringsnät, armeringsjärn, dimensioner, klippt & bockad armering, distanser och täckskikt – så väljer och beställer du rätt armering."
+          intro={
+            <>
+              Praktiska guider och svar på vanliga frågor om armeringsnät, armeringsjärn, dimensioner, klippt & bockad
+              armering, distanser och täckskikt. Börja med grundguiden om{" "}
+              <Link href="/blogg/armering" className={inlineLink}>armering</Link> – typer, dimensioner och hur du armerar betong.
+            </>
+          }
         />
         <div className="mt-10 flex flex-col items-start gap-4 rounded-card border border-brand/30 bg-brand-light p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>

@@ -58,21 +58,18 @@ const basePosts: Post[] = [
     category: "armering-till",
     keywords: [
       "armera betongplatta",
-      "armering av platta på mark",
       "armering grundplatta",
       "armeringsnät platta på mark",
       "armeringsritning platta på mark",
       "armera grund",
-      "platta på mark armering",
       "armering till betongplatta",
-      "armering platta på mark",
       "vilken armering betongplatta",
       "armeringsnät till platta",
       "hur mycket armering",
       "armering husgrund",
     ],
     content: [
-      { type: "p", text: "En betongplatta på mark armeras nästan alltid med svetsat armeringsnät över hela ytan och kamstål i kantbalken och under bärande väggar. Nätet begränsar sprickor och fördelar lasten, kamstålet tar de koncentrerade lasterna. Dimension och mängd avgör konstruktören, men riktvärdena nedan räcker för att förstå ritningen och räkna ungefärlig åtgång." },
+      { type: "p", text: "En betongplatta på mark armeras nästan alltid med svetsat armeringsnät över hela ytan och kamstål i kantbalken och under bärande väggar. Nätet begränsar sprickor och fördelar lasten, kamstålet tar de koncentrerade lasterna. Bygger du en isolerad villagrund finns uppbyggnaden och ett räkneexempel i guiden [armering platta på mark](/blogg/armering-platta-pa-mark). Dimension och mängd avgör konstruktören, men riktvärdena nedan räcker för att förstå ritningen och räkna ungefärlig åtgång." },
       { type: "p", text: "Har du ritningen kan du få [grundarmeringen](/produkter/grundarmering) färdig: nät, kantbalksarmering och bockade järn, märkta per position så att varje del går att hitta på bygget. Vill du låta någon annan [gjuta betongplatta](https://gjutabetongplatta.se) i Stockholmsområdet kan armeringen ingå i entreprenaden." },
 
       { type: "h2", text: "Det här ingår i armeringen till en platta på mark" },
@@ -556,14 +553,14 @@ const basePosts: Post[] = [
   },
   {
     slug: "armeringskorgar-palarmering",
-    title: "Armeringskorg – typer och användning i pålar, pelare och balkar",
-    metaTitle: "Armeringskorg för påle & pelare – typer och lyft",
-    metaDescription: "Armeringskorg för pålar, pelare, balkar och plintar: svetsad eller bunden, vad du anger vid beställning och hur korgen lyfts. Offert efter ritning.",
+    title: "Armeringskorg – pelarkorg, balkkorg och pålkorg: typer och mått",
+    metaTitle: "Armeringskorgar – pelarkorg, balkkorg & pålkorg",
+    metaDescription: "Armeringskorgar till pelare, balk, påle och plint: uppbyggnad, Eurokod-regler för pelarkorg, vikt per korg med exempel och vad du anger vid beställning.",
     excerpt:
       "Huvudjärn och byglar monterade till en färdig korg för påle, pelare, balk eller plint. Typer, svetsad eller bunden, och vad du anger när du beställer.",
     date: "2026-09-05",
-    updated: "2026-10-13",
-    readingMinutes: 6,
+    updated: "2026-12-12",
+    readingMinutes: 8,
     target: { href: "/produkter/armeringskorgar", label: "Beställ armeringskorgar" },
     keywords: [
       "armeringskorg",
@@ -572,6 +569,11 @@ const basePosts: Post[] = [
       "pålkorg",
       "pelararmering",
       "balkkorg",
+      "armeringskorgar",
+      "pelarkorg armering",
+    ],
+    answer: [
+      { type: "p", text: "En armeringskorg är längsgående huvudjärn och byglar som monterats till en färdig enhet innan gjutningen. Vanligast är pelarkorg, balkkorg, pålkorg och plintkorg. Korgen byggs efter konstruktionsritningen, binds eller svetsas, märks per position och lyfts på plats i formen." },
     ],
     content: [
       { type: "p", text: "En armeringskorg är huvudjärn och byglar som binds eller svetsas ihop i verkstad till en färdig korg för en pelare, balk, påle eller plint. På bygget lyfts korgen på plats och gjuts in – det som annars tar timmar att binda i formen tar minuter."},
@@ -598,6 +600,28 @@ const basePosts: Post[] = [
           ["Plintar och brunnar", "Korg anpassad efter form och laster"],
         ],
       },
+
+      { type: "h2", text: "Pelarkorg – armeringskorg till pelare" },
+      { type: "p", text: "En pelarkorg består av längsjärn i hörnen (och ibland längs sidorna) som hålls ihop av slutna byglar. Eurokod 2 (SS-EN 1992-1-1, avsnitt 9.5) ger några grundregler som du känner igen på ritningen:" },
+      { type: "ul", items: [
+        "En rektangulär pelare har minst ett längsjärn i varje hörn, alltså minst fyra. En cirkulär pelare har minst sex.",
+        "Bygelavståndet får inte vara större än det minsta av 20 × det klenaste längsjärnets diameter, pelarens minsta sida och 400 mm.",
+        "Nära balkar och bjälklag, och vid omlottskarvar i grövre järn, minskas bygelavståndet med faktorn 0,6 – byglarna sitter alltså tätare i pelarens ändar.",
+        "Byglarna förankras med krokar och ska omsluta längsjärnen, så att de tryckta järnen inte knäcks ut.",
+      ] },
+      { type: "p", text: "Pelarkorgen ansluter ofta till startjärn som sticker upp ur plattan eller sulan. Skarvlängden mellan startjärn och korgens längsjärn står på ritningen – se [skarvlängd](/blogg/skarvlangd-armering). Prefabricerade korgar till stommen finns som [pelar- och balkkorgar](/produkter/pelar-och-balkkorgar)." },
+
+      { type: "h2", text: "Balkkorg, pålkorg och plintkorg" },
+      { type: "p", text: "En balkkorg har järn i både under- och överkant och slutna byglar eller U-byglar emellan. Byglarna sitter ofta tätare vid stöden, där tvärkraften är störst. En pålkorg är rund med ring- eller spiralbyglar och sänks ner i ett borrat hål. En plintkorg är kort och bred, ofta ett bottennät med startjärn för pelaren ovanpå – se [armering till plintar](/blogg/armering-till-plintar)." },
+
+      { type: "h2", text: "Vikt och mått – räkneexempel för en pelarkorg" },
+      { type: "p", text: "Exempel: en pelare 300 × 300 mm, 3 m hög, med 4 × Ø16 längsjärn och byglar Ø8 c/c 200 mm, täckskikt 30 mm." },
+      { type: "table", head: ["Del", "Beräkning", "Vikt (ca)"], rows: [
+        ["Längsjärn 4 × Ø16", "4 × 3 m × 1,58 kg/m", "19 kg"],
+        ["Byglar Ø8, 240 × 240 mm", "3 000 / 200 + 1 = 16 st à ca 1,16 m × 0,395 kg/m", "7 kg"],
+        ["Hela korgen", "", "ca 26 kg"],
+      ], caption: "Förenklat exempel utan skarvar och tätare byglar i ändarna. Din ritning avgör den verkliga mängden." },
+      { type: "p", text: "Bygelns yttermått är pelarens mått minus täckskiktet på båda sidor: 300 − 2 × 30 = 240 mm. Räknar man fel här passar korgen inte i formen – därför utgår vi alltid från formmåttet och täckskiktet på ritningen. Vikten per meter för fler dimensioner finns i [armeringsstål – vikt per meter](/blogg/armeringsstal)." },
 
       { type: "h2", text: "Svetsad eller bunden armeringskorg?" },
       { type: "p", text: "Korgar kan bindas med najtråd eller häftsvetsas. Svetsade korgar blir styva och lätta att lyfta, men svetsning av armering ska utföras enligt SS-EN ISO 17660 (del 2 för icke bärande häftsvetsar) och får bara användas där konstruktören tillåter det – svetsen kan påverka stålets egenskaper. Bundna korgar används där svetsning inte är tillåten. Konstruktionsritningen avgör." },
@@ -632,6 +656,8 @@ const basePosts: Post[] = [
       { q: "Vad kostar en armeringskorg?", a: "Det beror på mängden stål, antal byglar, om korgen svetsas eller binds och hur många likadana korgar som beställs. Skicka ritningen så får du pris och leveranstid i offerten." },
       { q: "Vad är en armeringskorg?", a: "En armeringskorg är färdigmonterad armering för ett bärande element som en pelare, balk eller påle – huvudjärn och byglar sammanfogade till en korg som lyfts på plats och gjuts in." },
       { q: "Vad är pålarmering?", a: "Pålarmering är armeringskorgen som gjuts in i en betongpåle, oftast med längsgående huvudjärn och spiral- eller enkelbyglar. Utförandet dimensioneras efter pålens laster och längd enligt ritning." },
+      { q: "Vad är en pelarkorg?", a: "En armeringskorg till en pelare: minst fyra längsjärn i en rektangulär pelare, eller sex i en cirkulär, som hålls ihop av slutna byglar. Byglarna sitter tätare nära balkar och bjälklag." },
+      { q: "Hur mycket väger en armeringskorg?", a: "Det beror på järnen. En pelarkorg 300 × 300 mm, 3 m, med 4 × Ø16 och byglar Ø8 c/c 200 väger cirka 26 kg." },
       { q: "Hur långa korgar går att transportera?", a: "Det beror på korgens tvärsnitt och transporten. Mycket långa korgar kan delas och skarvas på plats enligt ritningen – ange längden i förfrågan så återkommer vi med upplägget." },
       { q: "Kan ni tillverka korgar efter vår ritning?", a: "Ja, vi bygger korgarna efter er konstruktionsritning med rätt huvudjärn, byglar, bygelavstånd och täckskikt, och märker varje korg med position för montage." },
     ],
@@ -1220,14 +1246,14 @@ const basePosts: Post[] = [
   {
     slug: "armeringsbyglar",
     title: "Armeringsbyglar – typer, mått och när de används",
-    metaTitle: "Armeringsbyglar – typer (U-, N-, K-bygel) & mått",
+    metaTitle: "Armeringsbyglar – typer (U, N, K, L), mått och vikt",
     metaDescription:
-      "Armeringsbyglar förklarade: U-bygel, sluten bygel och öppen bygel – typkoder, mått, krokar och bygelavstånd. Beställ färdiga byglar i serie.",
+      "Armeringsbyglar typer: U-bygel, sluten N-bygel, K- och L-bygel. Mått, krokar, bygelavstånd och vikt per bygel med räkneexempel. Färdiga byglar i serie.",
     excerpt:
       "Sluten bygel, U-bygel och K-bygel – typkoder, hur måtten anges, krokar enligt Eurokod 2 och hur du räknar antal byglar.",
     date: "2026-09-23",
-    updated: "2026-12-10",
-    readingMinutes: 6,
+    updated: "2026-12-12",
+    readingMinutes: 8,
     target: { href: "/produkter/byglar-och-hakar", label: "Beställ färdiga armeringsbyglar" },
     keywords: [
       "armeringsbyglar",
@@ -1240,6 +1266,11 @@ const basePosts: Post[] = [
       "n bygel armering",
       "c bygel armering",
       "k bygel armering",
+      "armeringsbyglar typer",
+      "armerings byglar",
+    ],
+    answer: [
+      { type: "p", text: "De vanligaste armeringsbyglarna är sluten bygel (typform N) i balkar och pelare, U-bygel (C) i kanter och skarvar, K-bygel eller villabygel i kantbalkar och L-bygel med överlapp där krokar inte får plats. Byglarna görs oftast i Ø6–Ø12 B500B, och dimension, mått och bygelavstånd står på ritningen." },
     ],
     content: [
       { type: "p", text: "En armeringsbygel är ett bockat järn som omsluter eller förbinder den längsgående armeringen i balkar, pelare och kantbalkar. Vanligast är sluten bygel (typform N), U-bygel (C) och öppen K-bygel, som i villagrunder kallas villabygel. Bygeln håller huvudjärnen på plats vid gjutningen och tar sedan upp tvärkrafter." },
@@ -1269,6 +1300,17 @@ const basePosts: Post[] = [
       { type: "h3", text: "U-bygel – armering eller infästning?" },
       { type: "p", text: "Ordet U-bygel används också om gängade U-bultar för infästning av rör och avgassystem. I armeringssammanhang betyder U-bygel ett U-format armeringsjärn av kamstål (typform C) utan gängor. Ange typform och mått när du beställer, så blir det inga missförstånd." },
 
+      { type: "h2", text: "Vilken bygeltyp passar var?" },
+      { type: "p", text: "Konstruktören väljer bygeltyp efter vad bygeln ska göra. Tabellen visar de vanligaste valen i småhus och mindre byggen – den ersätter inte ritningen, men hjälper dig att förstå den." },
+      { type: "table", head: ["Byggdel", "Vanlig bygel", "Varför"], rows: [
+        ["Balk", "Sluten bygel (N), ibland två U-byglar", "Tar tvärkraft och håller över- och underkantsjärn"],
+        ["Pelare", "Sluten bygel (N), tätare vid skarvar", "Hindrar att de tryckta längsjärnen knäcks ut"],
+        ["Kantbalk i platta på mark", "K-bygel (villabygel) eller sluten bygel", "Följer kantelementets form och binder in plattan"],
+        ["Bjälklagskant och skarv", "U-bygel (C)", "Avslutar kanten och griper om längsjärnen"],
+        ["Trång balk eller vridning", "L-bygel med överlapp eller 135°-krokar", "Ger förankring där vanliga krokar inte räcker"],
+        ["Mur och vägg", "Hårnål (S) och S-hake", "Håller ihop armeringen på båda sidor"],
+      ], caption: "Typiska val. Ritningen anger alltid typ, dimension och bygelavstånd." },
+
       { type: "h2", text: "Byglar i kantbalk" },
       { type: "p", text: "I kantbalken runt en platta på mark används oftast en öppen K-bygel (villabygel) eller en sluten bygel. Mått, antal och montage går vi igenom i guiden [kantbalksbygel](/blogg/kantbalksbygel), och kantjärn, hörnjärn och skarvar i [kantbalksarmering](/blogg/armering-kantbalk)." },
 
@@ -1291,8 +1333,26 @@ const basePosts: Post[] = [
       { type: "p", text: "Bygelavståndet (s) står på ritningen. Som riktvärden anger Eurokod 2 ett största avstånd i balkar på 0,75 × d (d = balkens effektiva höjd) och i pelare det minsta av 20 × det minsta huvudjärnets diameter, pelarens minsta sida och 400 mm. Det är gränsvärden – inte en dimensionering." },
       { type: "p", text: "Antalet byglar räknar du ungefär som längd / bygelavstånd + 1. En 6 meter lång balk med byglar c/c 200 mm behöver alltså cirka 31 byglar." },
 
+      { type: "h2", text: "Längd och vikt per bygel – räkneexempel" },
+      { type: "p", text: "För en grov uppskattning av stålmängden räcker en enkel regel: bygelns längd är ungefär summan av benens yttermått plus cirka 100 mm per krok för Ø8–Ø10. Vikten får du genom att multiplicera längden med vikten per meter – Ø6 väger 0,222 kg/m, Ø8 0,395 kg/m, Ø10 0,617 kg/m och Ø12 0,888 kg/m." },
+      { type: "table", head: ["Bygel", "Ungefärlig längd", "Vikt per st", "Exempel på serie"], rows: [
+        ["N-bygel Ø10, 300 × 200 mm", "2 × (300 + 200) + 2 × 100 ≈ 1,2 m", "ca 0,74 kg", "31 st (balk 6 m, c/c 200) ≈ 23 kg"],
+        ["C-bygel Ø8, 150 + 400 + 150 mm", "ca 0,7 m", "ca 0,28 kg", "300 st ≈ 83 kg"],
+        ["Kantbalksbygel Ø8", "ca 1,5 m", "ca 0,59 kg", "94 st (platta 6 × 8 m, c/c 300) ≈ 55 kg"],
+      ], caption: "Riktvärden för kalkyl. Exakt klipplängd räknas med bockningsavdrag och dorndiameter – det gör vi när byglarna tillverkas." },
+      { type: "p", text: "Exakt klipplängd beror på dorndiameter och krokvinkel. Byglar som bockas i maskin får samma längd i hela serien, så mängden i offerten stämmer med det som levereras." },
+
+      { type: "h2", text: "Vanliga fel med armeringsbyglar" },
+      { type: "ul", items: [
+        "Innermått i stället för yttermått i bockningslistan – bygeln blir för stor eller för liten för formen.",
+        "Täckskiktet glöms när måtten räknas fram, så att bygeln ligger mot formen eller cellplasten.",
+        "90°-krokar där ritningen kräver 135° – bygeln förankras sämre.",
+        "Krokarna placeras i samma hörn i alla byglar längs en pelare, i stället för att växla som ritningen visar.",
+        "Bygelavståndet blir större än ritningen anger när byglarna flyttar sig vid gjutningen – naja dem till längsjärnen.",
+      ] },
+
       { type: "h2", text: "Bygelkorg – byglar och huvudjärn som färdig korg" },
-      { type: "p", text: "När byglarna och de längsgående järnen binds eller svetsas ihop i förväg blir det en bygelkorg: en färdig armeringskorg som lyfts på plats i balk, pelare eller kantbalk. Byglarna sitter redan med rätt avstånd, så montaget på bygget går snabbare. Vi tillverkar [armeringskorgar](/produkter/armeringskorgar) och [pelar- och balkkorgar](/produkter/pelar-och-balkkorgar) efter ritning." },
+      { type: "p", text: "När byglarna och de längsgående järnen binds eller svetsas ihop i förväg blir det en bygelkorg: en färdig armeringskorg som lyfts på plats i balk, pelare eller kantbalk. Byglarna sitter redan med rätt avstånd, så montaget på bygget går snabbare. Vi tillverkar [armeringskorgar](/produkter/armeringskorgar) och [pelar- och balkkorgar](/produkter/pelar-och-balkkorgar) efter ritning. Typerna och reglerna för pelarkorg beskrivs i guiden [armeringskorgar](/blogg/armeringskorgar-palarmering)." },
 
       { type: "h2", text: "Dimensioner och stålkvalitet" },
       { type: "p", text: "Byglar tillverkas oftast i kamstål B500B (SS 212540) i dimensionerna Ø6–Ø12 mm, i grövre konstruktioner även Ø16. Små dimensioner bockas från ringar i automatiska maskiner, vilket ger mycket jämna mått. De grövsta dimensionerna bockas oftast av raka stänger." },
@@ -1312,6 +1372,9 @@ const basePosts: Post[] = [
       { q: "Vad är en K-bygel?", a: "En öppen bygel (typform K) med ett extra ben. Den vanligaste varianten i villagrunder är villabygeln, där benet är förlängt in i plattan – se guiden om kantbalksbygel." },
       { q: "Hur tätt ska byglar sitta?", a: "Bygelavståndet står på ritningen. Eurokod 2 anger största avstånd 0,75 × d i balkar och i pelare det minsta av 20 × huvudjärnets diameter, pelarens minsta sida och 400 mm." },
       { q: "Vilken dimension har armeringsbyglar?", a: "Oftast Ø6–Ø12 mm kamstål B500B, i grövre konstruktioner även Ø16. Rätt dimension står på konstruktionsritningen." },
+      { q: "Vilka typer av armeringsbyglar finns?", a: "De vanligaste är sluten bygel (N), U-bygel (C), K-bygel eller villabygel, L-bygel med överlapp, bygel med sned sida (NX) och hårnål (S). Typformen anges med bokstavskod i bockningslistan." },
+      { q: "Hur mycket väger en armeringsbygel?", a: "Längden gånger vikten per meter. En sluten bygel Ø10 på 300 × 200 mm är cirka 1,2 m lång och väger cirka 0,74 kg." },
+      { q: "Ska byglarnas mått anges som inner- eller yttermått?", a: "I bockningslistan anges yttermått per ben (a, b, c …). Använder ritningen innermått ska det framgå tydligt, annars blir byglarna fel." },
       { q: "Kan man köpa färdiga armeringsbyglar?", a: "Ja. Ange typform, mått, dimension och antal – eller skicka ritningen – så tillverkar vi byglarna i serie och levererar dem märkta per position i hela Sverige." },
     ],
   },

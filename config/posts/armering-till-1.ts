@@ -105,15 +105,15 @@ export const armeringTill1: Post[] = [
   // 46. Platta på mark – konstruktionsprincip
   {
     slug: "armering-platta-pa-mark",
-    title: "Platta på mark – uppbyggnad, isolering och armering",
-    metaTitle: "Platta på mark – uppbyggnad och armering",
+    title: "Armering platta på mark – nät, kantbalk och uppbyggnad",
+    metaTitle: "Armering platta på mark – nät, kantbalk & mängd",
     metaDescription:
-      "Så är en platta på mark uppbyggd: bärlager, cellplast, kantelement, kantförstyvning och armering. Lager för lager – med typisk armering och täckskikt.",
+      "Armering platta på mark: vilket nät, kantjärn och byglar, täckskikt mot cellplast och räkneexempel för en villaplatta på 120 m². Lager för lager.",
     excerpt:
       "En platta på mark är mer än betong och nät. Här går vi igenom uppbyggnaden lager för lager – från makadam och cellplast till kantförstyvning och armering.",
     date,
-    updated: "2026-11-18",
-    readingMinutes: 6,
+    updated: "2026-12-12",
+    readingMinutes: 9,
     keywords: [
       "platta på mark uppbyggnad",
       "platta på mark konstruktion",
@@ -122,6 +122,11 @@ export const armeringTill1: Post[] = [
       "kantelement platta på mark",
       "platta på mark cellplast",
       "armering kantförstyvning",
+      "armering platta på mark",
+      "armera platta på mark",
+    ],
+    answer: [
+      { type: "p", text: "Armering till platta på mark består av armeringsnät i fältet, oftast 5150 eller 6150, och en armerad kantbalk runt om med kantjärn Ø10–Ø12 och byglar Ø8. Under bärande innerväggar läggs extra järn. Allt ligger på distanser med 25–35 mm täckskikt mot cellplasten. En villaplatta hamnar ofta på 6–8 kg stål per m²." },
     ],
     content: [
       { type: "p", text: "En platta på mark är en isolerad betongplatta som vilar direkt på ett bärlager och fungerar som både grund och golv. Armeringen är nät i fältet och en armerad kantförstyvning runt om – men hur den ska ligga beror på lagren under. Vi levererar [grundarmering till platta på mark](/produkter/grundarmering) som ett paket efter ritning." },
@@ -154,6 +159,26 @@ export const armeringTill1: Post[] = [
       ] },
       { type: "figure", illustration: "cover-layer", caption: "Distanser ger rätt täckskikt mellan armering och cellplast." },
 
+      { type: "h2", text: "Hur mycket armering går åt till en platta på mark?" },
+      { type: "p", text: "Exempel: en villaplatta på 10 × 12 m (120 m², omkrets 44 m) med nät 6150, kantbalk med fyra kantjärn Ø12 och kantbalksbyglar Ø8 c/c 250 mm." },
+      { type: "table",
+        caption: "Förenklat exempel. Vikterna bygger på 2,96 kg/m² för 6150, 0,888 kg/m för Ø12 och 0,395 kg/m för Ø8.",
+        head: ["Post", "Beräkning", "Mängd (ca)"],
+        rows: [
+          ["Nät 6150", "120 m² + 15 % överlapp och spill ≈ 138 m² → 12 ark 2,35 × 5 m", "410 kg"],
+          ["Kantjärn Ø12", "44 m × 4 järn + 10 % för skarvar och hörn ≈ 194 m", "172 kg"],
+          ["Kantbalksbyglar Ø8", "44 m / 0,25 ≈ 176 st à ca 1,5 m", "104 kg"],
+          ["Hörnjärn och extra järn", "Enligt ritning – under bärande väggar och runt öppningar", "tillkommer"],
+          ["Distanser", "Minst en per m² under nätet och under kantjärnen", "150–200 st"],
+          ["Totalt stål", "", "ca 690 kg, knappt 6 kg/m²"],
+        ],
+      },
+      { type: "p", text: "Fler räkneexempel finns i [armeringsåtgång per m²](/blogg/armering-atgang-per-m2), och du kan räkna din egen platta i [armeringskalkylatorn](/armeringskalkylator). Siffrorna ovan är en kalkyl – mängden till beställningen tas fram ur grundritningen." },
+
+      { type: "h2", text: "Ett eller två lager nät?" },
+      { type: "p", text: "En vanlig villaplatta har ett lager nät, placerat i plattans övre del så att det begränsar krympsprickor i ytan. Två lager används när plattan bär tyngre laster – garage med tunga fordon, verkstäder, lager – eller när konstruktören vill styra sprickbredden extra hårt, till exempel under klinker och stengolv. Då ligger ett nät nära underkant och ett nära överkant, och det övre bärs upp av stolar eller distanser. Mer i [dubbelt armeringsnät](/blogg/dubbelt-armeringsnat)." },
+      { type: "p", text: "Med golvvärme fästs slingorna oftast på nätet. Då är det viktigt att nätet ligger stadigt på distanser och inte trampas ned under gjutningen – se [armering platta med golvvärme](/blogg/armering-platta-golvvarme)." },
+
       { type: "h2", text: "Isolering och armering påverkar varandra" },
       { type: "p", text: "Cellplasten under plattan bär hela golvlasten, så plattan måste fördela punktlaster så att isoleringen inte trycks ihop. Det är en av anledningarna till att nätet behövs även när lasterna är små. Under kantförstyvningen används ofta cellplast med högre tryckhållfasthet, eftersom väggarnas last koncentreras där." },
       { type: "p", text: "Kantelementet isolerar plattans kant och hindrar att kyla leds in i kantbalken. Elementets invändiga form bestämmer hur kantbalksbyglarna ska se ut. Därför ska byglarnas mått räknas fram från elementets mått minus täckskikt – inte tvärtom. Har du bestämt kantelement tar vi fram byglar som passar." },
@@ -165,7 +190,7 @@ export const armeringTill1: Post[] = [
       { type: "ol", items: [
         "Schakta, lägg och packa bärlagret.",
         "Lägg cellplast och ställ kantelement enligt ritning.",
-        "Montera kantbalksbyglar och kantjärn, sedan hörnjärn.",
+        "Montera [kantbalksbyglar](/blogg/kantbalksbygel) och kantjärn, sedan hörnjärn. Byglarnas typer finns i [armeringsbyglar](/blogg/armeringsbyglar).",
         "Lägg näten på distanser med föreskriven överlapp och bind ihop.",
         "Förlägg rör, golvvärme och ingjutningsgods.",
         "Kontrollera armeringen mot ritningen och gjut.",
@@ -194,6 +219,8 @@ export const armeringTill1: Post[] = [
       { q: "Ska armeringen ligga direkt på cellplasten?", a: "Nej. Armeringen ska ligga på distanser så att den omsluts av betong. Täckskiktet mot cellplast är ofta 25–35 mm – ritningen anger exakt värde." },
       { q: "Vilket nät används i platta på mark?", a: "Ofta nät 5150 eller 6150 i villaplattor, men tyngre laster kan kräva grövre nät eller två lager. Konstruktören avgör." },
       { q: "Hur skiljer sig platta på mark från en vanlig betongplatta?", a: "Platta på mark är isolerad underifrån och har kantförstyvning som bär väggarna. En oisolerad betongplatta saknar ofta både isolering och kantbalk." },
+      { q: "Hur mycket armering går åt till en platta på mark?", a: "En villaplatta med nät 6150 och armerad kantbalk hamnar ofta på 6–8 kg stål per m². En platta på 120 m² behöver i exemplet ovan cirka 12 ark nät, 194 m kantjärn Ø12 och 176 kantbalksbyglar." },
+      { q: "Ska nätet ligga i över- eller underkant av plattan?", a: "Med ett lager ligger nätet oftast i plattans övre del för att begränsa krympsprickor i ytan. Ritningen anger höjden – nätet får aldrig ligga direkt på cellplasten." },
       { q: "Kan ni anpassa byglarna efter mitt kantelement?", a: "Ja. Ange fabrikat eller invändiga mått på kantelementet så räknar vi bygelmåtten med rätt täckskikt." },
     ],
     target: { href: "/produkter/grundarmering", label: "Beställ armering till platta på mark" },
@@ -223,7 +250,7 @@ export const armeringTill1: Post[] = [
     ],
     content: [
       { type: "p", text: "Kantbalksarmering är armeringen i den förtjockade kanten runt en platta på mark: längsgående kantjärn i över- och underkant, i villaplattor ofta 2–3 st Ø10–Ø12, byglar Ø8 c/c 200–300 mm och L-formade hörnjärn i varje hörn. Antal, dimension och skarvlängd står på konstruktionsritningen." },
-      { type: "p", text: "En kantbalk är den förtjockade kanten runt en platta på mark. Den armeras med längsgående kantjärn i över- och underkant, sammanhållna av [kantbalksbyglar](/produkter/byglar-och-hakar). Byglarnas form och mått har vi gått igenom i [kantbalksbygel](/blogg/kantbalksbygel) – här handlar det om kantjärnen, hörnen och skarvarna. Allt kan levereras färdigt som [kantbalkskorgar och kantbalksarmering](/produkter/villakorg-kantbalksarmering)." },
+      { type: "p", text: "En kantbalk är den förtjockade kanten runt en platta på mark. Den armeras med längsgående kantjärn i över- och underkant, sammanhållna av [kantbalksbyglar](/produkter/byglar-och-hakar). Byglarnas form och mått har vi gått igenom i [kantbalksbygel](/blogg/kantbalksbygel) – här handlar det om kantjärnen, hörnen och skarvarna. Hur kantbalken hänger ihop med nätet och resten av plattan visar guiden [armering platta på mark](/blogg/armering-platta-pa-mark). Allt kan levereras färdigt som [kantbalkskorgar och kantbalksarmering](/produkter/villakorg-kantbalksarmering)." },
 
       { type: "h2", text: "Typisk kantbalksarmering i en villaplatta" },
       { type: "table",
