@@ -358,6 +358,7 @@ export function DataTable({
   caption,
   label,
   className = "",
+  wideCols,
 }: {
   head: ReactNode[];
   rows: ReactNode[][];
@@ -365,6 +366,8 @@ export function DataTable({
   /** Ren text för aria-label när caption innehåller länkar. */
   label?: string;
   className?: string;
+  /** Kolumnindex som får min-bredd 200 px (långa beräkningar trycks annars ihop på mobil). */
+  wideCols?: number[];
 }) {
   return (
     <figure className={className}>
@@ -386,7 +389,7 @@ export function DataTable({
             {rows.map((row, r) => (
               <tr key={r} className="border-b border-line last:border-0 even:bg-surface/60">
                 {row.map((cell, c) => (
-                  <td key={c} className={`px-4 py-3 ${c === 0 ? "font-medium text-ink" : "text-ink-soft"}`}>{cell}</td>
+                  <td key={c} className={`px-4 py-3 ${c === 0 ? "font-medium text-ink" : "text-ink-soft"} ${wideCols?.includes(c) ? "min-w-[200px]" : ""}`}>{cell}</td>
                 ))}
               </tr>
             ))}

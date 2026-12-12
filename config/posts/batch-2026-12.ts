@@ -14,6 +14,7 @@ export const batch202612: Post[] = [
     readingMinutes: 9,
     target: { href: "/prefab-armering", label: "Begär offert på armering efter ritning" },
     category: "guider",
+    related: ["armering-platta-pa-mark", "armeringsjarn-dimensioner", "armeringsnat-storlekar-och-matt"],
     keywords: [
       "armering",
       "armering betong",

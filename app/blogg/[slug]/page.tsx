@@ -86,6 +86,7 @@ function renderBlock(b: Block, i: number) {
         head={b.head}
         rows={b.rows}
         caption={b.caption ? renderText(b.caption) : undefined}
+        wideCols={b.wide}
       />
     );
   if (b.type === "photo")
@@ -159,6 +160,7 @@ function formatDate(iso: string) {
 
 /** Väljer de mest relaterade artiklarna utifrån gemensamma sökord (samma kluster). */
 function relatedPosts(current: Post, all: Post[], n = 3): Post[] {
+  if (current.related) return current.related.flatMap((s) => all.filter((x) => x.slug === s)).slice(0, n);
   const words = (p: Post) =>
     new Set(p.keywords.flatMap((k) => k.toLowerCase().split(/\s+/)).filter((w) => w.length > 3));
   const own = words(current);

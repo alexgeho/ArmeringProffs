@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { posts, type PostCategory } from "@/config/blog";
 import { site } from "@/config/site";
 import { Section, SectionHeading, Button, cardClass, inlineLink } from "@/components/ui";
@@ -67,6 +68,17 @@ export default function BloggPage() {
             </>
           }
         />
+        <figure className="mt-8 overflow-hidden rounded-panel border border-line">
+          <Image
+            src="/images/foto/blogg.webp"
+            alt="Guider om armering – armeringsnät, bockade byglar, kamstål, distanser och najtråd på en arbetsbänk"
+            width={1600}
+            height={900}
+            priority
+            sizes="(min-width: 1152px) 1152px, 100vw"
+            className="h-auto w-full object-cover"
+          />
+        </figure>
         <div className="mt-10 flex flex-col items-start gap-4 rounded-card border border-brand/30 bg-brand-light p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
             <h2 className="type-h4 text-ink">Räkna åtgången direkt</h2>
