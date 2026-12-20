@@ -605,6 +605,7 @@ export const armeringTill2: Post[] = [
     excerpt:
       "En mur är bara så stabil som sitt fundament. Så armeras sulan under en trädgårdsmur, ett plank eller en mur av block – och var gränsen till stödmur går.",
     date: D,
+    updated: "2026-12-20",
     readingMinutes: 5,
     keywords: [
       "armering murfundament",
@@ -629,7 +630,7 @@ export const armeringTill2: Post[] = [
       ], caption: "Typvärden för fristående murar på bärkraftig mark. Konstruktören avgör vid högre murar och sämre mark." },
 
       { type: "h2", text: "Startjärn upp i muren"  },
-      { type: "p", text: "En mur av betongblock eller kantblock med hålrum armeras ofta vertikalt: startjärn gjuts in i sulan och sticker upp, och blocken träs över dem. Hålrummen fylls sedan med betong. Startjärnens c/c-avstånd följer blockens kärnor, och längden ska räcka för skarv mot de vertikala järnen i muren. Bocka startjärnen med en hake i sulan så att de förankras ordentligt."  },
+      { type: "p", text: "En mur av betongblock eller kantblock med hålrum armeras ofta vertikalt: startjärn gjuts in i sulan och sticker upp, och blocken träs över dem. Hålrummen fylls sedan med betong. Startjärnens c/c-avstånd följer blockens kärnor, och längden ska räcka för skarv mot de vertikala järnen i muren. Bocka startjärnen med en hake i sulan så att de förankras ordentligt. Hur muren av lecablock armeras i fogar, kanaler och ringbalk står i [armera lecablock](/blogg/armera-lecablock)."  },
 
       { type: "figure", illustration: "bending-shapes", caption: "Startjärn bockas ofta med hake (L-form) för förankring i sulan."  },
 

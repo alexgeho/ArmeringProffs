@@ -479,7 +479,7 @@ const basePosts: Post[] = [
     excerpt:
       "Armeringsjärn som kapas och bockas i maskin efter bockningslistan och kommer buntade och märkta per position. Så går det till och vad du behöver skicka.",
     date: "2026-08-31",
-    updated: "2026-10-14",
+    updated: "2026-12-20",
     readingMinutes: 5,
     target: { href: "/produkter/klippt-och-bockad", label: "Beställ klippt & bockad armering" },
     keywords: [
@@ -506,7 +506,7 @@ const basePosts: Post[] = [
 
       { type: "h2", text: "Bockning av armering i maskin" },
       { type: "p", text: "Vid [bockning av armering i verkstad](/produkter/klippt-och-bockad) matas kamstålet – från ring i små dimensioner, från raka stänger i grövre – in i en bockningsmaskin som kapar och bockar efter måtten i bockningslistan. Maskinen bockar runt en dorn med rätt diameter för varje dimension: minst 4 × Ø upp till Ø16 och 7 × Ø för grövre järn enligt Eurokod 2. Så spricker inte stålet, och alla järn i en position får samma mått." },
-      { type: "p", text: "Bockade armeringsjärn är grunden i all [prefabricerad armering](/prefab-armering) – byglar, hörnjärn, korgar och specialformer. Ska du bara bocka några järn på bygget, se verktyg och [bockningsradie i tabell](/blogg/bocka-armeringsjarn)." },
+      { type: "p", text: "Bockade armeringsjärn är grunden i all [prefabricerad armering](/prefab-armering) – byglar, hörnjärn, korgar och specialformer. Ska du bara bocka några järn på bygget, se verktyg och [bockningsradie i tabell](/blogg/bocka-armeringsjarn). Ska du kapa några järn själv finns verktygen i [kapa armeringsjärn](/blogg/kapa-armeringsjarn)." },
 
       { type: "h2", text: "Vanliga bockade detaljer" },
       { type: "table",
@@ -559,7 +559,7 @@ const basePosts: Post[] = [
     excerpt:
       "Huvudjärn och byglar monterade till en färdig korg för påle, pelare, balk eller plint. Typer, svetsad eller bunden, och vad du anger när du beställer.",
     date: "2026-09-05",
-    updated: "2026-12-12",
+    updated: "2026-12-20",
     readingMinutes: 8,
     target: { href: "/produkter/armeringskorgar", label: "Beställ armeringskorgar" },
     keywords: [
@@ -577,7 +577,7 @@ const basePosts: Post[] = [
     ],
     content: [
       { type: "p", text: "En armeringskorg är huvudjärn och byglar som binds eller svetsas ihop i verkstad till en färdig korg för en pelare, balk, påle eller plint. På bygget lyfts korgen på plats och gjuts in – det som annars tar timmar att binda i formen tar minuter."},
-      { type: "p", text: "Färdiga korgar beställer du som [armeringskorgar](/produkter/armeringskorgar), och korgar till betongpålar som [pålarmering](/produkter/palarmering)." },
+      { type: "p", text: "Färdiga korgar beställer du som [armeringskorgar](/produkter/armeringskorgar), och korgar till betongpålar som [pålarmering](/produkter/palarmering). När korgar får svetsas står i [svetsa armering](/blogg/svetsa-armering)." },
 
       { type: "h2", text: "Vad består en armeringskorg av?" },
       { type: "ul", items: [
@@ -937,7 +937,7 @@ const basePosts: Post[] = [
     excerpt:
       "Var dragkrafterna sitter i vägg, häl och tå, hur startjärnen förankras och de fel som får en stödmur att luta.",
     date: "2026-09-05",
-    updated: "2026-11-18",
+    updated: "2026-12-20",
     readingMinutes: 4,
     target: { href: "/produkter/klippt-och-bockad", label: "Beställ klippt & bockad armering" },
     category: "armering-till",
@@ -952,7 +952,7 @@ const basePosts: Post[] = [
     ],
     content: [
       { type: "p", text: "En gjuten stödmur eller ett L-stöd armeras med vertikal huvudarmering på jordsidan av väggen, horisontella fördelningsjärn och startjärn som förankrar väggen i sulan. Sulan armeras i både över- och underkant. Jordtrycket vill välta muren, och armeringen är det som håller emot – därför ska en stödmur alltid dimensioneras av en konstruktör." },
-      { type: "p", text: "Murens armering – startjärn, vägg- och sulajärn – kan du få färdig som [klippt och bockad armering](/produkter/klippt-och-bockad), märkt per position." },
+      { type: "p", text: "Murens armering – startjärn, vägg- och sulajärn – kan du få färdig som [klippt och bockad armering](/produkter/klippt-och-bockad), märkt per position. Muras muren av block i stället för att gjutas, se [armera lecablock](/blogg/armera-lecablock)." },
 
       { type: "h2", text: "Var sitter dragkrafterna?" },
       { type: "table",
@@ -1192,7 +1192,7 @@ const basePosts: Post[] = [
     excerpt:
       "Nät, kamstål eller fiber? Vad som passar källar-, verkstads- och lagergolv, var nätet ska ligga i höjdled och hur sprickorna styrs.",
     date: "2026-09-08",
-    updated: "2026-10-09",
+    updated: "2026-12-20",
     readingMinutes: 4,
     target: { href: "/produkter/armeringsnat", label: "Beställ armeringsnät" },
     category: "armering-till",
@@ -1218,7 +1218,7 @@ const basePosts: Post[] = [
           ["Under pelare och ställage", "Extra kamstål i fält"],
         ],
       },
-      { type: "p", text: "Fiber (stål- eller makrosyntetfiber) blandas i betongen och ger jämn sprickfördelning utan nätläggning. Den beställs med betongen och kräver dimensionering. Skillnaderna går vi igenom i [fiberarmering eller armeringsnät](/blogg/fiberarmering-eller-armeringsnat)." },
+      { type: "p", text: "Fiber (stål- eller makrosyntetfiber) blandas i betongen och ger jämn sprickfördelning utan nätläggning. Den beställs med betongen och kräver dimensionering. Skillnaderna går vi igenom i [fiberarmering eller armeringsnät](/blogg/fiberarmering-eller-armeringsnat). Ett tunt avjämningsskikt ovanpå golvet är något annat – se [armering i flytspackel](/blogg/armering-flytspackel)." },
 
       { type: "h2", text: "Var ska nätet ligga?" },
       { type: "p", text: "Krympsprickor startar i ytan. Ett nät som ska begränsa dem läggs därför högt – centriskt eller i övre halvan av golvet – med täckskikt enligt ritningen. Två lager placeras i över- och underkant och hålls isär av nätstöd. Ett nät som ligger på botten gör nästan ingen nytta mot sprickor i ytan." },
@@ -1388,7 +1388,7 @@ const basePosts: Post[] = [
     excerpt:
       "Armeringsjärn kan bockas för hand med rätt verktyg – men bara med rätt bockningsradie. Här är tabellen över minsta dorndiameter, hur du räknar klipplängd och när det lönar sig att beställa färdigbockat.",
     date: "2026-09-23",
-    updated: "2026-11-18",
+    updated: "2026-12-20",
     readingMinutes: 6,
     target: { href: "/produkter/klippt-och-bockad", label: "Beställ färdigbockad armering" },
     keywords: [
@@ -1403,7 +1403,7 @@ const basePosts: Post[] = [
     ],
     content: [
       { type: "p", text: "Armeringsjärn upp till cirka Ø12 kan bockas för hand med bockjärn eller bockbord – kallt, i en rörelse och runt en dorn med rätt diameter. Minsta dorndiameter är 4 × Ø upp till Ø16 och 7 × Ø för grövre järn (Eurokod 2). Bockas järnet snävare kan stålet spricka och betongen innanför bocken krossas."},
-      { type: "p", text: "Ska du ha många byglar eller grövre dimensioner är det enklare att beställa [klippt och bockad armering](/produkter/klippt-och-bockad) – då bockas varje järn i maskin med rätt radie." },
+      { type: "p", text: "Ska du ha många byglar eller grövre dimensioner är det enklare att beställa [klippt och bockad armering](/produkter/klippt-och-bockad) – då bockas varje järn i maskin med rätt radie. Verktyg och säkerhet för att kapa järnen först står i [kapa armeringsjärn](/blogg/kapa-armeringsjarn)." },
 
       { type: "h2", text: "Minsta bockningsradie för armering – tabell" },
       { type: "p", text: "Hur snävt ett järn får bockas styrs av dorndiametern – diametern på den tapp järnet bockas runt. Enligt [Eurokod 2](/blogg/eurokod-2-armering) (SS-EN 1992-1-1, tabell 8.1N) är minsta dorndiameter för bockar, krokar och öglor 4 × Ø upp till Ø16 och 7 × Ø för grövre dimensioner. Bockningsradien (innerradien) är hälften av dorndiametern. För svetsad armering och nät som bockas efter svetsning gäller större värden." },

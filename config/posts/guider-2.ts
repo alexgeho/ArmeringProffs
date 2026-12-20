@@ -183,6 +183,7 @@ export const guider2: Post[] = [
     excerpt:
       "Armering som ligger i lera, blandas ihop eller skadas vid lyft kostar tid och pengar. Så lagrar och hanterar du armeringen från leverans till montage.",
     date: "2026-10-09",
+    updated: "2026-12-20",
     readingMinutes: 5,
     keywords: [
       "lagring armering",
@@ -218,7 +219,7 @@ export const guider2: Post[] = [
       },
 
       { type: "h2", text: "Rost – vad är okej?" },
-      { type: "p", text: "Lätt ytrost (flygrost) är normalt och påverkar inte vidhäftningen till betongen. Det som inte får finnas på armeringen vid gjutning är lös rost, glödskal som flagnar, lera, olja, formolja och is. Sådant ska borstas eller tvättas bort. Armering som har legat länge och rostat så att tvärsnittet minskat ska bedömas innan den används." },
+      { type: "p", text: "Lätt ytrost (flygrost) är normalt och påverkar inte vidhäftningen till betongen. Det som inte får finnas på armeringen vid gjutning är lös rost, glödskal som flagnar, lera, olja, formolja och is. Sådant ska borstas eller tvättas bort. Armering som har legat länge och rostat så att tvärsnittet minskat ska bedömas innan den används. Hur du bedömer [rostigt armeringsjärn](/blogg/rostigt-armeringsjarn) står i en egen guide." },
 
       { type: "h2", text: "Lyft och transport på bygget" },
       { type: "ul", items: [
@@ -768,6 +769,7 @@ export const guider2: Post[] = [
       "Hur stort täckskikt armeringen behöver beror på miljön betongen står i. Här är exponeringsklasserna och tabellen över minsta täckskikt enligt svensk tillämpning av Eurokod 2.",
     answer: [{ type: "p", text: "Exponeringsklassen beskriver miljön betongen står i – XC för karbonatisering, XD och XS för klorider, XF för frost – och styr hur stort täckskikt armeringen behöver. Vid livslängd L50 är minsta täckskikt till exempel 10 mm i XC1, 20 mm i XC2 och 35 mm i XD3. Till det läggs normalt 10 mm tolerans för utförandet." }],
     date: "2026-10-09",
+    updated: "2026-12-20",
     readingMinutes: 7,
     keywords: [
       "täckskikt exponeringsklass",
@@ -779,7 +781,7 @@ export const guider2: Post[] = [
       "nominellt täckskikt",
     ],
     content: [
-      { type: "p", text: "Täckskiktet ska skydda armeringen mot korrosion under hela konstruktionens livslängd. Hur tjockt det behöver vara beror på miljön – exponeringsklassen – och på hur länge konstruktionen ska hålla. Rätt täckskikt på bygget kräver i sin tur [distanser](/produkter/distanser) med rätt höjd." },
+      { type: "p", text: "Täckskiktet ska skydda armeringen mot korrosion under hela konstruktionens livslängd. Hur tjockt det behöver vara beror på miljön – exponeringsklassen – och på hur länge konstruktionen ska hålla. Rätt täckskikt på bygget kräver i sin tur [distanser](/produkter/distanser) med rätt höjd. Hur korrosionen ser ut när skyddet inte räcker visas i [rostigt armeringsjärn](/blogg/rostigt-armeringsjarn)." },
       { type: "p", text: "Grunderna om täckskikt och distanser finns i [distanser och täckskikt](/blogg/distanser-tackskikt-armering). Här går vi djupare in på exponeringsklasserna och tabellvärdena." },
 
       { type: "h2", text: "Exponeringsklasser" },
@@ -963,6 +965,7 @@ export const guider2: Post[] = [
     excerpt:
       "Raka järn är billigare per kilo än färdigbockade – men kilopriset är bara en del av kostnaden. Så jämför du prefab armering med att kapa och bocka själv på bygget.",
     date: "2026-10-09",
+    updated: "2026-12-20",
     readingMinutes: 6,
     keywords: [
       "prefab armering eller bocka själv",
@@ -973,7 +976,7 @@ export const guider2: Post[] = [
       "prefab armering kostnad",
     ],
     content: [
-      { type: "p", text: "Att köpa raka stänger och kapa och bocka på bygget ser billigt ut på papperet. Men den verkliga kostnaden avgörs av arbetstid, spill och fel. [Prefab armering](/prefab-armering) – klippt, bockad och märkt efter bockningslista – kostar mer per kilo men minskar timmarna på bygget. Så här jämför du." },
+      { type: "p", text: "Att köpa raka stänger och kapa och bocka på bygget ser billigt ut på papperet. Men den verkliga kostnaden avgörs av arbetstid, spill och fel. [Prefab armering](/prefab-armering) – klippt, bockad och märkt efter bockningslista – kostar mer per kilo men minskar timmarna på bygget. Så här jämför du. Hur kapningen görs, med vilka verktyg, står i [kapa armeringsjärn](/blogg/kapa-armeringsjarn)." },
 
       { type: "h2", text: "Kostnadens delar" },
       { type: "table",

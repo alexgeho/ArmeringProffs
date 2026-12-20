@@ -97,6 +97,7 @@ export const guider1: Post[] = [
     excerpt:
       "Najning håller armeringen på plats tills betongen har härdat. Här går vi igenom verktygen, de vanligaste knutarna och hur tätt du behöver naja i plattor, byglar och skarvar.",
     date: "2026-10-09",
+    updated: "2026-12-20",
     readingMinutes: 6,
     keywords: [
       "naja armering",
@@ -108,7 +109,7 @@ export const guider1: Post[] = [
       "binda armeringsjärn",
     ],
     content: [
-      { type: "p", text: "Att naja armering betyder att binda ihop armeringsjärn och nät med tunn ståltråd vid korsningarna. Najningen bär ingen last i den färdiga konstruktionen – den finns för att armeringen ska ligga exakt där ritningen anger medan betongen gjuts, vibreras och härdar. Ett järn som flyttar sig några centimeter kan ge för litet täckskikt eller fel hävarm." },
+      { type: "p", text: "Att naja armering betyder att binda ihop armeringsjärn och nät med tunn ståltråd vid korsningarna. Najningen bär ingen last i den färdiga konstruktionen – den finns för att armeringen ska ligga exakt där ritningen anger medan betongen gjuts, vibreras och härdar. Ett järn som flyttar sig några centimeter kan ge för litet täckskikt eller fel hävarm. Varför man najar i stället för att svetsa förklaras i [svetsa armering](/blogg/svetsa-armering)." },
       { type: "p", text: "Najtråd, najtänger och distanser levererar vi tillsammans med armeringen – se [najtråd och tillbehör](/produkter/najtrad-och-tillbehor)." },
 
       { type: "h2", text: "Verktyg för najning" },
@@ -652,7 +653,7 @@ export const guider1: Post[] = [
     excerpt:
       "På ritningen står B500B, på följesedeln K500C-T. Är det samma stål? Här reder vi ut duktilitetsklasserna A, B och C – och varför klass C alltid får ersätta B.",
     date: "2026-10-09",
-    updated: "2026-11-18",
+    updated: "2026-12-20",
     readingMinutes: 6,
     keywords: [
       "b500b k500c-t skillnad",
@@ -685,7 +686,7 @@ export const guider1: Post[] = [
         "K500B-T / K500C-T – svensk beteckning enligt SS 212540: K = kamstång, 500 = sträckgräns, B/C = duktilitetsklass, T = varmvalsat och värmebehandlat.",
         "Ks 400, Ks 500 – äldre svenska beteckningar som du kan stöta på i gamla ritningar.",
       ] },
-      { type: "p", text: "Mer om stålet, vikter och längder i [armeringsstål – B500B](/blogg/armeringsstal)." },
+      { type: "p", text: "Mer om stålet, vikter och längder i [armeringsstål – B500B](/blogg/armeringsstal). När stålet får svetsas förklaras i [svetsa armering](/blogg/svetsa-armering)." },
 
       { type: "h2", text: "Får K500C-T användas när ritningen säger B500B?" },
       { type: "p", text: "Ja. Klass C uppfyller alla krav för klass B – och mer därtill – så stål i klass C får alltid ersätta klass B med samma sträckgräns. Det omvända gäller inte: står det B500C på ritningen får du inte leverera klass B. Det är därför K500C-T är vanligt i lager i Sverige: det täcker båda behoven. SS 212540 har även klassen AB, mellan A och B." },
@@ -894,7 +895,7 @@ export const guider1: Post[] = [
     excerpt:
       "Fiberbetong blandas med fibrer direkt i betongbilen, nät läggs ut före gjutning. Här jämför vi fiberarmering och armeringsnät – vad de klarar och när vilket passar.",
     date: "2026-10-09",
-    updated: "2026-11-18",
+    updated: "2026-12-20",
     readingMinutes: 6,
     keywords: [
       "fiberarmering",
@@ -905,7 +906,7 @@ export const guider1: Post[] = [
       "plastfiber betong",
     ],
     content: [
-      { type: "p", text: "Fiberarmering betyder att korta fibrer av stål eller plast blandas in i betongen. Fibrerna fördelas i hela volymen och tar upp en del av dragkrafterna när betongen spricker. Armeringsnät, eller [armeringsmatta](/armeringsmatta), är svetsade järn som läggs på ett bestämt ställe i tvärsnittet. Båda används i plattor och golv – men de fungerar olika." },
+      { type: "p", text: "Fiberarmering betyder att korta fibrer av stål eller plast blandas in i betongen. Fibrerna fördelas i hela volymen och tar upp en del av dragkrafterna när betongen spricker. Armeringsnät, eller [armeringsmatta](/armeringsmatta), är svetsade järn som läggs på ett bestämt ställe i tvärsnittet. Båda används i plattor och golv – men de fungerar olika. Fiber och nät i tunna avjämningsskikt behandlas i [armering i flytspackel](/blogg/armering-flytspackel)." },
       { type: "p", text: "Behöver du konventionell armering till plattan levererar vi [armeringsnät](/produkter/armeringsnat) i standard- och specialformat, tillsammans med distanser och kantjärn – eller som [prefabricerad armering](/prefab-armering) färdig att lägga." },
 
       { type: "h2", text: "Typer av fibrer" },
@@ -1069,7 +1070,7 @@ export const guider1: Post[] = [
     excerpt:
       "Rostfri armering används där kloridangrepp eller lång livslängd gör vanligt stål för riskabelt. Här är stålsorterna, när de behövs – och när större täckskikt räcker.",
     date: "2026-10-09",
-    updated: "2026-11-13",
+    updated: "2026-12-20",
     readingMinutes: 6,
     keywords: [
       "rostfri armering",
@@ -1081,7 +1082,7 @@ export const guider1: Post[] = [
     ],
     content: [
       { type: "p", text: "Rostfri armering är armeringsjärn av rostfritt stål – vanliga sorter är 1.4301, 1.4436 och duplexstålen 1.4362 och 1.4462. Den används där klorider från vägsalt eller havsvatten annars bryter ner vanligt armeringsstål: broar, kajer, parkeringsdäck och balkonginfästningar, främst i exponeringsklass XD3 och XS3. Rostfria armeringsjärn kostar flera gånger mer per kilo än kamstål B500B och läggs därför ofta bara i den yttersta armeringen mot den utsatta ytan." },
-      { type: "p", text: "Vanligt armeringsstål skyddas av betongen. Det basiska porvattnet bildar en skyddande hinna på stålet, och så länge täckskiktet är tätt och tillräckligt tjockt rostar inte armeringen. Men klorider från havsvatten och vägsalt kan tränga in och bryta skyddet. Rostfri armering är ett sätt att göra konstruktionen okänslig för det." },
+      { type: "p", text: "Vanligt armeringsstål skyddas av betongen. Det basiska porvattnet bildar en skyddande hinna på stålet, och så länge täckskiktet är tätt och tillräckligt tjockt rostar inte armeringen. Men klorider från havsvatten och vägsalt kan tränga in och bryta skyddet. Rostfri armering är ett sätt att göra konstruktionen okänslig för det. Tecknen på armeringskorrosion beskrivs i [rostigt armeringsjärn](/blogg/rostigt-armeringsjarn)." },
       { type: "p", text: "Står rostfri armering på din ritning [levererar vi den efter behov](/produkter/rostfri-armering) – klippt och bockad och samlevererad med vanligt kamstål B500B." },
 
       { type: "h2", text: "När behövs rostfri armering?" },

@@ -340,7 +340,7 @@ export const armeringTill1: Post[] = [
     excerpt:
       "En källarvägg tar jordtryck från ena sidan och väggens last uppifrån. Här är den typiska armeringen – två lager, anslutningsjärn och hörn – och vad du ska tänka på.",
     date,
-    updated: "2026-11-18",
+    updated: "2026-12-20",
     readingMinutes: 5,
     keywords: [
       "armering källarvägg",
@@ -352,7 +352,7 @@ export const armeringTill1: Post[] = [
     ],
     content: [
       { type: "p", text: "En källarvägg eller grundmur av platsgjuten betong bär huset och håller samtidigt emot jordtrycket utifrån. Den armeras därför tätare än en vanlig innervägg, och i båda sidor. Vi levererar armeringen till källare och grundmurar som en del av [grundarmering](/produkter/grundarmering) – bottenplatta och väggar efter samma ritning." },
-      { type: "p", text: "Skillnaden mot en fristående stödmur är att källarväggen hålls upptill av bjälklaget. Den fungerar alltså som en platta som spänner mellan bottenplatta och bjälklag. En fristående mur beskrivs i [armering till stödmur](/blogg/armera-stodmur)." },
+      { type: "p", text: "Skillnaden mot en fristående stödmur är att källarväggen hålls upptill av bjälklaget. Den fungerar alltså som en platta som spänner mellan bottenplatta och bjälklag. En fristående mur beskrivs i [armering till stödmur](/blogg/armera-stodmur). En källarvägg av block i stället för gjuten betong beskrivs i [armera lecablock](/blogg/armera-lecablock)." },
 
       { type: "h2", text: "Typisk armering i en källarvägg" },
       { type: "table",
@@ -1278,6 +1278,7 @@ export const armeringTill1: Post[] = [
     excerpt:
       "I en platta med golvvärme gör armeringsnätet dubbel nytta – det armerar plattan och håller slingorna på plats. Så här ska nät, slingor och distanser ligga.",
     date,
+    updated: "2026-12-20",
     readingMinutes: 5,
     keywords: [
       "platta med golvvärme armering",
@@ -1288,7 +1289,7 @@ export const armeringTill1: Post[] = [
       "platta på mark golvvärme",
     ],
     content: [
-      { type: "p", text: "De flesta nya plattor på mark får vattenburen golvvärme. Slingorna gjuts in i plattan och fästs vanligen direkt på armeringsnätet. Det betyder att nätets höjd och rutstorlek påverkar både bärförmågan och värmen. Vi levererar nät, kantjärn och byglar till golvvärmeplattor som [grundarmering](/produkter/grundarmering) efter ritning." },
+      { type: "p", text: "De flesta nya plattor på mark får vattenburen golvvärme. Slingorna gjuts in i plattan och fästs vanligen direkt på armeringsnätet. Det betyder att nätets höjd och rutstorlek påverkar både bärförmågan och värmen. Vi levererar nät, kantjärn och byglar till golvvärmeplattor som [grundarmering](/produkter/grundarmering) efter ritning. Ska golvvärmen i stället ligga i ett tunt avjämningsskikt, se [armering i flytspackel](/blogg/armering-flytspackel)." },
 
       { type: "h2", text: "Typisk uppbyggnad" },
       { type: "table",
