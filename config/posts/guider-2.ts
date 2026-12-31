@@ -1198,7 +1198,7 @@ export const guider2: Post[] = [
       "prefab eller platsarmering",
     ],
     content: [
-      { type: "p", text: "Valet står sällan bara mellan nät och järn. Den tredje vägen är [prefab armering](/prefab-armering): byglar, korgar och bockade detaljer som tillverkas i verkstad och levereras klara att montera. Här jämför vi alla tre." },
+      { type: "p", text: "Valet står sällan bara mellan nät och järn. Den tredje vägen är [prefabricerad armering](/prefab-armering): byglar, korgar och bockade detaljer som tillverkas i verkstad och levereras klara att montera. Här jämför vi alla tre." },
       { type: "p", text: "Skillnaden mellan nät och lösa järn i en platta går vi igenom i [armeringsnät eller armeringsjärn](/blogg/armeringsnat-eller-armeringsjarn). Den här guiden lägger till prefab och tittar på hela projektet." },
 
       { type: "h2", text: "De tre lösningarna" },

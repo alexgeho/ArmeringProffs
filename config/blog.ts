@@ -1391,9 +1391,9 @@ const basePosts: Post[] = [
   {
     slug: "bocka-armeringsjarn",
     title: "Bocka armeringsjärn – för hand, med verktyg och rätt bockningsradie",
-    metaTitle: "Bockningsradie armering – tabell Ø6–Ø32",
+    metaTitle: "Bocka armeringsjärn – bockningsradie, tabell Ø6–Ø32",
     metaDescription:
-      "Bockningsradie armering i tabell Ø6–Ø32: dorn 4 × Ø upp till Ø16 och 7 × Ø för grövre enligt Eurokod 2. Plus bockning av armering för hand och klipplängd.",
+      "Bocka och böja armeringsjärn rätt: bockningsradie armering i tabell Ø6–Ø32 – dorn 4 × Ø upp till Ø16, 7 × Ø för grövre (Eurokod 2). Plus klipplängd.",
     excerpt:
       "Armeringsjärn kan bockas för hand med rätt verktyg – men bara med rätt bockningsradie. Här är tabellen över minsta dorndiameter, hur du räknar klipplängd och när det lönar sig att beställa färdigbockat.",
     date: "2026-09-23",
