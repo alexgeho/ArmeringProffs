@@ -11,5 +11,6 @@ import { guider2 } from "./guider-2";
 import { batch202612 } from "./batch-2026-12";
 import { batch20261220 } from "./batch-2026-12-20";
 import { batch20261231 } from "./batch-2026-12-31";
+import { batch20261231d } from "./batch-2026-12-31d";
 
-export const extraPosts: Post[] = [...dimensioner, ...armeringTill1, ...armeringTill2, ...guider1, ...guider2, ...batch202612, ...batch20261220, ...batch20261231];
+export const extraPosts: Post[] = [...dimensioner, ...armeringTill1, ...armeringTill2, ...guider1, ...guider2, ...batch202612, ...batch20261220, ...batch20261231, ...batch20261231d];

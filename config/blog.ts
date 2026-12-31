@@ -55,7 +55,7 @@ const basePosts: Post[] = [
     excerpt:
       "Nät över ytan, kamstål i kanter och under bärande väggar. Riktvärden för dimension, åtgång och placering – och de fel som oftast gör att plattan spricker.",
     date: "2026-08-31",
-    updated: "2026-10-09",
+    updated: "2026-12-31",
     readingMinutes: 8,
     target: { href: "/produkter/grundarmering", label: "Begär offert på grundarmering" },
     category: "armering-till",
@@ -78,7 +78,7 @@ const basePosts: Post[] = [
         "Armeringsnät – huvudarmering över hela plattan, oftast 5150 eller 6150.",
         "Kamstål B500B – längsgående kantjärn, hörnjärn och extra järn under bärande väggar.",
         "Kantbalksbyglar – håller ihop kantjärnen, se [kantbalksbygel](/blogg/kantbalksbygel).",
-        "Distanser – lyfter nät och järn till rätt höjd i betongen.",
+        "[Armeringsdistanser](/produkter/distanser) – lyfter nät och järn till rätt höjd i betongen.",
         "Najtråd – binder skarvar och korsningar så att inget flyttar sig vid gjutning.",
       ] },
 
@@ -158,7 +158,7 @@ const basePosts: Post[] = [
         head: ["Nät", "Tråd / ruta", "Vikt kg/m²", "Area mm²/m", "Vanlig användning"],
         rows: [
           ["5150", "Ø5 / 150 mm", "2,06", "131", "Uterum, förråd, mindre plattor"],
-          ["6150", "Ø6 / 150 mm", "2,96", "189", "Garageplatta, villaplatta på mark"],
+          ["6150", "Ø6 / 150 mm", "2,96", "188", "Garageplatta, villaplatta på mark"],
           ["7150", "Ø7 / 150 mm", "4,03", "257", "Plattor med högre krav på sprickbredd"],
           ["8150", "Ø8 / 150 mm", "5,27", "335", "Verkstads- och lagergolv, uppfarter"],
           ["10150", "Ø10 / 150 mm", "8,23", "524", "Industrigolv, tunga laster"],
@@ -202,7 +202,7 @@ const basePosts: Post[] = [
     excerpt:
       "Ø6 till Ø32 – vilken dimension som används till vad, tvärsnittsarea per järn och hur du tolkar en ritningsbeteckning som Ø12 s200.",
     date: "2026-08-31",
-    updated: "2026-10-09",
+    updated: "2026-12-31",
     readingMinutes: 5,
     target: { href: "/produkter/armeringsjarn", label: "Köp armeringsjärn" },
     category: "dimensioner",
@@ -246,7 +246,7 @@ const basePosts: Post[] = [
           ["Ø16", "1 340", "1 005", "670"],
         ],
       },
-      { type: "p", text: "Tabellen är praktisk när ett järn måste bytas: Ø10 s150 (524 mm²/m) och Ø12 s200 (565 mm²/m) är ungefär likvärdiga. Ett byte ska ändå alltid godkännas av konstruktören." },
+      { type: "p", text: "Tabellen är praktisk när ett järn måste bytas: Ø10 s150 (524 mm²/m) och Ø12 s200 (565 mm²/m) är ungefär likvärdiga. Ett byte ska ändå alltid godkännas av konstruktören. Alla dimensioner Ø6–Ø32 vid c/c 100–300 och för 2–10 järn finns i [tabellen över armeringsarea](/blogg/armeringsarea-tabell)." },
 
       { type: "h2", text: "Kamstål eller nät?" },
       { type: "p", text: "I en platta på mark kombineras de: nät över ytan, kamstål i kantbalk, hörn och under bärande väggar. Jämförelsen finns i [armeringsnät eller armeringsjärn](/blogg/armeringsnat-eller-armeringsjarn)." },
@@ -407,7 +407,7 @@ const basePosts: Post[] = [
       "Riktvärden för täckskikt mot cellplast, mark och jord, vilken distans som passar vilket underlag och hur tätt de ska sitta.",
     answer: [{ type: "p", text: "Täckskiktet för en platta på mark är ca 25–35 mm mot cellplast eller form, minst 40 mm mot avjämnad mark och minst 75 mm när betongen gjuts direkt mot jord. På cellplast används plaststolar med bred fot, mot mark och makadam betongdistanser – minst en distans per m² under nät. Ritningens nominella täckskikt gäller." }],
     date: "2026-08-31",
-    updated: "2026-10-09",
+    updated: "2026-12-31",
     readingMinutes: 4,
     target: { href: "/produkter/distanser", label: "Beställ distanser" },
     keywords: [
@@ -461,7 +461,7 @@ const basePosts: Post[] = [
       ] },
 
       { type: "h2", text: "Beställ distanser med armeringen" },
-      { type: "p", text: "Säg vad du gjuter mot och vilket täckskikt ritningen anger, så räknar vi rätt höjd och antal [distanser](/produkter/distanser) och skickar dem i samma leverans som nät och järn. [Begär offert](/offert). Helheten finns i [armering till betongplatta](/blogg/armering-till-betongplatta)." },
+      { type: "p", text: "Säg vad du gjuter mot och vilket täckskikt ritningen anger, så räknar vi rätt höjd och antal [armeringsdistanser](/produkter/distanser) och skickar dem i samma leverans som nät och järn. [Begär offert](/offert). Helheten finns i [armering till betongplatta](/blogg/armering-till-betongplatta)." },
       { type: "p", text: "Vi skickar distanser och armering ända upp till [Umeå](/armering/umea) och [Sundsvall](/armering/sundsvall) – hela Sverige, även norrut." },
     ],
     faqs: [
@@ -735,7 +735,7 @@ const basePosts: Post[] = [
     excerpt:
       "Nät 6150 över ytan, kamstål i kantbalken och extra järn vid porten. Dimensioner, åtgång för en platta på 6 × 6 m och det som skiljer garaget från en vanlig platta.",
     date: "2026-09-05",
-    updated: "2026-10-09",
+    updated: "2026-12-31",
     readingMinutes: 5,
     target: { href: "/produkter/grundarmering", label: "Begär offert på grundarmering" },
     category: "armering-till",
@@ -780,7 +780,7 @@ const basePosts: Post[] = [
       ] },
 
       { type: "h2", text: "Få grundarmeringen till garaget färdig" },
-      { type: "p", text: "Skicka ritningen eller plattans mått så tar vi fram [grundarmering](/produkter/grundarmering) till garaget: [nät](/produkter/armeringsnat), kantjärn och [bockade byglar](/produkter/klippt-och-bockad) med distanser – märkt per position, med frakt efter mängd och ort. [Begär offert](/offert). Grunderna finns i [armering till betongplatta](/blogg/armering-till-betongplatta)." },
+      { type: "p", text: "Skicka ritningen eller plattans mått så tar vi fram [grundarmering](/produkter/grundarmering) till garaget: [nät](/produkter/armeringsnat), kantjärn och [bockade byglar](/produkter/klippt-och-bockad) med [armeringsdistanser](/produkter/distanser) – märkt per position, med frakt efter mängd och ort. [Begär offert](/offert). Grunderna finns i [armering till betongplatta](/blogg/armering-till-betongplatta)." },
       { type: "p", text: "Vi levererar armering till garageplattor i bland annat [Helsingborg](/armering/helsingborg) och [Linköping](/armering/linkoping)." },
     ],
     faqs: [
@@ -1026,7 +1026,7 @@ const basePosts: Post[] = [
       },
 
       { type: "h2", text: "Kan jag ersätta nät med lösa järn?" },
-      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 189 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningarna, vilket tar betydligt längre tid än att rulla ut ett nät." },
+      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 188 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningarna, vilket tar betydligt längre tid än att rulla ut ett nät." },
       { type: "p", text: "Omvänt kan du sällan ersätta kantbalkens kamstål med nät. Kantbalken behöver grövre järn som går obrutna runt plattan." },
 
       { type: "h2", text: "Typisk kombination i en platta på mark" },

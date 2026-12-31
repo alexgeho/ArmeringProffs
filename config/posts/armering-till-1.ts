@@ -444,7 +444,7 @@ export const armeringTill1: Post[] = [
     excerpt:
       "En platsgjuten betongvägg armeras både för last och för att begränsa sprickor. Här är de typiska lösningarna – och vad som händer vid hörn och öppningar.",
     date,
-    updated: "2026-11-18",
+    updated: "2026-12-31",
     readingMinutes: 5,
     keywords: [
       "armera betongvägg",
@@ -501,6 +501,7 @@ export const armeringTill1: Post[] = [
         "Lägg in öppningsarmering, diagonaljärn och U-byglar.",
         "Kontrollera mot ritningen och stäng formen.",
       ] },
+      { type: "p", text: "Vill du inte göra armeringsarbetet själv lägger vi armeringen åt dig efter ritningen – se [armeringsarbete på plats](/tjanster/armeringsmontage)." },
 
       { type: "h2", text: "Beräkning och utförande" },
       { type: "p", text: "Väggens armering beräknas enligt Eurokod 2 utifrån laster, höjd, exponering och sprickkrav. Utförandet följer SS-EN 13670. Värdena ovan är exempel – ritningen gäller." },
@@ -538,7 +539,7 @@ export const armeringTill1: Post[] = [
     excerpt:
       "Ett bjälklag spänner fritt mellan stöd och armeras därför annorlunda än en platta på mark. Här är principen – underkant i fält, överkant över stöd – med typiska dimensioner.",
     date,
-    updated: "2026-11-18",
+    updated: "2026-12-31",
     readingMinutes: 5,
     keywords: [
       "armering bjälklag",
@@ -571,7 +572,7 @@ export const armeringTill1: Post[] = [
       { type: "figure", illustration: "rebar-cage", caption: "Balkar under bjälklaget armeras med korgar av längsjärn och byglar." },
 
       { type: "h2", text: "Hur långt ut går överkantsarmeringen?" },
-      { type: "p", text: "Överkantsjärnen över ett mellanstöd ska täcka området där böjningen är negativ, plus förankringslängd. I kontinuerliga bjälklag hamnar det ofta i storleksordningen en fjärdedel till en tredjedel av spännvidden ut i fältet på var sida. Ritningen anger exakta längder – kapas järnen kortare uppstår sprickor i överkant en bit från stödet." },
+      { type: "p", text: "Överkantsjärnen över ett mellanstöd ska täcka området där böjningen är negativ, plus förankringslängd. I kontinuerliga bjälklag hamnar det ofta i storleksordningen en fjärdedel till en tredjedel av spännvidden ut i fältet på var sida. Ritningen anger exakta längder – kapas järnen kortare uppstår sprickor i överkant en bit från stödet. Var ÖK behövs och hur den hålls på höjd beskrivs i [överkantsarmering](/blogg/overkantsarmering)." },
 
       { type: "h2", text: "Räkneexempel: underkant i ett fält 6 × 8 m" },
       { type: "p", text: "Med Ø10 c/c 150 i båda riktningarna blir det 54 järn à 6 m och 41 järn à 8 m – cirka 650 m eller drygt 400 kg (Ø10 väger 0,617 kg/m). Till det kommer överkant över stöd, kantbyglar och skarvar." },
@@ -583,7 +584,7 @@ export const armeringTill1: Post[] = [
       { type: "p", text: "Ett bjälklag har ofta schakt för ventilation, trapphål och genomföringar för rör. Varje håltagning bryter armeringen, och den avskurna armeringen ska ersättas med avväxlingsjärn längs hålets kanter och diagonaljärn i hörnen, se [armering runt öppningar](/blogg/armering-runt-oppningar-och-horn). Stora öppningar som trapphål kan kräva egna balkar. Planera håltagningar med konstruktören innan armeringen beställs." },
       { type: "h2", text: "Ordning i lagren" },
       { type: "p", text: "I ett bjälklag som spänner i två riktningar ligger underkantens två lager korsvis. Vilken riktning som ligger nederst – och därmed har störst inre hävarm – står på ritningen och följer normalt den kortaste spännvidden. Samma gäller i överkant. Fel ordning minskar bärförmågan, så märkning per position är viktig." },
-      { type: "p", text: "Överkantsarmeringen ska hållas på rätt höjd av armeringsstolar eller bockar som klarar gångtrafik under gjutningen. Trampas den ned förlorar bjälklaget kapacitet över stöden." },
+      { type: "p", text: "Överkantsarmeringen ska hållas på rätt höjd av [överkantsstöd](/produkter/distanser) – armeringsstolar eller bockar som klarar gångtrafik under gjutningen. Trampas den ned förlorar bjälklaget kapacitet över stöden." },
       { type: "h2", text: "Montage steg för steg" },
       { type: "ol", items: [
         "Bygg form och stämp, eller lägg plattbärlagen.",

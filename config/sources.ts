@@ -34,6 +34,8 @@ export const PAGE_SOURCE: Record<string, SourceId> = {
   "/blogg/eurokod-2-armering/": "eurokoder",
   "/blogg/armerad-betong/": "armeradBetong",
   "/blogg/skjuvarmering/": "eurokoder",
+  "/blogg/armeringsarea-tabell/": "eurokoder",
+  "/blogg/overkantsarmering/": "eurokoder",
   "/blogg/armera-lecablock/": "eurokoder",
   "/blogg/svetsa-armering/": "kamstal",
   "/blogg/rostigt-armeringsjarn/": "armeradBetong",

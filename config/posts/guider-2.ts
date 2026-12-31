@@ -183,7 +183,7 @@ export const guider2: Post[] = [
     excerpt:
       "Armering som ligger i lera, blandas ihop eller skadas vid lyft kostar tid och pengar. Så lagrar och hanterar du armeringen från leverans till montage.",
     date: "2026-10-09",
-    updated: "2026-12-20",
+    updated: "2026-12-31",
     readingMinutes: 5,
     keywords: [
       "lagring armering",
@@ -240,7 +240,7 @@ export const guider2: Post[] = [
       { type: "p", text: "Ju tidigare en avvikelse upptäcks, desto enklare är den att rätta innan montaget börjar." },
 
       { type: "h2", text: "Hantering vid montage" },
-      { type: "p", text: "Plocka armeringen i den ordning den ska läggas. Börja med distanser och de järn som ligger lägst, till exempel kantbalkens byglar och underkantsarmering. Ta bort etiketten först när järnet är på plats. Restbitar och överblivna järn samlas i en skrotcontainer – låt dem inte ligga kvar i formen där de kan gjutas in av misstag." },
+      { type: "p", text: "Plocka armeringen i den ordning den ska läggas. Börja med distanser och de järn som ligger lägst, till exempel kantbalkens byglar och underkantsarmering. Ta bort etiketten först när järnet är på plats. Vill du ha [monterad armering](/tjanster/armeringsmontage) kan vi lägga och naja den åt dig. Restbitar och överblivna järn samlas i en skrotcontainer – låt dem inte ligga kvar i formen där de kan gjutas in av misstag." },
 
       { type: "h2", text: "Säkerhet runt armering" },
       { type: "p", text: "Utstickande järnändar är en vanlig orsak till skador. Skydda ändarna med skyddshattar eller böj in dem där ritningen tillåter. Bär skyddshandskar, skyddsskor och skyddsglasögon vid kapning och najning. Gå inte på armeringsnät utan att se var du sätter fötterna – det är lätt att snubbla." },

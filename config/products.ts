@@ -319,7 +319,7 @@ const baseProducts: Product[] = [
           head: ["Nät", "Tråd / ruta", "Area mm²/m", "Vikt kg/m²", "Vanlig användning"],
           rows: [
             ["5150", "Ø5 / 150 mm", "131", "2,06", "Uterum, förråd, mindre plattor"],
-            ["6150", "Ø6 / 150 mm", "189", "2,96", "Garageplatta, villaplatta på mark"],
+            ["6150", "Ø6 / 150 mm", "188", "2,96", "Garageplatta, villaplatta på mark"],
             ["7150", "Ø7 / 150 mm", "257", "4,03", "Plattor med högre krav på sprickbredd"],
             ["8150", "Ø8 / 150 mm", "335", "5,27", "Verkstads- och lagergolv, uppfarter"],
           ],
