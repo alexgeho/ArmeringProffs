@@ -130,6 +130,9 @@ const formPosts = new Set([
   // SEO-våg 31.12.2026: nya guider får formuläret nära svaret.
   "galvaniserat-armeringsnat",
   "finmaskigt-armeringsnat",
+  // SEO-våg 31.12 (d): referenssidor nära ritningen – formulär i mitten.
+  "armeringsarea-tabell",
+  "overkantsarmering",
 ]);
 
 /** Formulärkort i artikel: samma kort som på produktsidorna (rubrik + underrubrik + fält). */
@@ -204,7 +207,7 @@ export default async function PostPage({
             <time dateTime={p.date}>{formatDate(p.date)}</time>
             <span className="flex items-center gap-1"><IconClock className="h-4 w-4" /> {p.readingMinutes} min läsning</span>
           </div>
-          <h1 className="type-h1 mt-3 text-ink">{p.title}</h1>
+          <h1 className="type-h1 mt-3 text-ink break-words">{p.title}</h1>
           <p className="mt-4 text-xl leading-relaxed text-ink-soft">{p.excerpt}</p>
           {p.answer && <div className="prose-body mt-6">{p.answer.map((b, i) => renderBlock(b, i))}</div>}
           {bild && (

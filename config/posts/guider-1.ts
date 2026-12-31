@@ -272,6 +272,7 @@ export const guider1: Post[] = [
     excerpt:
       "En armeringsritning är kompakt – en rad som ”12 Ø12 s200 uk” säger allt om en hel armeringsgrupp. Här lär du dig läsa beteckningarna och hitta det som behövs för att beställa.",
     date: "2026-10-09",
+    updated: "2026-12-31",
     readingMinutes: 7,
     keywords: [
       "läsa armeringsritning",
@@ -312,7 +313,7 @@ export const guider1: Post[] = [
       ], caption: "Beteckningarna kan variera mellan konstruktörer – läs alltid ritningens egna noter och teckenförklaring." },
 
       { type: "h2", text: "Exempel – så tolkar du en rad" },
-      { type: "p", text: "Beteckningen ”12 Ø12 s200 uk, pos 4” betyder: tolv järn med diametern 12 mm, lagda med 200 mm centrumavstånd i plattans underkant, och de finns som position 4 i förteckningen med form och längd. Står det ”Ø10 s150 ök+uk” ska samma armering finnas i både över- och underkant. Står det ”2 lager” eller ”korsande” ligger järnen i två riktningar." },
+      { type: "p", text: "Beteckningen ”12 Ø12 s200 uk, pos 4” betyder: tolv järn med diametern 12 mm, lagda med 200 mm centrumavstånd i plattans underkant, och de finns som position 4 i förteckningen med form och längd. Står det ”Ø10 s150 ök+uk” ska samma armering finnas i både över- och underkant. Var ÖK behövs och hur den hålls på höjd står i [överkantsarmering](/blogg/overkantsarmering). Står det ”2 lager” eller ”korsande” ligger järnen i två riktningar." },
       { type: "p", text: "Vid nät står ofta nätbeteckningen direkt, till exempel ”nät 8150” eller ”8x150” – tråd Ø8 med 150 mm maska. Där måste du också läsa ut överlapp och om nätet ska ligga i ett eller två lager." },
 
       { type: "h2", text: "Tre saker som ofta missas" },

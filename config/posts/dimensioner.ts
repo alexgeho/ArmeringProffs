@@ -97,6 +97,7 @@ const jarn: Post[] = [
     excerpt:
       "Ø8 är arbetshästen för byglar och lätt armering i villabyggen. Här är vikten, arean per meter vid olika centrumavstånd och vad dimensionen används till.",
     date,
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "armeringsjärn 8 mm",
@@ -139,7 +140,7 @@ const jarn: Post[] = [
         ["150 mm", "335 mm²/m", "6,7", "ca 2,6 kg"],
         ["200 mm", "252 mm²/m", "5", "ca 2,0 kg"],
         ["300 mm", "168 mm²/m", "3,3", "ca 1,3 kg"],
-      ], caption: "*En riktning, ett lager. Ø8 s150 i båda riktningarna ger samma area som nät 8150." },
+      ], caption: "*En riktning, ett lager. Ø8 s150 i båda riktningarna ger samma area som nät 8150. Alla dimensioner och avstånd: [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
 
       { type: "h2", text: "Byglar och krokar i Ø8" },
       { type: "p", text: "Bockas Ø8 runt en 32 mm dorn blir innerradien 16 mm. En 135°-krok ska ha en rak ände på minst 50 mm (5 × Ø = 40 mm, men 50 mm är golvet). En 90°-bock på en bygel behöver minst 80 mm. Hur byglarna formas och mäts går vi igenom i [armeringsbyglar](/blogg/armeringsbyglar)." },
@@ -181,6 +182,7 @@ const jarn: Post[] = [
     excerpt:
       "Ø10 är vanlig i plattor, väggar och lätta kantbalkar. Här är vikten, arean vid olika centrumavstånd, bockningsregler och när Ø10 är rätt val.",
     date,
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "armeringsjärn 10 mm",
@@ -219,9 +221,9 @@ const jarn: Post[] = [
       { type: "table", head: ["Ø10 c/c", "Area per meter", "Stänger per meter", "Vikt per m²*"], rows: [
         ["100 mm", "785 mm²/m", "10", "ca 6,2 kg"],
         ["150 mm", "524 mm²/m", "6,7", "ca 4,1 kg"],
-        ["200 mm", "392 mm²/m", "5", "ca 3,1 kg"],
+        ["200 mm", "393 mm²/m", "5", "ca 3,1 kg"],
         ["300 mm", "262 mm²/m", "3,3", "ca 2,1 kg"],
-      ], caption: "*En riktning, ett lager. Ø10 s150 i båda riktningarna motsvarar nät 10150." },
+      ], caption: "*En riktning, ett lager. Ø10 s150 i båda riktningarna motsvarar nät 10150. Alla dimensioner och avstånd: [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
       { type: "p", text: "Ø10 s200 ger ungefär samma area som Ø8 s125. Grövre järn med större avstånd ger färre stänger att lägga och binda, men kräver längre skarvar." },
 
       { type: "h2", text: "Bockning och krokar" },
@@ -246,7 +248,7 @@ const jarn: Post[] = [
     ],
     faqs: [
       { q: "Hur mycket väger armeringsjärn 10 mm?", a: "0,617 kg per meter. En 12-metersstång väger cirka 7,4 kg och en 6-metersstång cirka 3,7 kg." },
-      { q: "Hur mycket area ger Ø10 s150?", a: "Cirka 524 mm² per meter bredd. Ø10 s200 ger 392 mm²/m." },
+      { q: "Hur mycket area ger Ø10 s150?", a: "Cirka 524 mm² per meter bredd. Ø10 s200 ger 393 mm²/m." },
       { q: "Hur lång förankring behöver Ø10?", a: "Grundvärdet för fullt utnyttjat järn är cirka 360–580 mm beroende på betongklass och vidhäftning. Konstruktören anger den slutliga längden." },
       { q: "Kan man bocka 10 mm armering för hand?", a: "Ja, med en handbockare och rätt dorn (40 mm). För serier av byglar och kantjärn är maskinbockat snabbare och jämnare." },
     ],
@@ -263,6 +265,7 @@ const jarn: Post[] = [
     excerpt:
       "Ø12 är den dimension som oftast ritas in i kantbalkar och under bärande väggar i villagrunder. Här är data, area för olika antal järn och vad du ska tänka på.",
     date,
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "armeringsjärn ø12",
@@ -306,7 +309,7 @@ const jarn: Post[] = [
         ["4", "452 mm²", "3,55 kg"],
         ["5", "565 mm²", "4,44 kg"],
         ["6", "678 mm²", "5,33 kg"],
-      ], caption: "Skarvar och hörnjärn tillkommer. Antal och placering står på ritningen." },
+      ], caption: "Skarvar och hörnjärn tillkommer. Antal och placering står på ritningen. Area för 2–10 järn i alla dimensioner: [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
       { type: "h3", text: "Räkneexempel: villagrund 9 × 15 m" },
       { type: "ol", items: [
         "Omkrets: 2 × (9 + 15) = 48 m.",
@@ -357,7 +360,7 @@ const jarn: Post[] = [
     excerpt:
       "Ø16 är steget från villabygge till bärande konstruktioner: bjälklag, balkar, källarväggar och fundament. Här är data, area per meter och bockningsreglerna.",
     date,
-    updated: "2026-11-18",
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "armeringsjärn 16 mm",
@@ -398,7 +401,7 @@ const jarn: Post[] = [
         ["150 mm", "1 340 mm²/m", "ca 10,5 kg"],
         ["200 mm", "1 005 mm²/m", "ca 7,9 kg"],
         ["300 mm", "670 mm²/m", "ca 5,3 kg"],
-      ], caption: "*En riktning, ett lager." },
+      ], caption: "*En riktning, ett lager. Alla dimensioner och avstånd: [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
       { type: "p", text: "Ø16 s200 ger nästan dubbelt så mycket area som Ø12 s200 (565 mm²/m). Arean växer med diametern i kvadrat – ett steg upp i dimension ger mycket mer stål." },
       { type: "p", text: "I källarväggar och stödmurar läggs Ø16 ofta vertikalt i den dragna sidan, med klenare järn horisontellt." },
 
@@ -527,6 +530,7 @@ const jarn: Post[] = [
     excerpt:
       "Ø25 är en dimension för tunga konstruktioner: fundament, pålplintar och kraftiga balkar. Här är data, area, förankring och vad grova järn kräver av byglarna.",
     date,
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "armeringsjärn 25 mm",
@@ -568,7 +572,7 @@ const jarn: Post[] = [
         ["4 Ø12", "452 mm²", "3,55 kg"],
         ["4 Ø25", "1 963 mm²", "15,4 kg"],
         ["6 Ø25", "2 945 mm²", "23,1 kg"],
-      ], caption: "Grova järn ger mycket area på liten plats men kräver längre förankring." },
+      ], caption: "Grova järn ger mycket area på liten plats men kräver längre förankring. Alla dimensioner och avstånd: [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
 
       { type: "h2", text: "Förankring – långa längder" },
       { type: "table", head: ["Förutsättning", "Grundförankring", "Ø25"], rows: [
