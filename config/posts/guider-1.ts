@@ -848,7 +848,7 @@ export const guider1: Post[] = [
       { type: "p", text: "För sprickfördelning är det inte bara mängden stål som räknas. Tunnare järn med litet avstånd ger fler och finare sprickor än grova järn långt isär – även med ungefär samma stålarea. Det är därför nät med 150 mm maska är så vanligt i golv." },
       { type: "table", head: ["Armering", "Stålarea per meter", "Kommentar"], rows: [
         ["Nät 5x150 (Ø5 s150)", "≈ 131 mm²/m", "Lätt sprickarmering, tunna plattor"],
-        ["Nät 6x150 (Ø6 s150)", "≈ 189 mm²/m", "Vanligt i garage- och villagolv"],
+        ["Nät 6x150 (Ø6 s150)", "≈ 188 mm²/m", "Vanligt i garage- och villagolv"],
         ["Nät 8x150 (Ø8 s150)", "≈ 335 mm²/m", "Plattor på mark, kraftigare krav"],
         ["Ø8 s150 lösa järn", "≈ 335 mm²/m", "Samma area som 8x150"],
         ["Ø12 s300 lösa järn", "≈ 377 mm²/m", "Mer stål men sämre sprickfördelning"],

@@ -158,7 +158,7 @@ const basePosts: Post[] = [
         head: ["Nät", "Tråd / ruta", "Vikt kg/m²", "Area mm²/m", "Vanlig användning"],
         rows: [
           ["5150", "Ø5 / 150 mm", "2,06", "131", "Uterum, förråd, mindre plattor"],
-          ["6150", "Ø6 / 150 mm", "2,96", "189", "Garageplatta, villaplatta på mark"],
+          ["6150", "Ø6 / 150 mm", "2,96", "188", "Garageplatta, villaplatta på mark"],
           ["7150", "Ø7 / 150 mm", "4,03", "257", "Plattor med högre krav på sprickbredd"],
           ["8150", "Ø8 / 150 mm", "5,27", "335", "Verkstads- och lagergolv, uppfarter"],
           ["10150", "Ø10 / 150 mm", "8,23", "524", "Industrigolv, tunga laster"],
@@ -246,7 +246,7 @@ const basePosts: Post[] = [
           ["Ø16", "1 340", "1 005", "670"],
         ],
       },
-      { type: "p", text: "Tabellen är praktisk när ett järn måste bytas: Ø10 s150 (524 mm²/m) och Ø12 s200 (565 mm²/m) är ungefär likvärdiga. Ett byte ska ändå alltid godkännas av konstruktören. Alla dimensioner Ø6–Ø32 vid c/c 100–300 och för 2–10 järn finns i [armeringsarea tabell](/blogg/armeringsarea-tabell)." },
+      { type: "p", text: "Tabellen är praktisk när ett järn måste bytas: Ø10 s150 (524 mm²/m) och Ø12 s200 (565 mm²/m) är ungefär likvärdiga. Ett byte ska ändå alltid godkännas av konstruktören. Alla dimensioner Ø6–Ø32 vid c/c 100–300 och för 2–10 järn finns i [tabellen över armeringsarea](/blogg/armeringsarea-tabell)." },
 
       { type: "h2", text: "Kamstål eller nät?" },
       { type: "p", text: "I en platta på mark kombineras de: nät över ytan, kamstål i kantbalk, hörn och under bärande väggar. Jämförelsen finns i [armeringsnät eller armeringsjärn](/blogg/armeringsnat-eller-armeringsjarn)." },
@@ -1026,7 +1026,7 @@ const basePosts: Post[] = [
       },
 
       { type: "h2", text: "Kan jag ersätta nät med lösa järn?" },
-      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 189 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningarna, vilket tar betydligt längre tid än att rulla ut ett nät." },
+      { type: "p", text: "Ja, om stålarean blir minst lika stor och konstruktören godkänner det. Nät 6150 har 188 mm² per meter i varje riktning. Samma area ger Ø8 s250 (201 mm²/m) – men då ska varje järn läggas och bindas i båda riktningarna, vilket tar betydligt längre tid än att rulla ut ett nät." },
       { type: "p", text: "Omvänt kan du sällan ersätta kantbalkens kamstål med nät. Kantbalken behöver grövre järn som går obrutna runt plattan." },
 
       { type: "h2", text: "Typisk kombination i en platta på mark" },

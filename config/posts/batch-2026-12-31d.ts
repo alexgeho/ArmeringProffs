@@ -78,7 +78,7 @@ export const batch20261231d: Post[] = [
         ],
       },
       { type: "p", text: "Tabellen visar också vilka kombinationer som ger ungefär samma area. Ø10 s150 (524 mm²/m) och Ø12 s200 (565 mm²/m) ligger nära varandra, liksom Ø8 s100 (503 mm²/m). Står det ”ök+uk” på ritningen gäller arean för varje lager för sig – överkant och underkant ska var för sig ha den area som anges." },
-      { type: "p", text: "Avståndet får inte väljas fritt. Eurokod 2 (SS-EN 1992-1-1, avsnitt 9.3.1.1) rekommenderar i plattor högst 3h och 400 mm för huvudarmeringen och 3,5h och 450 mm för fördelningsarmeringen, där h är plattans tjocklek. Vid koncentrerade laster och där momentet är störst är gränserna snävare: 2h och 250 mm för huvudarmeringen." },
+      { type: "p", text: "Avståndet får inte väljas fritt. Eurokod 2 (SS-EN 1992-1-1, avsnitt 9.3.1.1) rekommenderar i plattor ett största centrumavstånd på 3h, dock högst 400 mm, för huvudarmeringen och 3,5h, dock högst 450 mm, för fördelningsarmeringen, där h är plattans tjocklek. Vid koncentrerade laster och där momentet är störst är gränserna snävare: 2h, dock högst 250 mm, för huvudarmeringen." },
       { type: "photo", src: "/images/foto/armeringsspecifikation.webp", alt: "Armeringsritningar och linjal på ett arbetsbord", caption: "Ritningen anger dimension och centrumavstånd – arean per meter räknas ur dem." },
 
       { type: "h2", text: "Tabell 3: area för antal järn – balkar och kantbalkar", id: "area-antal-jarn" },
@@ -97,7 +97,7 @@ export const batch20261231d: Post[] = [
         ],
       },
       { type: "p", text: "I balkar och kantbalkar anges armeringen som antal järn, till exempel ”3 Ø16 uk”, vilket ger 603 mm². Behövs 900 mm² kan det lösas med 3 Ø20 (942 mm²), 5 Ø16 (1 005 mm²) eller 8 Ø12 (905 mm²). Färre grova järn är snabbare att montera, men kräver längre förankring och skarvar." },
-      { type: "p", text: "Järnen måste också få plats. Eurokod 2 (avsnitt 8.2) rekommenderar ett fritt avstånd mellan parallella järn på minst den största av järnets diameter, ballastens största kornstorlek plus 5 mm och 20 mm. Åtta Ø12 i ett lager kräver alltså en bred balk – annars läggs de i två lager, och då minskar den effektiva höjden." },
+      { type: "p", text: "Järnen måste också få plats. Eurokod 2 (avsnitt 8.2) rekommenderar ett fritt avstånd mellan parallella järn som är minst det största av tre värden: järnets diameter, ballastens största kornstorlek plus 5 mm och 20 mm. Åtta Ø12 i ett lager kräver alltså en bred balk – annars läggs de i två lager, och då minskar den effektiva höjden." },
       { type: "photo", src: "/images/foto/armering-till-balk.webp", alt: "Armerad balk med längsjärn och byglar i formen på en byggarbetsplats", caption: "I balkar summeras arean av längsjärnen i varje lager." },
 
       { type: "h2", text: "Armeringsnät – area per meter", id: "armeringsnat-area" },
@@ -116,7 +116,7 @@ export const batch20261231d: Post[] = [
       { type: "photo", src: "/images/foto/armeringsnat-storlekar-och-matt.webp", alt: "Staplade ark av svetsat armeringsnät med 150 mm ruta", caption: "Nätets area per meter beror på tråddiametern och rutan." },
 
       { type: "h2", text: "Räkneexempel: från erforderlig area till järn", id: "rakneexempel" },
-      { type: "p", text: "Ett förenklat exempel för att visa arbetsgången – inte för dimensionering. En 250 mm tjock platta med effektiv höjd d = 200 mm i betong C30/37 ska ha minst minimiarmering. Eurokod 2 (avsnitt 9.2.1.1, som gäller även plattor) anger As,min = 0,26 · fctm / fyk · b · d, men minst 0,0013 · b · d. Med fctm = 2,9 MPa och fyk = 500 MPa blir det 0,26 × 2,9 / 500 × 1 000 × 200 ≈ 302 mm²/m." },
+      { type: "p", text: "Ett förenklat exempel för att visa arbetsgången – inte för dimensionering. En 250 mm tjock platta med effektiv höjd d = 200 mm i betong C30/37 ska ha minst minimiarmering. Eurokod 2 (avsnitt 9.2.1.1, som även gäller plattor enligt 9.3.1.1) rekommenderar As,min = 0,26 · fctm / fyk · b · d, men minst 0,0013 · b · d. Med fctm = 2,9 MPa för C30/37 och fyk = 500 MPa för B500B blir det 0,26 × 2,9 / 500 × 1 000 × 200 ≈ 302 mm²/m. Det är mer än 0,0013 × 1 000 × 200 = 260 mm²/m, så 302 mm²/m gäller." },
       { type: "ol", items: [
         "Ta den erforderliga arean från beräkningen eller ritningen – här 302 mm²/m.",
         "Leta i tabell 2 efter kombinationer som ger minst så mycket: Ø8 s150 (335), Ø10 s250 (314) eller Ø12 s300 (377).",
@@ -190,7 +190,7 @@ export const batch20261231d: Post[] = [
 
       { type: "h2", text: "ÖK och UK på ritningen", id: "ok-uk-pa-ritningen" },
       { type: "p", text: "”Ø10 s150 ök” betyder Ø10 med 150 mm centrumavstånd i överkant. ”uk” är underkant, och ”ök+uk” betyder samma armering i båda. I bjälklag och tjocka plattor ritas överkant och underkant ofta på separata planer, så att det tydligt syns var ÖK börjar och slutar." },
-      { type: "p", text: "Ø10 s150 ger 524 mm² per meter – areor för alla dimensioner och avstånd finns i [armeringsarea tabell](/blogg/armeringsarea-tabell). Övriga beteckningar på ritningen, som pos och c/c, går vi igenom i [ÖK/UK på ritningen](/blogg/lasa-armeringsritning)." },
+      { type: "p", text: "Ø10 s150 ger 524 mm² per meter – areor för alla dimensioner och avstånd finns i [tabellen över armeringsarea](/blogg/armeringsarea-tabell). Övriga beteckningar på ritningen, som pos och c/c, går vi igenom i [läsa armeringsritning](/blogg/lasa-armeringsritning)." },
       { type: "photo", src: "/images/foto/lasa-armeringsritning.webp", alt: "Armeringsritningar med planer och sektioner på ett skrivbord", caption: "Överkant och underkant ritas ofta på separata planer." },
 
       { type: "h2", text: "Var behövs överkantsarmering?", id: "var-behovs-ok" },
@@ -210,7 +210,7 @@ export const batch20261231d: Post[] = [
       { type: "photo", src: "/images/foto/armering-platta-pa-palar.webp", alt: "Platta på pålar med armering och uppstickande järn över pålhuvudena", caption: "Över pålar och stöd får plattan drag i överkant – där ligger ÖK." },
 
       { type: "h2", text: "Hur långt ut ska ÖK gå?", id: "langd" },
-      { type: "p", text: "Överkantsjärnen ska täcka hela området där momentet är negativt och dessutom förankras bortom det. I plattor förskjuts dragkraftskurvan med den effektiva höjden d enligt Eurokod 2, vilket gör järnen något längre än själva momentkurvan. I kontinuerliga bjälklag hamnar ÖK ofta en fjärdedel till en tredjedel av spännvidden ut i fältet på var sida – men ritningen anger längden." },
+      { type: "p", text: "Överkantsjärnen ska täcka hela området där momentet är negativt och dessutom förankras bortom det. I plattor förskjuts dragkraftskurvan med den effektiva höjden d (Eurokod 2, avsnitt 9.3.1.1: a_l = d), vilket gör järnen något längre än själva momentkurvan. I kontinuerliga bjälklag hamnar ÖK ofta en fjärdedel till en tredjedel av spännvidden ut i fältet på var sida – men ritningen anger längden." },
       { type: "p", text: "Kapas järnen kortare än ritningen uppstår sprickor i överkant en bit från stödet, just där ÖK tar slut. Därför märks ÖK-positionerna med längd i specifikationen och kontrolleras före gjutning. Hur förankringslängden räknas står i [förankringslängd armering](/blogg/forankringslangd-armering)." },
       { type: "photo", src: "/images/foto/armering-bjalklag.webp", alt: "Armering till bjälklag med nät och uppstickande järn på en byggarbetsplats", caption: "ÖK-järnens längd över stöden står på ritningen och i specifikationen." },
 

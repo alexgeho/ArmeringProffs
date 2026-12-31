@@ -747,7 +747,7 @@ const nat: Post[] = [
       { type: "h2", text: "5150 jämfört med 6150" },
       { type: "table", head: ["Nät", "Area per meter", "Vikt per m²"], rows: [
         ["5150", "131 mm²/m", "2,06 kg"],
-        ["6150", "189 mm²/m", "2,96 kg"],
+        ["6150", "188 mm²/m", "2,96 kg"],
       ] },
       { type: "p", text: "6150 har drygt 40 % mer stål än 5150. Att byta upp kostar alltså mer stål, men kan ge plattan större bärförmåga och bättre sprickfördelning." },
 
@@ -789,7 +789,7 @@ const nat: Post[] = [
     title: "Armeringsnät 6150 – vikt, mått och åtgång till garage och villaplatta",
     metaTitle: "Armeringsnät 6150 – vikt, mått & åtgång",
     metaDescription:
-      "Armeringsnät 6150: Ø6 mm tråd, 150 mm rutor, ca 2,96 kg/m² och 189 mm²/m. Användning i garage- och villaplatta, överlapp och räkneexempel på åtgång.",
+      "Armeringsnät 6150: Ø6 mm tråd, 150 mm rutor, ca 2,96 kg/m² och 188 mm²/m. Användning i garage- och villaplatta, överlapp och räkneexempel på åtgång.",
     excerpt:
       "6150 är det nät som oftast ritas in i garage- och villaplattor. Här är vikt, area, överlapp och ett räkneexempel för en garageplatta.",
     date,
@@ -811,7 +811,7 @@ const nat: Post[] = [
         ["Tråd", "Ø6 mm"],
         ["Ruta (c/c)", "150 × 150 mm"],
         ["Area per tråd", "28,3 mm²"],
-        ["Area per meter och riktning", "ca 189 mm²/m"],
+        ["Area per meter och riktning", "ca 188 mm²/m"],
         ["Vikt", "ca 2,96 kg/m²"],
         ["Ark 2 × 5 m", "ca 30 kg"],
         ["Minsta skarv enligt EC2 tabell 8.4", "150 mm och minst 1 maska"],
@@ -830,7 +830,7 @@ const nat: Post[] = [
       { type: "h2", text: "6150 jämfört med grannstorlekarna" },
       { type: "table", head: ["Nät", "Area per meter", "Vikt per m²", "Skillnad mot 6150"], rows: [
         ["5150", "131 mm²/m", "2,06 kg", "−30 %"],
-        ["6150", "189 mm²/m", "2,96 kg", "–"],
+        ["6150", "188 mm²/m", "2,96 kg", "–"],
         ["7150", "257 mm²/m", "4,03 kg", "+36 %"],
         ["8150", "335 mm²/m", "5,27 kg", "+78 %"],
       ] },
@@ -911,7 +911,7 @@ const nat: Post[] = [
 
       { type: "h2", text: "Mellanstorleken som sparar stål" },
       { type: "table", head: ["Nät", "Area per meter", "Vikt per m²"], rows: [
-        ["6150", "189 mm²/m", "2,96 kg"],
+        ["6150", "188 mm²/m", "2,96 kg"],
         ["7150", "257 mm²/m", "4,03 kg"],
         ["8150", "335 mm²/m", "5,27 kg"],
       ] },

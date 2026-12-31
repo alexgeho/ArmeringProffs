@@ -15,13 +15,13 @@ const path = "/viktkalkylator";
 const name = "Viktkalkylator armeringsjärn";
 
 export const metadata: Metadata = {
-  // Titel för kluster «vikt armering/armeringsjärn» (GSC 90 d t.o.m. 29.12.2026: 956 visn., 0 klick). Tabellen kg/m har /blogg/armeringsstal – här kalkylatorn.
-  title: fitTitle("Vikt armeringsjärn – kalkylator för armering i kg"),
+  // Titel för kluster «vikt armering/armeringsjärn» (GSC 90 d t.o.m. 29.12.2026: 956 visn., 0 klick). Tabellen kg/m har /blogg/armeringsstal («Armeringsjärn – vikt per meter») – här leder «Viktkalkylator» för att inte krocka med den.
+  title: fitTitle("Viktkalkylator armering – räkna vikt på armeringsjärn i kg"),
   description:
     "Räkna vikt på armering: välj Ø6–Ø32, längd och antal och få total vikt i kg. Vikt per meter: Ø10 0,617 kg, Ø12 0,888 kg, Ø16 1,58 kg.",
   alternates: { canonical: path },
   openGraph: { images: OG_IMAGES,
-    title: "Vikt armeringsjärn – kalkylator för armering i kg",
+    title: "Viktkalkylator armering – räkna vikt på armeringsjärn i kg",
     description: "Dimension, längd och antal – få total vikt i kg för kamstål B500B.",
     url: `${site.url}${path}`,
   },
