@@ -38,6 +38,7 @@ export const PAGE_SOURCE: Record<string, SourceId> = {
   "/blogg/svetsa-armering/": "kamstal",
   "/blogg/rostigt-armeringsjarn/": "armeradBetong",
   "/blogg/armering-flytspackel/": "betong",
+  "/blogg/galvaniserat-armeringsnat/": "armeradBetong",
   "/blogg/dorndiameter-armering/": "eurokoder",
   "/blogg/tackskikt-exponeringsklass/": "eurokoder",
   "/blogg/forankringslangd-armering/": "eurokoder",

@@ -10,7 +10,8 @@ import type { FigureKey } from "@/components/illustrations";
 import { extraPosts } from "@/config/posts";
 
 export type Block =
-  | { type: "h2"; text: string }
+  /** id = ankare (#id) för direktlänk till avsnittet. */
+  | { type: "h2"; text: string; id?: string }
   | { type: "h3"; text: string }
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }
@@ -137,7 +138,7 @@ const basePosts: Post[] = [
       "Vad 5150 och 6150 betyder, vad näten väger per m², vanliga arkformat och vilket nät som brukar väljas till uterum, garage, villagrund och industrigolv.",
     answer: [{ type: "p", text: "Ett armeringsnät anges med tråddiameter och rutstorlek. 6150 betyder Ø6 mm tråd med 150 mm mellan trådarna (skrivs även 6x150 eller Ø6 c/c 150). Till uterum och mindre plattor räcker ofta 5150, till garage och villagrund är 6150 vanligast och tyngre golv kräver 8150 eller grövre." }],
     date: "2026-08-31",
-    updated: "2026-10-21",
+    updated: "2026-12-31",
     readingMinutes: 6,
     target: { href: "/produkter/armeringsnat", label: "Beställ armeringsnät" },
     category: "dimensioner",
@@ -166,7 +167,7 @@ const basePosts: Post[] = [
       { type: "p", text: "Fördjupning per nät: [5150](/blogg/armeringsnat-5150), [6150](/blogg/armeringsnat-6150), [7150](/blogg/armeringsnat-7150), [8150](/blogg/armeringsnat-8150) och [10150](/blogg/armeringsnat-10150). Vikten är bra att ha när du jämför offerter som anges per kilo med offerter per ark eller m². Arean (mm² stål per meter) är det konstruktören räknar med – två nät med samma area är likvärdiga oavsett tråd och ruta." },
 
       { type: "h2", text: "Arkformat" },
-      { type: "p", text: "Standardnät säljs i ark, ofta cirka 2,35 × 5 m. Formatet varierar mellan leverantörer, så kontrollera måtten innan du räknar antal ark. Går arken dåligt ut i plattans mått blir spillet stort – då kan nät kapade efter mått eller [specialnät](/produkter/svetsad-armering) med annan tråd eller rutstorlek löna sig. Antal ark med överlapp räknar du i [nätkalkylatorn](/natkalkylator)." },
+      { type: "p", text: "Standardnät säljs i ark, ofta cirka 2,35 × 5 m. Formatet varierar mellan leverantörer, så kontrollera måtten innan du räknar antal ark. Går arken dåligt ut i plattans mått blir spillet stort – då kan nät kapade efter mått eller [specialnät](/produkter/svetsad-armering) med annan tråd eller rutstorlek löna sig. Nät med tätare ruta, som 100 × 100 eller 50 × 50 mm, beskrivs i [finmaskigt armeringsnät](/blogg/finmaskigt-armeringsnat). Antal ark med överlapp räknar du i [nätkalkylatorn](/natkalkylator)." },
 
       { type: "h2", text: "Så väljer du nät" },
       { type: "ul", items: [
@@ -1246,13 +1247,13 @@ const basePosts: Post[] = [
   {
     slug: "armeringsbyglar",
     title: "Armeringsbyglar – typer, mått och när de används",
-    metaTitle: "Armeringsbyglar – typer: U-bygel, N, K och L, mått och vikt",
+    metaTitle: "Armeringsbyglar – alla typer, mått och vikt per bygel",
     metaDescription:
-      "Armeringsbyglar typer: U-bygel, sluten N-bygel, K- och L-bygel. Mått, krokar, bygelavstånd och vikt per bygel med räkneexempel. Färdiga byglar i serie.",
+      "Armeringsbyglar i tabell: sluten N-bygel, U-, C- och B-bygel, kantbalksbygel och S-hake. Mått, krokar, bygelavstånd och vikt – färdiga byglar i serie.",
     excerpt:
       "Sluten bygel, U-bygel och K-bygel – typkoder, hur måtten anges, krokar enligt Eurokod 2 och hur du räknar antal byglar.",
     date: "2026-09-23",
-    updated: "2026-12-12",
+    updated: "2026-12-31",
     readingMinutes: 8,
     target: { href: "/produkter/byglar-och-hakar", label: "Beställ färdiga armeringsbyglar" },
     keywords: [
@@ -1271,6 +1272,14 @@ const basePosts: Post[] = [
     ],
     answer: [
       { type: "p", text: "De vanligaste armeringsbyglarna är sluten bygel (typform N) i balkar och pelare, U-bygel (C) i kanter och skarvar, K-bygel eller villabygel i kantbalkar och L-bygel med överlapp där krokar inte får plats. Byglarna görs oftast i Ø6–Ø12 B500B, och dimension, mått och bygelavstånd står på ritningen." },
+      { type: "table", head: ["Bygeltyp", "Används till", "Mått och exempel"], rows: [
+        ["Sluten bygel (N)", "Balkar och pelare – omsluter huvudjärnen", "[N-bygel](/blogg/n-bygel-armering)"],
+        ["U-bygel", "Väggändar, kantbalkar och skarvar", "[U-bygel](/blogg/u-bygel-armering)"],
+        ["C-bygel och hårnål", "Fria kanter i plattor och väggar, förankring", "[C-bygel och hårnål](/blogg/c-bygel-harnal-armering)"],
+        ["B-bygel (vinkeljärn)", "Hörn och anslutning mellan gjutningar", "[B-bygel](/blogg/b-bygel-armering)"],
+        ["Kantbalksbygel (K-bygel, villabygel)", "Kantbalk i platta på mark", "[Kantbalksbygel](/blogg/kantbalksbygel)"],
+        ["S-hake och kramla", "Binder ihop två armeringslager", "[S-hake och kramla](/blogg/s-hake-kramla-armering)"],
+      ], caption: "Översikt över armeringsbyglar. Typ, dimension och bygelavstånd står alltid på ritningen." },
     ],
     content: [
       { type: "p", text: "En armeringsbygel är ett bockat järn som omsluter eller förbinder den längsgående armeringen i balkar, pelare och kantbalkar. Vanligast är sluten bygel (typform N), U-bygel (C) och öppen K-bygel, som i villagrunder kallas villabygel. Bygeln håller huvudjärnen på plats vid gjutningen och tar sedan upp tvärkrafter." },
@@ -1295,7 +1304,7 @@ const basePosts: Post[] = [
         ["Sluten bygel med sned sida", "NX", "Fyrsidig bygel där en sida är sned", "Balkar med sned kant, konsoler"],
         ["Hårnål", "S", "Två parallella ben med 180° rund bock", "Förankring och kantförstärkning"],
       ], caption: "Vanliga bygeltyper. Koderna används i bockningslistan tillsammans med måtten a, b, c … (yttermått)." },
-      { type: "p", text: "Du kan se alla standardformer med bokstavskod och prova egna mått i vårt verktyg för [typformer för bockning](/tjanster/bockningslista). Mått och användning per typ: [N-bygel](/blogg/n-bygel-armering), [U-bygel](/blogg/u-bygel-armering), [B-bygel](/blogg/b-bygel-armering), [C-bygel och hårnål](/blogg/c-bygel-harnal-armering) och [S-hake och kramla](/blogg/s-hake-kramla-armering)." },
+      { type: "p", text: "Du kan se alla standardformer med bokstavskod och prova egna mått i vårt verktyg för [typformer för bockning](/tjanster/bockningslista)." },
 
       { type: "h3", text: "U-bygel – armering eller infästning?" },
       { type: "p", text: "Ordet U-bygel används också om gängade U-bultar för infästning av rör och avgassystem. I armeringssammanhang betyder U-bygel ett U-format armeringsjärn av kamstål (typform C) utan gängor. Ange typform och mått när du beställer, så blir det inga missförstånd." },
@@ -1382,14 +1391,14 @@ const basePosts: Post[] = [
   {
     slug: "bocka-armeringsjarn",
     title: "Bocka armeringsjärn – för hand, med verktyg och rätt bockningsradie",
-    metaTitle: "Bocka armeringsjärn – bockningsradie & tabell",
+    metaTitle: "Bockningsradie armering – tabell Ø6–Ø32",
     metaDescription:
-      "Minsta bockningsradie för armering i tabell Ø6–Ø32: dorndiameter 4 × Ø upp till Ø16, 7 × Ø för grövre (Eurokod 2). Plus bockning för hand och klipplängd.",
+      "Bockningsradie armering i tabell Ø6–Ø32: dorn 4 × Ø upp till Ø16 och 7 × Ø för grövre enligt Eurokod 2. Plus bockning av armering för hand och klipplängd.",
     excerpt:
       "Armeringsjärn kan bockas för hand med rätt verktyg – men bara med rätt bockningsradie. Här är tabellen över minsta dorndiameter, hur du räknar klipplängd och när det lönar sig att beställa färdigbockat.",
     date: "2026-09-23",
-    updated: "2026-12-20",
-    readingMinutes: 6,
+    updated: "2026-12-31",
+    readingMinutes: 7,
     target: { href: "/produkter/klippt-och-bockad", label: "Beställ färdigbockad armering" },
     keywords: [
       "bocka armeringsjärn",
@@ -1400,13 +1409,18 @@ const basePosts: Post[] = [
       "bockningsradie armering tabell",
       "minsta bockningsradie armering",
       "armeringsjärn bockning",
+      "bockningsradie",
+      "bockning av armering",
+    ],
+    answer: [
+      { type: "p", text: "Bockningsradien för armering styrs av dorndiametern i Eurokod 2 (SS-EN 1992-1-1, tabell 8.1N): minst 4 × Ø för järn upp till Ø16 och 7 × Ø för grövre. Den inre bockningsradien är halva dorndiametern – 16 mm för Ø8, 20 mm för Ø10, 24 mm för Ø12, 32 mm för Ø16 och 70 mm för Ø20. Hela tabellen finns i [bockningsradie armering – tabell](#bockningsradie-tabell) nedan." },
     ],
     content: [
       { type: "p", text: "Armeringsjärn upp till cirka Ø12 kan bockas för hand med bockjärn eller bockbord – kallt, i en rörelse och runt en dorn med rätt diameter. Minsta dorndiameter är 4 × Ø upp till Ø16 och 7 × Ø för grövre järn (Eurokod 2). Bockas järnet snävare kan stålet spricka och betongen innanför bocken krossas."},
       { type: "p", text: "Ska du ha många byglar eller grövre dimensioner är det enklare att beställa [klippt och bockad armering](/produkter/klippt-och-bockad) – då bockas varje järn i maskin med rätt radie. Verktyg och säkerhet för att kapa järnen först står i [kapa armeringsjärn](/blogg/kapa-armeringsjarn)." },
 
-      { type: "h2", text: "Minsta bockningsradie för armering – tabell" },
-      { type: "p", text: "Hur snävt ett järn får bockas styrs av dorndiametern – diametern på den tapp järnet bockas runt. Enligt [Eurokod 2](/blogg/eurokod-2-armering) (SS-EN 1992-1-1, tabell 8.1N) är minsta dorndiameter för bockar, krokar och öglor 4 × Ø upp till Ø16 och 7 × Ø för grövre dimensioner. Bockningsradien (innerradien) är hälften av dorndiametern. För svetsad armering och nät som bockas efter svetsning gäller större värden." },
+      { type: "h2", id: "bockningsradie-tabell", text: "Bockningsradie armering – tabell" },
+      { type: "p", text: "Hur snävt ett järn får bockas styrs av dorndiametern – diametern på den tapp järnet bockas runt. Enligt [Eurokod 2](/blogg/eurokod-2-armering) (SS-EN 1992-1-1, tabell 8.1N) är minsta dorndiameter för bockar, krokar och öglor 4 × Ø upp till Ø16 och 7 × Ø för grövre dimensioner. Bockningsradien (innerradien) är hälften av dorndiametern. Den minsta bockningsradie armering får ha står i tabellen nedan. För svetsad armering och nät som bockas efter svetsning gäller större värden." },
       { type: "table", head: ["Dimension", "Minsta dorndiameter", "Inre bockningsradie"], rows: [
         ["Ø6", "24 mm (4Ø)", "12 mm"],
         ["Ø8", "32 mm (4Ø)", "16 mm"],
@@ -1417,7 +1431,9 @@ const basePosts: Post[] = [
         ["Ø25", "175 mm (7Ø)", "87,5 mm"],
         ["Ø32", "224 mm (7Ø)", "112 mm"],
       ], caption: "Minsta dorndiameter för bockar, krokar och öglor enligt SS-EN 1992-1-1:2005 tabell 8.1N. Konstruktionsritningen kan kräva större radie." },
-      { type: "p", text: "För bockade huvudjärn kan konstruktören behöva kontrollera att betongen innanför bocken inte krossas (Eurokod 2, avsnitt 8.3(3)) och då kräva större radie än tabellvärdet. Följ alltid ritningen. Värdena gäller SS-EN 1992-1-1:2005 tills den nya generationen Eurokod (EN 1992-1-1:2023) införs i svenska regler." },
+      { type: "p", text: "Tabellen gäller lösa stänger och tråd. Bockas armeringsnät eller svetsad armering efter svetsningen gäller större dorndiameter – 5 × Ø när svetsen ligger minst 3 × Ø från bocken, annars 20 × Ø. Värdena per dimension finns i [dorndiameter enligt Eurokod 2](/blogg/dorndiameter-armering)." },
+      { type: "photo", src: "/images/klippt-och-bockad-bockning.webp", alt: "Bockningsradie armering – kamstål bockat runt dornen i en bockningsmaskin", caption: "Dornen i maskinen bestämmer bockningsradien – en dorn per dimension ger samma radie i hela serien." },
+      { type: "p", text: "Tabellen visar alltså den minsta bockningsradie armering får ha – inte ett mått att sikta på. För bockade huvudjärn kan konstruktören behöva kontrollera att betongen innanför bocken inte krossas (Eurokod 2, avsnitt 8.3(3)) och då kräva större radie än tabellvärdet. Följ alltid ritningen. Värdena gäller SS-EN 1992-1-1:2005 tills den nya generationen Eurokod (EN 1992-1-1:2023) införs i svenska regler." },
 
       { type: "h2", text: "Verktyg för att bocka armeringsjärn" },
       { type: "ul", items: [
@@ -1434,7 +1450,7 @@ const basePosts: Post[] = [
         "Markera var bocken ska börja – mät från järnets ände.",
         "Lägg järnet mot en dorn eller tapp med rätt diameter för dimensionen.",
         "Bocka med jämn kraft i en rörelse – några grader förbi önskad vinkel, eftersom stålet fjädrar tillbaka lite.",
-        "Kontrollera vinkel och mått mot ritningen innan nästa bock.",
+        "Kontrollera vinkel, mått och bockningsradie mot ritningen innan nästa bock.",
       ] },
       { type: "p", text: "Bocka i kallt tillstånd. Värm inte armeringsjärnet för att underlätta bockningen – värme förändrar stålets egenskaper, och enligt SS-EN 13670 är det inte tillåtet om arbetsbeskrivningen inte uttryckligen medger det. Bocka inte heller i sträng kyla: under −5 °C får armering bara bockas om arbetsbeskrivningen tillåter det och särskilda försiktighetsåtgärder vidtas. Att räta ut och bocka om ett järn som redan är bockat är inte heller tillåtet utan uttryckligt medgivande – stålet kan spricka i bocken." },
 
@@ -1458,7 +1474,9 @@ const basePosts: Post[] = [
       { q: "Vilket verktyg behövs för att bocka armeringsjärn?", a: "För tunna dimensioner (ca Ø6–Ø12) räcker ett bockjärn/armeringsbockare, gärna på ett bockbord med tappar i rätt diameter. Ø16 och grövre bockas i maskin." },
       { q: "Hur räknar man ut klipplängden?", a: "Summera yttermåtten och dra av ungefär 2 × Ø per 90°-bock vid minsta bockningsradie. Ett L-järn Ø10 med 300 + 500 mm blir cirka 780 mm. För serier räknas den exakt." },
       { q: "Hur bockar man armeringsjärn för hand?", a: "Kapa järnet till rätt längd, markera bocken och bocka kallt runt en dorn med rätt diameter i en jämn rörelse. Använd en handbockare eller ett bockbord för tunna dimensioner." },
-      { q: "Vilken är minsta bockningsradie för armering?", a: "Enligt Eurokod 2 är minsta dorndiameter för bockar, krokar och öglor 4 × Ø upp till Ø16 och 7 × Ø för grövre järn. Bockningsradien är halva dorndiametern, t.ex. 24 mm för Ø12. Ritningen kan kräva större radie." },
+      { q: "Vilken är minsta bockningsradie för armering?", a: "Den minsta bockningsradie armering får bockas med följer dorndiametern. Enligt Eurokod 2 är minsta dorndiameter för bockar, krokar och öglor 4 × Ø upp till Ø16 och 7 × Ø för grövre järn. Bockningsradien är halva dorndiametern, t.ex. 24 mm för Ø12. Ritningen kan kräva större radie." },
+      { q: "Vad är skillnaden mellan bockningsradie och dorndiameter?", a: "Dorndiametern är diametern på tappen som järnet bockas runt. Bockningsradien är bockens innerradie och alltså halva dorndiametern – för Ø10 är dornen minst 40 mm och radien 20 mm." },
+      { q: "Vilken bockningsradie gäller för Ø20 och grövre?", a: "Minst 7 × Ø i dorndiameter, alltså 140 mm dorn och 70 mm innerradie för Ø20, 175 mm dorn för Ø25 och 224 mm för Ø32." },
       { q: "Får man värma armeringsjärn för att bocka det?", a: "Nej, inte om arbetsbeskrivningen inte uttryckligen tillåter det. Armeringsjärn ska bockas kallt – värme förändrar stålets egenskaper. Under −5 °C krävs också särskilt medgivande." },
       { q: "Får man räta ut ett bockat armeringsjärn?", a: "Nej, inte utan att det uttryckligen tillåts i arbetsbeskrivningen – då krävs särskild utrustning och en fastställd metod. Stålet kan annars spricka i bocken. Fråga konstruktören." },
     ],
@@ -1645,7 +1663,7 @@ const basePosts: Post[] = [
     excerpt:
       "Villabygel eller sluten bygel, hur du räknar mått och antal, hur byglarna passar i kantelement av cellplast och montage steg för steg.",
     date: "2026-09-23",
-    updated: "2026-11-18",
+    updated: "2026-12-31",
     readingMinutes: 6,
     target: { href: "/produkter/villakorg-kantbalksarmering", label: "Beställ kantbalksarmering" },
     keywords: [
@@ -1657,7 +1675,7 @@ const basePosts: Post[] = [
       "armering kantbalk platta på mark",
     ],
     content: [
-      { type: "p", text: "En platta på mark har nästan alltid en förstärkt kant – en kantbalk – där plattan är tjockare och bär väggarnas last. Kantbalken armeras med längsgående järn i över- och underkant som hålls ihop av byglar. Det är de byglarna som kallas kantbalksbyglar. Färdiga [kantbalksbyglar](/produkter/byglar-och-hakar) och kantbalkskorgar levererar vi som [kantbalksarmering](/produkter/villakorg-kantbalksarmering). Kantjärn, hörnjärn och skarvar – resten av kantbalkens armering – går vi igenom i [armera kantbalk](/blogg/armering-kantbalk)." },
+      { type: "p", text: "En platta på mark har nästan alltid en förstärkt kant – en kantbalk – där plattan är tjockare och bär väggarnas last. Kantbalken armeras med längsgående järn i över- och underkant som hålls ihop av byglar. Det är de byglarna som kallas kantbalksbyglar. Färdiga [kantbalksbyglar](/produkter/byglar-och-hakar) och kantbalkskorgar levererar vi som [färdiga kantbalkskorgar](/produkter/villakorg-kantbalksarmering). Kantjärn, hörnjärn och skarvar – resten av kantbalkens armering – går vi igenom i guiden [kantbalksarmering](/blogg/armering-kantbalk)." },
 
       { type: "h2", text: "Vilken form har en kantbalksbygel?" },
       { type: "table", head: ["Form", "Kod", "Beskrivning"], rows: [

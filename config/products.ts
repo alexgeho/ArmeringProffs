@@ -352,11 +352,11 @@ const baseProducts: Product[] = [
       },
       {
         heading: "Armeringsnät med små rutor",
-        text: "Lagernäten 5150–8150 har 150 mm ruta. Kräver ritningen tätare ruta tillverkar vi [specialnät](/produkter/svetsad-armering) med den maskvidd och tråd som anges. Till uteplats, förråd och andra mindre plattor räcker oftast ett vanligt 150-nät – se [armeringsmatta till platta och uteplats](/armeringsmatta).",
+        text: "Lagernäten 5150–8150 har 150 mm ruta. Kräver ritningen tätare ruta tillverkar vi [specialnät](/produkter/svetsad-armering) med den maskvidd och tråd som anges. Vikter och användning för 100 × 100 och 50 × 50 mm finns i [finmaskigt armeringsnät](/blogg/finmaskigt-armeringsnat). Till uteplats, förråd och andra mindre plattor räcker oftast ett vanligt 150-nät – se [armeringsmatta till platta och uteplats](/armeringsmatta).",
       },
       {
         heading: "Galvaniserat eller rostfritt armeringsnät?",
-        text: "Lagernäten är av vanligt, obehandlat armeringsstål. Ingjutet i betong behöver nätet normalt ingen galvanisering: det basiska porvattnet och ett tillräckligt täckskikt skyddar stålet. Där klorider från havsvatten eller vägsalt angriper konstruktionen föreskriver konstruktören i stället ofta [rostfri armering](/produkter/rostfri-armering), som vi tar fram efter behov. Läs mer i [rostfri armering – när behövs den](/blogg/rostfri-armering).",
+        text: "Lagernäten är av vanligt, obehandlat armeringsstål. Ingjutet i betong behöver nätet normalt ingen galvanisering: det basiska porvattnet och ett tillräckligt täckskikt skyddar stålet. Där klorider från havsvatten eller vägsalt angriper konstruktionen föreskriver konstruktören i stället ofta [rostfri armering](/produkter/rostfri-armering), som vi tar fram efter behov. Läs mer i [rostfri armering – när behövs den](/blogg/rostfri-armering) och i [galvaniserat armeringsnät](/blogg/galvaniserat-armeringsnat).",
       },
       {
         heading: "Så beställer du armeringsnät",

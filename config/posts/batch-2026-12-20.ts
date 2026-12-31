@@ -113,6 +113,7 @@ export const batch20261220: Post[] = [
     excerpt:
       "Armering i flytspackel behövs ofta över ett träbjälklag eller ingjuten golvvärme. Men nätet i spacklet är inte samma sak som armeringsnät till betong. Så väljer du rätt.",
     date: "2026-12-20",
+    updated: "2026-12-31",
     readingMinutes: 7,
     target: { href: "/produkter/armeringsnat", label: "Armeringsnät till betonggolv och pågjutning" },
     category: "armering-till",
@@ -142,7 +143,7 @@ export const batch20261220: Post[] = [
       { type: "p", text: "På ett stabilt, sprickfritt betongunderlag behövs normalt ingen armering i ett tunt avjämningsskikt. Där räcker primer och rätt skikttjocklek. Avgörande är alltid tillverkarens systembeskrivning: den anger underlag, primer, nät, minsta tjocklek och torktid som en helhet." },
 
       { type: "h2", text: "Vilket nät används i flytspackel?" },
-      { type: "p", text: "Nätet i ett flytspackelsystem är tunt, oftast galvaniserat stål med små maskor eller ett glasfibernät. Det skruvas eller häftas i underlaget så att det ligger plant och inte flyter upp när spacklet hälls ut. Tjockt armeringsnät av kamstål, som 5150 med 5 mm tråd och 150 mm ruta, passar inte i ett skikt på några få centimeter – det tar för stor plats och får inte tillräckligt med spackel runt sig." },
+      { type: "p", text: "Nätet i ett flytspackelsystem är tunt, oftast galvaniserat stål med små maskor eller ett glasfibernät (se [finmaskigt armeringsnät](/blogg/finmaskigt-armeringsnat)). Det skruvas eller häftas i underlaget så att det ligger plant och inte flyter upp när spacklet hälls ut. Tjockt armeringsnät av kamstål, som 5150 med 5 mm tråd och 150 mm ruta, passar inte i ett skikt på några få centimeter – det tar för stor plats och får inte tillräckligt med spackel runt sig." },
       { type: "table",
         caption: "Förenklad jämförelse. Tillverkarens systembeskrivning och golvets konstruktion avgör.",
         head: ["Golv", "Typisk armering", "Vem bestämmer"],

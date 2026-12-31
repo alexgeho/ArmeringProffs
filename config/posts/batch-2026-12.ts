@@ -232,6 +232,7 @@ export const batch202612: Post[] = [
     excerpt:
       "Rostbrunt armeringsnät är billigt, starkt och passar bra för klätterväxter. Så använder du nätet ovan jord – och vad som gäller när det ska gjutas in i en platta.",
     date: "2026-12-10",
+    updated: "2026-12-31",
     readingMinutes: 8,
     target: { href: "/produkter/armeringsnat", label: "Begär offert på armeringsnät" },
     category: "guider",
@@ -267,7 +268,7 @@ export const batch202612: Post[] = [
           ["7150", "Ø7 / 150 mm", "4,03", "47 kg", "Sällan ovan jord – främst plattor"],
         ],
       },
-      { type: "p", text: "Vill du ha tätare ruta, till exempel 100 mm för mindre växter, tillverkar vi [specialnät efter mått](/produkter/svetsad-armering). Ett helt ark är tungt och otympligt – är ni två blir det betydligt lättare, och vi kan leverera nätet kapat till dina mått." },
+      { type: "p", text: "Vill du ha tätare ruta, till exempel 100 mm för mindre växter, tillverkar vi [specialnät efter mått](/produkter/svetsad-armering) – se [finmaskigt armeringsnät](/blogg/finmaskigt-armeringsnat). Ska nätet behålla en ljus yta utomhus finns skillnaderna i [galvaniserat armeringsnät](/blogg/galvaniserat-armeringsnat). Ett helt ark är tungt och otympligt – är ni två blir det betydligt lättare, och vi kan leverera nätet kapat till dina mått." },
 
       { type: "h2", text: "Spaljé av armeringsnät" },
       { type: "p", text: "Spaljén är den vanligaste användningen. Ett halvt eller helt ark skruvas fast mot stolpar eller mot väggen, och klätterväxterna får fäste direkt i rutorna." },

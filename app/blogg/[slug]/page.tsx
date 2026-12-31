@@ -58,7 +58,7 @@ function faqHeading(metaTitle: string): string {
 }
 
 function renderBlock(b: Block, i: number) {
-  if (b.type === "h2") return <h2 key={i}>{b.text}</h2>;
+  if (b.type === "h2") return <h2 key={i} id={b.id}>{b.text}</h2>;
   if (b.type === "h3") return <h3 key={i}>{b.text}</h3>;
   if (b.type === "ul")
     return (
@@ -84,7 +84,7 @@ function renderBlock(b: Block, i: number) {
         key={i}
         className="!mt-6"
         head={b.head}
-        rows={b.rows}
+        rows={b.rows.map((r) => r.map((c) => (c.includes("](") ? renderText(c) : c)))}
         caption={b.caption ? renderText(b.caption) : undefined}
         wideCols={b.wide}
       />
@@ -127,6 +127,9 @@ const formPosts = new Set([
   "armering-till-betongplatta",
   "armeringsspecifikation-exempel",
   "tackskikt-exponeringsklass",
+  // SEO-våg 31.12.2026: nya guider får formuläret nära svaret.
+  "galvaniserat-armeringsnat",
+  "finmaskigt-armeringsnat",
 ]);
 
 /** Formulärkort i artikel: samma kort som på produktsidorna (rubrik + underrubrik + fält). */

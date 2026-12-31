@@ -1070,7 +1070,7 @@ export const guider1: Post[] = [
     excerpt:
       "Rostfri armering används där kloridangrepp eller lång livslängd gör vanligt stål för riskabelt. Här är stålsorterna, när de behövs – och när större täckskikt räcker.",
     date: "2026-10-09",
-    updated: "2026-12-20",
+    updated: "2026-12-31",
     readingMinutes: 6,
     keywords: [
       "rostfri armering",
@@ -1115,7 +1115,7 @@ export const guider1: Post[] = [
         ["Ytskydd och tätskikt", "Hindrar salt från att nå betongen"],
         ["Galvaniserad armering", "Fördröjer korrosion, används i vissa element"],
       ] },
-      { type: "p", text: "För villagrunder, garage och vanliga golv räcker korrekt täckskikt och betongkvalitet – se [distanser och täckskikt](/blogg/distanser-tackskikt-armering). Om kompositarmering som alternativ: [kompositarmering (GFRP) eller stål](/blogg/kompositarmering-gfrp)." },
+      { type: "p", text: "Skillnaden mellan svart, galvat och rostfritt nät – och var zinken gör nytta – står i [galvaniserat armeringsnät](/blogg/galvaniserat-armeringsnat). För villagrunder, garage och vanliga golv räcker korrekt täckskikt och betongkvalitet – se [distanser och täckskikt](/blogg/distanser-tackskikt-armering). Om kompositarmering som alternativ: [kompositarmering (GFRP) eller stål](/blogg/kompositarmering-gfrp)." },
 
       { type: "h2", text: "Varför rostar armering i betong?" },
       { type: "p", text: "Två mekanismer dominerar. Karbonatisering är när koldioxid från luften sänker betongens pH från ytan och inåt; när fronten når stålet försvinner skyddet. Kloridangrepp är när salt tränger in och lokalt bryter skyddshinnan, ofta med gropfrätning som följd. Rosten tar större plats än stålet, så betongen spricker och skalar av. I inomhusmiljö och torr betong går förloppet mycket långsamt – i saltmiljö kan det gå på några decennier." },

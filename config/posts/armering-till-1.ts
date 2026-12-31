@@ -232,14 +232,14 @@ export const armeringTill1: Post[] = [
   {
     slug: "armering-kantbalk",
     title: "Kantbalksarmering – så armerar du en kantbalk",
-    metaTitle: "Kantbalksarmering – armera kantbalk rätt",
+    metaTitle: "Kantbalksarmering – kantjärn, byglar och hörnjärn",
     metaDescription:
       "Kantbalksarmering i platta på mark: antal och dimension på kantjärn, byglar och hörnjärn, skarvlängder och räkneexempel för en villaplatta 10 × 12 m.",
     excerpt:
       "Kantbalken bär ytterväggarna. Här går vi igenom de längsgående kantjärnen, hörnen och skarvarna – det som tillsammans med byglarna blir en färdig kantbalksarmering.",
     date,
-    updated: "2026-11-18",
-    readingMinutes: 5,
+    updated: "2026-12-31",
+    readingMinutes: 7,
     keywords: [
       "armera kantbalk",
       "kantjärn",
@@ -248,9 +248,12 @@ export const armeringTill1: Post[] = [
       "kantbalk dimension",
       "villakorg",
       "kantbalksarmering",
+      "armering kantbalk",
+    ],
+    answer: [
+      { type: "p", text: "Kantbalksarmering är armeringen i den förtjockade kanten runt en platta på mark: längsgående kantjärn i över- och underkant, i villaplattor ofta 2–3 st Ø10–Ø12, byglar Ø8 c/c 200–300 mm och L-formade hörnjärn i varje hörn. Antal, dimension och skarvlängd står på konstruktionsritningen." },
     ],
     content: [
-      { type: "p", text: "Kantbalksarmering är armeringen i den förtjockade kanten runt en platta på mark: längsgående kantjärn i över- och underkant, i villaplattor ofta 2–3 st Ø10–Ø12, byglar Ø8 c/c 200–300 mm och L-formade hörnjärn i varje hörn. Antal, dimension och skarvlängd står på konstruktionsritningen." },
       { type: "p", text: "En kantbalk är den förtjockade kanten runt en platta på mark. Den armeras med längsgående kantjärn i över- och underkant, sammanhållna av [kantbalksbyglar](/produkter/byglar-och-hakar). Byglarnas form och mått har vi gått igenom i [kantbalksbygel](/blogg/kantbalksbygel) – här handlar det om kantjärnen, hörnen och skarvarna. Hur kantbalken hänger ihop med nätet och resten av plattan visar guiden [armering platta på mark](/blogg/armering-platta-pa-mark). Allt kan levereras färdigt som [kantbalkskorgar och kantbalksarmering](/produkter/villakorg-kantbalksarmering)." },
 
       { type: "h2", text: "Typisk kantbalksarmering i en villaplatta" },
@@ -265,6 +268,7 @@ export const armeringTill1: Post[] = [
           ["Täckskikt", "Ofta 25–35 mm mot cellplast/form", "Mot jord gäller större mått"],
         ],
       },
+      { type: "photo", src: "/images/foto/grundarmering.webp", alt: "Armeringsnät och kantbalksarmering i kantelement av cellplast inför gjutning av en platta på mark", caption: "Kantelement av cellplast med kantbalksarmering och nät – järnens ändar skyddas med hattar." },
 
       { type: "h2", text: "Räkneexempel: platta 10 × 12 m" },
       { type: "p", text: "Kantjärnen löper runt hela plattan. Med 2 + 2 kantjärn Ø12 och byglar c/c 250 blir det:" },
@@ -274,12 +278,22 @@ export const armeringTill1: Post[] = [
         "Hörnjärn: ett per kantjärn och hörn, alltså 4 × 4 = 16 st.",
         "Skarvar: ingen sida är längre än 12 m, så kantjärnen kan gå i hela längder per sida och skarvas bara mot hörnjärnen.",
       ] },
+      { type: "p", text: "Räknar du på vikten blir det ungefär så här: kantjärnen cirka 156 kg, byglarna – Ø8 med cirka 1,5 m längd och 0,59 kg per styck – cirka 104 kg, och 16 hörnjärn Ø12 med två ben på 650 mm cirka 18 kg. Hela kantbalksarmeringen för plattan väger alltså runt 280 kg, utan skarvar och innerbalkar. Vikt per meter för varje dimension finns i [armeringsstål – B500B](/blogg/armeringsstal)." },
 
       { type: "h2", text: "Hörnen är den svaga punkten" },
       { type: "p", text: "Kantjärnen får inte bara mötas i hörnet. Kraften måste föras runt hörnet med L-formade hörnjärn som överlappar kantjärnen åt båda håll. Hörnjärn tillverkas bockade efter mått, så att de passar kantelementets inre hörn med rätt täckskikt." },
 
       { type: "h2", text: "Skarvar och överlapp" },
       { type: "p", text: "Kamstål levereras i längder upp till 12 m, så kantjärnen skarvas. Skarvlängden beror på dimension, betongklass och läge – ofta i storleksordningen 40–60 gånger diametern, det vill säga 500–700 mm för Ø12. Förskjut skarvarna så att de inte hamnar i samma snitt. Se [skarvlängd armering](/blogg/skarvlangd-armering) för fler värden." },
+
+      { type: "h2", text: "Kantbalken och plattans nät" },
+      { type: "p", text: "Kantbalken och plattan gjuts i ett stycke och ska samverka. Kantbalksbygelns förlängda ben går in under plattans nät, och nätet läggs ut så att det når ut över kantbalken och najas mot benen och överkantsjärnen. Då förs krafterna mellan platta och kant. Ett nät som slutar innan kantbalken lämnar en svag zon längs hela plattans kant." },
+      { type: "p", text: "Nätets placering i höjdled, distanser och överlapp beskrivs i [armering platta på mark](/blogg/armering-platta-pa-mark), och byglarnas form och mått i [kantbalksbygel](/blogg/kantbalksbygel)." },
+      { type: "photo", src: "/images/foto/armeringsnat-platta-pa-mark.webp", alt: "Armeringsnät utlagt över cellplast i formen till en platta på mark", caption: "Nätet ska nå ut över kantbalken och najas mot byglarna." },
+
+      { type: "h2", text: "Kantbalk vid garageport och nivåskillnader" },
+      { type: "p", text: "Vid en garageport eller en entré utan tröskel sänks ofta kantbalken eller får en annan form, så att golvet kan gå jämnt ut. Där bryts de raka kantjärnen, och ritningen anger extra järn och byglar som för lasten förbi öppningen. På samma sätt kräver en platta med nivåskillnad, till exempel ett förråd som ligger lägre än huset, bockade järn som följer steget." },
+      { type: "p", text: "De här delarna är lätta att missa när armeringen beställs i lösa längder. Ange dem som egna positioner i bockningslistan. Hur en garageplatta armeras i stort finns i [armering till garage](/blogg/armering-till-garage)." },
 
       { type: "h2", text: "Innerbalkar och förstärkningar" },
       { type: "p", text: "Bärande innerväggar och punktlaster från pelare eller trappor kräver ofta en inre kantbalk – en ränna i cellplasten som armeras på samma sätt som kanten. Där innerbalken möter ytterkantbalken binds järnen ihop med bockade anslutningsjärn, så att balkarna samverkar. Vid portöppningar och stora fönsterpartier kan kantbalken behöva extra järn, på samma sätt som [runt andra öppningar och hörn](/blogg/armering-runt-oppningar-och-horn)." },
@@ -294,6 +308,7 @@ export const armeringTill1: Post[] = [
       ] },
       { type: "h2", text: "Färdig kantbalkskorg eller lösa delar?" },
       { type: "p", text: "Kantbalksarmering kan levereras som lösa byglar och raka järn som monteras på plats, eller som förmonterade korgsektioner. Lösa delar är flexibla och lätta att hantera för hand. Färdiga sektioner sparar tid på bygget men kräver att kantelementens mått är bestämda. Båda tillverkas efter samma ritning." },
+      { type: "photo", src: "/images/illustrationer/villakorg-kantbalksarmering.webp", alt: "Kantbalkskorg av längsgående kamstål och kantbalksbyglar", caption: "En kantbalkskorg: kantjärn och byglar sammanfogade i raka längder." },
       { type: "h2", text: "Montage steg för steg" },
       { type: "ol", items: [
         "Ställ kantelementen och kontrollera invändiga mått.",

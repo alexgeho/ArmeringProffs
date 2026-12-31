@@ -1,5 +1,13 @@
 # next-level-brief — worklog (2026-09-08)
 
+## 🟡 2026-12-31 — SEO-våg 31.12 (gren seo-2026-12-31, EJ live – väntar på kritiker + SEO-ingenjör)
+- Nya guider (DataForSEO SE 31.12): /blogg/galvaniserat-armeringsnat/ (galvaniserat armeringsnät 110 + armeringsnät galvaniserat 70 + galvat 50), /blogg/finmaskigt-armeringsnat/ (finmaskigt 50 + 100x100 90 + 50x50 90). Fil config/posts/batch-2026-12-31.ts, båda i formPosts (formulär i mitten). Inga priser.
+- Stoppade (sida finns redan): armeringsjärn 10 mm och 20 mm (/blogg/armeringsjarn-10-mm/, -20-mm/), murverksarmering (metaTitle + keywords på /blogg/armera-lecablock/).
+- Förstärkta: bocka-armeringsjarn (answer, h2 #bockningsradie-tabell, titel «Bockningsradie armering – tabell Ø6–Ø32», bild klippt-och-bockad-bockning), armeringsbyglar (länkad typtabell i answer, ny titel/description), armering-kantbalk (answer, vikt i räkneexempel, nät + garageport-avsnitt, 3 bilder, ny titel). Mall: h2 kan ha id; tabellceller renderar [länk](…).
+- Länkar in: galv ← produkter/armeringsnat, rostfri-armering, armeringsnat-i-tradgarden; finmaskigt ← produkter/armeringsnat, armeringsnat-storlekar-och-matt, armering-flytspackel, armeringsnat-i-tradgarden; kantbalk ← villakorg (brödtext), kantbalksbygel (ankare «kantbalksarmering»).
+- Bilder: 2 nya Recraft (hero galv + finmaskigt), 6 genereringar totalt (4 kasserade), ~240 krediter; övriga befintliga.
+- Kontroll: build + eslint rent; SEO-poäng galv 92, finm 95, bocka 86, byglar 94, kantbalk 89. Ingen ny horisontell scroll 320/390/1440 (kantbalk 320 = 338 px fanns redan live).
+
 ## 🟢 2026-12-20 — Våg 1: 5 nya guider — live (commit d843530)
 - Kritiker 6 rundor → ПРОШЛО. Prod: 5 × 200, i sitemap, rules-check 0 block (35 HOVER från mallen), IndexNow 171 URL = 200. Sista ändring före deploy: kapa «Verktyg» → armeringsjarn-8-mm.webp; oanvänd armera-lecablock-2.webp borttagen. Recraft-krediter slut (2 kvar) – bild på stegarmering i liggfog saknas.
 - Sökord: Google Ads через DataForSEO, SE, 20.12.2026. /blogg/armera-lecablock/ («armera lecablock» 90, «armering lecablock» 90, «murverksarmering» 70), /blogg/armering-flytspackel/ («armering flytspackel» 320, «armeringsnät flytspackel» 320, «armeringsnät till flytspackel» 40), /blogg/kapa-armeringsjarn/ («kapa armeringsjärn» 90, «klippa armeringsjärn» 40, «armeringssax» 30, «armeringsklippare» 30), /blogg/svetsa-armering/ («svetsa armeringsjärn» 70, «svetsa armeringsnät» 70), /blogg/rostigt-armeringsjarn/ («armeringsnät rostigt» 40, «armeringsjärn rost» 30, «rostigt armeringsjärn» 20, «armeringskorrosion» 20). Fil: config/posts/batch-2026-12-20.ts. Inga priser.

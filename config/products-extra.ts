@@ -91,7 +91,7 @@ export const extraProducts: Product[] = [
       },
       {
         heading: "Byggd efter din kantbalk",
-        text: "Höjd, bredd, bygelavstånd och antal längsjärn bestäms av konstruktören, och vi tillverkar efter ritningen. Tabellen visar vad som är vanligt i en villaplatta. Bygelns yttermått är kantbalkens mått minus täckskiktet på varje sida. Räkneexempel: en kantbalk som är 300 mm bred och 400 mm hög får med 30 mm täckskikt en bygel på 240 × 340 mm, med 50 mm en bygel på 200 × 300 mm. Ange fabrikat eller invändiga mått på kantelementet, så anpassar vi korgen. Fler mått finns i guiden [kantbalksbygel](/blogg/kantbalksbygel).",
+        text: "Höjd, bredd, bygelavstånd och antal längsjärn bestäms av konstruktören, och vi tillverkar efter ritningen. Tabellen visar vad som är vanligt i en villaplatta. Bygelns yttermått är kantbalkens mått minus täckskiktet på varje sida. Räkneexempel: en kantbalk som är 300 mm bred och 400 mm hög får med 30 mm täckskikt en bygel på 240 × 340 mm, med 50 mm en bygel på 200 × 300 mm. Ange fabrikat eller invändiga mått på kantelementet, så anpassar vi korgen. Fler mått finns i guiden [kantbalksbygel](/blogg/kantbalksbygel), och ett räkneexempel med vikt för en hel villaplatta i guiden om [kantbalksarmering](/blogg/armering-kantbalk).",
         table: {
           head: ["Del", "Vanligt i villaplatta"],
           rows: [
