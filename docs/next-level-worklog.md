@@ -1,5 +1,10 @@
 # next-level-brief — worklog (2026-09-08)
 
+## 🔵 2027-01-01 — Nästa serie: 0 nya sidor (beslut SEO-ingenjör + marknadsförare)
+- Gate ok (armeringsarea-tabell, overkantsarmering i index 31.12). GSC 90 d (02.10–30.12) genomgånget: inget köpkluster utan egen sida och utan kannibalisering. armeringsvinkel = galvade vinkelbeslag i SERP (inte vår produkt), återtag – säljs inte, bock-klustret – reserv 31.12 gäller (kannibaliserar bocka-armeringsjarn), svetsad armering – /produkter/svetsad-armering/ äger redan nyckeln.
+- Förslag (inte gjort, väntar ok): title/ankare på /produkter/distanser/ (armeringsdistanser pos 71, KP distansklossar 500), ankare svetsad armering → produkt, «bockad armering» (2 415 visn. pos 50) och «prefabricerad armering» till produktsidorna, armeringskassar → armeringskorgar.
+- Baseline 28 d (03.12–30.12): | armeringproffs.se | 584 | 34650 | 10.7 |
+
 ## 🟡 2026-12-31 — SEO-våg 31.12 (gren seo-2026-12-31, EJ live – väntar på kritiker + SEO-ingenjör)
 - Nya guider (DataForSEO SE 31.12): /blogg/galvaniserat-armeringsnat/ (galvaniserat armeringsnät 110 + armeringsnät galvaniserat 70 + galvat 50), /blogg/finmaskigt-armeringsnat/ (finmaskigt 50 + 100x100 90 + 50x50 90). Fil config/posts/batch-2026-12-31.ts, båda i formPosts (formulär i mitten). Inga priser.
 - Stoppade (sida finns redan): armeringsjärn 10 mm och 20 mm (/blogg/armeringsjarn-10-mm/, -20-mm/), murverksarmering (metaTitle + keywords på /blogg/armera-lecablock/).
